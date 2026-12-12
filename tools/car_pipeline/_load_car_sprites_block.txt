@@ -1,0 +1,30 @@
+      ui.Image? cockpit;
+      try {
+        cockpit = await _loadImage(car.asset('cockpit.png'));
+      } catch (error) {
+        debugPrint('Cockpit asset missing for ${car.id}: $error');
+      }
+      final chaseLeft = await _loadOptionalImage(car.asset('chase_l.png'));
+      final chaseRight = await _loadOptionalImage(car.asset('chase_r.png'));
+      if (!mounted) {
+        for (final image in images) {
+          image.dispose();
+        }
+        cockpit?.dispose();
+        chaseLeft?.dispose();
+        chaseRight?.dispose();
+        return;
+      }
+      _carSprites?.dispose();
+      setState(() {
+        _carSprites = SimCarSprites(
+          chase: images[0],
+          top: images[1],
+          cockpit: cockpit,
+          chaseLeft: chaseLeft,
+          chaseRight: chaseRight,
+          widthMeters: car.widthMeters,
+          lengthMeters: car.lengthMeters,
+          heightMeters: car.heightMeters,
+        );
+      });

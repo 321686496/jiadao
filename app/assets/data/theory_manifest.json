@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 2,
+  "contentVersion": "2026.11",
+  "subjects": [
+    {
+      "subject": 1,
+      "title": "科目一",
+      "exam": {
+        "count": 100,
+        "minutes": 45,
+        "pointsPerQuestion": 1,
+        "passScore": 90
+      },
+      "chapters": [
+        "chapters_km1_c1.json",
+        "chapters_km1_c2.json",
+        "chapters_km1_c3.json",
+        "chapters_km1_c4.json",
+        "chapters_km1_c5.json"
+      ]
+    },
+    {
+      "subject": 4,
+      "title": "科目四",
+      "exam": {
+        "count": 50,
+        "minutes": 30,
+        "pointsPerQuestion": 2,
+        "passScore": 90
+      },
+      "chapters": [
+        "chapters_km4_c1.json",
+        "chapters_km4_c2.json",
+        "chapters_km4_c3.json",
+        "chapters_km4_c4.json"
+      ]
+    }
+  ]
+}

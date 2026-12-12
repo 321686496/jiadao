@@ -1,0 +1,2 @@
+const qs=['parking lot','street','road','driving','garage','outdoor parking','city'];
+for(const q of qs){const u=`https://api.polyhaven.com/assets?t=hdris&q=${encodeURIComponent(q)}`;try{const j=await (await fetch(u)).json();const arr=Array.isArray(j)?j:Object.entries(j);console.log(q,arr.length);for(const x of arr.slice(0,8)){const id=Array.isArray(x)?x[0]:x.id;const n=Array.isArray(x)?x[1]?.name:x.name;console.log(' ',id,n);}}catch(e){console.log(q,e.message);}}

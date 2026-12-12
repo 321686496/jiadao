@@ -1,0 +1,60 @@
+  void _drawBuilding(
+    Canvas canvas,
+    SimCamera cam,
+    double cx,
+    double cz,
+    double w,
+    double d,
+    double h, {
+    Color color = const Color(0xFFD9DCD6),
+    Color? topColor,
+  }) {
+    _drawBox3(canvas, cam, cx, cz, w, d, h, color: color, topColor: topColor);
+    final frontX = cx > engine.scene.startX ? cx - w / 2 - .012 : cx + w / 2 + .012;
+    final cols = math.max(3, (d / 2.0).floor());
+    for (var row = 0; row < 3; row++) {
+      for (var col = 0; col < cols; col++) {
+        final z1 = cz - d * .38 + col * (d * .76 / cols);
+        final z2 = z1 + d * .76 / cols * .62;
+        final y1 = 1.25 + row * 1.78;
+        final y2 = y1 + .92;
+        final pts = [
+          P3(frontX, y1, z1),
+          P3(frontX, y1, z2),
+          P3(frontX, y2, z2),
+          P3(frontX, y2, z1),
+        ];
+        if (pts.map(cam.project).any((e) => e == null)) continue;
+        _poly(canvas, cam, pts, const Color(0xFF47616D).withOpacity(.74),
+            stroke: Colors.black.withOpacity(.18));
+        final shine = [
+          P3(frontX, y1 + .08, z1 + .08),
+          P3(frontX, y1 + .08, z2 - .08),
+          P3(frontX, y2 - .42, z2 - .08),
+          P3(frontX, y2 - .42, z1 + .08),
+        ];
+        _poly(canvas, cam, shine, Colors.white.withOpacity(.10));
+      }
+    }
+    // 入口门与雨棚
+    final door = [
+      P3(frontX, .08, cz - d * .10),
+      P3(frontX, .08, cz + d * .10),
+      P3(frontX, 2.15, cz + d * .10),
+      P3(frontX, 2.15, cz - d * .10),
+    ];
+    _poly(canvas, cam, door, const Color(0xFF28373D).withOpacity(.82));
+    final eave = [
+      P3(frontX, 2.34, cz - d * .16),
+      P3(frontX + (cx > engine.scene.startX ? -.55 : .55), 2.34, cz - d * .16),
+      P3(frontX + (cx > engine.scene.startX ? -.55 : .55), 2.34, cz + d * .16),
+      P3(frontX, 2.34, cz + d * .16),
+    ];
+    _poly(canvas, cam, eave, const Color(0xFF9EA8A2), stroke: Colors.black.withOpacity(.16));
+    // 屋顶空调与设备
+    _drawBox3(canvas, cam, cx - w * .22, cz - d * .15, 2.1, 1.2, .55,
+        y0: h, color: const Color(0xFFB7BDB8));
+    _drawBox3(canvas, cam, cx + w * .18, cz + d * .12, 1.4, 1.0, .42,
+        y0: h, color: const Color(0xFFAEB6B1));
+  }
+

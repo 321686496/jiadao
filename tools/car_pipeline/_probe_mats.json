@@ -1,0 +1,4505 @@
+[
+ {
+  "cullFace": "BACK",
+  "id": "03472c64-4ebb-4188-8cbc-735b5aeb2166",
+  "name": "_2020_Cadillac_CT5_r_glass",
+  "reflection": 0.1,
+  "shadeless": false,
+  "stateSetID": 11,
+  "version": 3,
+  "channels": {
+   "AlphaMask": {
+    "enable": false,
+    "factor": 1,
+    "invert": false
+   },
+   "Opacity": {
+    "enable": true,
+    "factor": 0.6,
+    "type": "alphaBlend",
+    "invert": false,
+    "ior": 1.05,
+    "roughnessFactor": 0,
+    "useMicrosurfaceTexture": true,
+    "useNormalOffset": false,
+    "useAlbedoTint": false,
+    "thinLayer": false,
+    "refractionColor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularHardness": {
+    "enable": true,
+    "factor": 12.5
+   },
+   "BumpMap": {
+    "enable": false,
+    "factor": 1
+   },
+   "Displacement": {
+    "enable": false,
+    "factor": 0
+   },
+   "SubsurfaceTranslucency": {
+    "enable": false,
+    "factor": 1,
+    "thicknessFactor": 5.562342825068658,
+    "color": [
+     1,
+     0.36999999999999983,
+     0.2999999999999998
+    ]
+   },
+   "EmitColor": {
+    "enable": false,
+    "factor": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "type": "additive"
+   },
+   "SubsurfaceScattering": {
+    "enable": false,
+    "factor": 5.562342825068658,
+    "profile": 1
+   },
+   "NormalMap": {
+    "enable": false,
+    "factor": 1,
+    "flipY": true
+   },
+   "AOPBR": {
+    "enable": false,
+    "factor": 1,
+    "occludeSpecular": false
+   },
+   "Matcap": {
+    "enable": true,
+    "factor": 1,
+    "curvature": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "texture": {
+     "magFilter": "LINEAR",
+     "minFilter": "LINEAR_MIPMAP_LINEAR",
+     "wrapS": "REPEAT",
+     "wrapT": "REPEAT",
+     "textureTarget": "TEXTURE_2D",
+     "internalFormat": "RGB",
+     "texCoordUnit": 0,
+     "uid": "35c4d334eded44d8a657f390954a32dd"
+    }
+   },
+   "ClearCoat": {
+    "enable": false,
+    "factor": 1,
+    "tint": [
+     0.914,
+     0.914,
+     0.914
+    ],
+    "thickness": 5,
+    "reflectivity": 0
+   },
+   "ClearCoatNormalMap": {
+    "enable": true,
+    "factor": 1,
+    "flipY": true
+   },
+   "ClearCoatRoughness": {
+    "enable": true,
+    "factor": 0.04
+   },
+   "DiffuseColor": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     0.92549,
+     0.141177,
+     0.141177
+    ]
+   },
+   "DiffuseIntensity": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularColor": {
+    "enable": true,
+    "factor": 0,
+    "color": [
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "DiffusePBR": {
+    "enable": false,
+    "factor": 1,
+    "color": [
+     0.92549,
+     0.141177,
+     0.141177
+    ]
+   },
+   "AlbedoPBR": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     0.92549,
+     0.141177,
+     0.141177
+    ]
+   },
+   "SpecularPBR": {
+    "enable": false,
+    "factor": 0.05,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "GlossinessPBR": {
+    "enable": false,
+    "factor": 0.4
+   },
+   "RoughnessPBR": {
+    "enable": true,
+    "factor": 0.6
+   },
+   "MetalnessPBR": {
+    "enable": true,
+    "factor": 0
+   },
+   "Sheen": {
+    "enable": false,
+    "factor": 1,
+    "colorFactor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SheenRoughness": {
+    "enable": false,
+    "factor": 1
+   },
+   "SpecularF0": {
+    "enable": true,
+    "factor": 0.5
+   },
+   "CavityPBR": {
+    "enable": false,
+    "factor": 1
+   },
+   "Anisotropy": {
+    "enable": false,
+    "factor": 1,
+    "direction": 0,
+    "flipXY": true
+   }
+  }
+ },
+ {
+  "cullFace": "BACK",
+  "id": "0b6a5719-cedf-4604-973a-d99c90be1006",
+  "name": "_2020_Cadillac_CT5_d_red",
+  "reflection": 0.1,
+  "shadeless": false,
+  "stateSetID": 10,
+  "version": 3,
+  "channels": {
+   "AlphaMask": {
+    "enable": false,
+    "factor": 1,
+    "invert": false
+   },
+   "Opacity": {
+    "enable": false,
+    "factor": 1,
+    "type": "alphaBlend",
+    "invert": false,
+    "ior": 1.05,
+    "roughnessFactor": 0,
+    "useMicrosurfaceTexture": true,
+    "useNormalOffset": false,
+    "useAlbedoTint": false,
+    "thinLayer": false,
+    "refractionColor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularHardness": {
+    "enable": true,
+    "factor": 12.5
+   },
+   "BumpMap": {
+    "enable": false,
+    "factor": 1
+   },
+   "Displacement": {
+    "enable": false,
+    "factor": 0
+   },
+   "SubsurfaceTranslucency": {
+    "enable": false,
+    "factor": 1,
+    "thicknessFactor": 5.562342825068658,
+    "color": [
+     1,
+     0.37,
+     0.3
+    ]
+   },
+   "EmitColor": {
+    "enable": false,
+    "factor": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "type": "additive"
+   },
+   "SubsurfaceScattering": {
+    "enable": false,
+    "factor": 5.562342825068658,
+    "profile": 1
+   },
+   "NormalMap": {
+    "enable": false,
+    "factor": 1,
+    "flipY": true
+   },
+   "AOPBR": {
+    "enable": false,
+    "factor": 1,
+    "occludeSpecular": false
+   },
+   "Matcap": {
+    "enable": true,
+    "factor": 1,
+    "curvature": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "texture": {
+     "magFilter": "LINEAR",
+     "minFilter": "LINEAR_MIPMAP_LINEAR",
+     "wrapS": "REPEAT",
+     "wrapT": "REPEAT",
+     "textureTarget": "TEXTURE_2D",
+     "internalFormat": "RGB",
+     "texCoordUnit": 0,
+     "uid": "35c4d334eded44d8a657f390954a32dd"
+    }
+   },
+   "ClearCoat": {
+    "enable": false,
+    "factor": 1,
+    "tint": [
+     0.914,
+     0.914,
+     0.914
+    ],
+    "thickness": 5,
+    "reflectivity": 0
+   },
+   "ClearCoatNormalMap": {
+    "enable": true,
+    "factor": 1,
+    "flipY": true
+   },
+   "ClearCoatRoughness": {
+    "enable": true,
+    "factor": 0.04
+   },
+   "DiffuseColor": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     0.258823,
+     0.0352941,
+     0.0352941
+    ]
+   },
+   "DiffuseIntensity": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularColor": {
+    "enable": true,
+    "factor": 0,
+    "color": [
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "DiffusePBR": {
+    "enable": false,
+    "factor": 1,
+    "color": [
+     0.258823,
+     0.0352941,
+     0.0352941
+    ]
+   },
+   "AlbedoPBR": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     0.258823,
+     0.0352941,
+     0.0352941
+    ]
+   },
+   "SpecularPBR": {
+    "enable": false,
+    "factor": 0.05,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "GlossinessPBR": {
+    "enable": false,
+    "factor": 0.4
+   },
+   "RoughnessPBR": {
+    "enable": true,
+    "factor": 0.6
+   },
+   "MetalnessPBR": {
+    "enable": true,
+    "factor": 0
+   },
+   "Sheen": {
+    "enable": false,
+    "factor": 1,
+    "colorFactor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SheenRoughness": {
+    "enable": false,
+    "factor": 1
+   },
+   "SpecularF0": {
+    "enable": true,
+    "factor": 0.5
+   },
+   "CavityPBR": {
+    "enable": false,
+    "factor": 1
+   },
+   "Anisotropy": {
+    "enable": false,
+    "factor": 1,
+    "direction": 0,
+    "flipXY": true
+   }
+  }
+ },
+ {
+  "cullFace": "BACK",
+  "id": "0e3c0717-9d62-419f-beac-963cd8bc5897",
+  "name": "_2020_Cadillac_CT5_glass",
+  "reflection": 0.1,
+  "shadeless": false,
+  "stateSetID": 12,
+  "version": 3,
+  "channels": {
+   "AlphaMask": {
+    "enable": false,
+    "factor": 1,
+    "invert": false
+   },
+   "Opacity": {
+    "enable": true,
+    "factor": 0.4,
+    "type": "alphaBlend",
+    "invert": false,
+    "ior": 1.05,
+    "roughnessFactor": 0,
+    "useMicrosurfaceTexture": true,
+    "useNormalOffset": false,
+    "useAlbedoTint": false,
+    "thinLayer": false,
+    "refractionColor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularHardness": {
+    "enable": true,
+    "factor": 12.5
+   },
+   "BumpMap": {
+    "enable": false,
+    "factor": 1
+   },
+   "Displacement": {
+    "enable": false,
+    "factor": 0
+   },
+   "SubsurfaceTranslucency": {
+    "enable": false,
+    "factor": 1,
+    "thicknessFactor": 5.562342825068658,
+    "color": [
+     1,
+     0.37,
+     0.3
+    ]
+   },
+   "EmitColor": {
+    "enable": false,
+    "factor": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "type": "additive"
+   },
+   "SubsurfaceScattering": {
+    "enable": false,
+    "factor": 5.562342825068658,
+    "profile": 1
+   },
+   "NormalMap": {
+    "enable": false,
+    "factor": 1,
+    "flipY": true
+   },
+   "AOPBR": {
+    "enable": false,
+    "factor": 1,
+    "occludeSpecular": false
+   },
+   "Matcap": {
+    "enable": true,
+    "factor": 1,
+    "curvature": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "texture": {
+     "magFilter": "LINEAR",
+     "minFilter": "LINEAR_MIPMAP_LINEAR",
+     "wrapS": "REPEAT",
+     "wrapT": "REPEAT",
+     "textureTarget": "TEXTURE_2D",
+     "internalFormat": "RGB",
+     "texCoordUnit": 0,
+     "uid": "35c4d334eded44d8a657f390954a32dd"
+    }
+   },
+   "ClearCoat": {
+    "enable": false,
+    "factor": 1,
+    "tint": [
+     0.914,
+     0.914,
+     0.914
+    ],
+    "thickness": 5,
+    "reflectivity": 0
+   },
+   "ClearCoatNormalMap": {
+    "enable": true,
+    "factor": 1,
+    "flipY": true
+   },
+   "ClearCoatRoughness": {
+    "enable": true,
+    "factor": 0.04
+   },
+   "DiffuseColor": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     0.694118,
+     0.694118,
+     0.694118
+    ]
+   },
+   "DiffuseIntensity": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularColor": {
+    "enable": true,
+    "factor": 0,
+    "color": [
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "DiffusePBR": {
+    "enable": false,
+    "factor": 1,
+    "color": [
+     0.694118,
+     0.694118,
+     0.694118
+    ]
+   },
+   "AlbedoPBR": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     0.694118,
+     0.694118,
+     0.694118
+    ]
+   },
+   "SpecularPBR": {
+    "enable": false,
+    "factor": 0.05,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "GlossinessPBR": {
+    "enable": false,
+    "factor": 0.4
+   },
+   "RoughnessPBR": {
+    "enable": true,
+    "factor": 0.6
+   },
+   "MetalnessPBR": {
+    "enable": true,
+    "factor": 0
+   },
+   "Sheen": {
+    "enable": false,
+    "factor": 1,
+    "colorFactor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SheenRoughness": {
+    "enable": false,
+    "factor": 1
+   },
+   "SpecularF0": {
+    "enable": true,
+    "factor": 0.5
+   },
+   "CavityPBR": {
+    "enable": false,
+    "factor": 1
+   },
+   "Anisotropy": {
+    "enable": false,
+    "factor": 1,
+    "direction": 0,
+    "flipXY": true
+   }
+  }
+ },
+ {
+  "cullFace": "BACK",
+  "id": "118d2474-eda0-4e51-bccf-dd5cceadb733",
+  "name": "_2020_Cadillac_CT5_chrome",
+  "reflection": 0.1,
+  "shadeless": false,
+  "stateSetID": 3,
+  "version": 3,
+  "channels": {
+   "AlphaMask": {
+    "enable": false,
+    "factor": 1,
+    "invert": false
+   },
+   "Opacity": {
+    "enable": false,
+    "factor": 1,
+    "type": "alphaBlend",
+    "invert": false,
+    "ior": 1.05,
+    "roughnessFactor": 0,
+    "useMicrosurfaceTexture": true,
+    "useNormalOffset": false,
+    "useAlbedoTint": false,
+    "thinLayer": false,
+    "refractionColor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularHardness": {
+    "enable": true,
+    "factor": 12.5
+   },
+   "BumpMap": {
+    "enable": false,
+    "factor": 1
+   },
+   "Displacement": {
+    "enable": false,
+    "factor": 0
+   },
+   "SubsurfaceTranslucency": {
+    "enable": false,
+    "factor": 1,
+    "thicknessFactor": 5.562342825068658,
+    "color": [
+     1,
+     0.37,
+     0.3
+    ]
+   },
+   "EmitColor": {
+    "enable": false,
+    "factor": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "type": "additive"
+   },
+   "SubsurfaceScattering": {
+    "enable": false,
+    "factor": 5.562342825068658,
+    "profile": 1
+   },
+   "NormalMap": {
+    "enable": false,
+    "factor": 1,
+    "flipY": true
+   },
+   "AOPBR": {
+    "enable": false,
+    "factor": 1,
+    "occludeSpecular": false
+   },
+   "Matcap": {
+    "enable": true,
+    "factor": 1,
+    "curvature": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "texture": {
+     "magFilter": "LINEAR",
+     "minFilter": "LINEAR_MIPMAP_LINEAR",
+     "wrapS": "REPEAT",
+     "wrapT": "REPEAT",
+     "textureTarget": "TEXTURE_2D",
+     "internalFormat": "RGB",
+     "texCoordUnit": 0,
+     "uid": "35c4d334eded44d8a657f390954a32dd"
+    }
+   },
+   "ClearCoat": {
+    "enable": false,
+    "factor": 1,
+    "tint": [
+     0.914,
+     0.914,
+     0.914
+    ],
+    "thickness": 5,
+    "reflectivity": 0
+   },
+   "ClearCoatNormalMap": {
+    "enable": true,
+    "factor": 1,
+    "flipY": true
+   },
+   "ClearCoatRoughness": {
+    "enable": true,
+    "factor": 0.04
+   },
+   "DiffuseColor": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     0.866667,
+     0.866667,
+     0.866667
+    ]
+   },
+   "DiffuseIntensity": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularColor": {
+    "enable": true,
+    "factor": 0,
+    "color": [
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "DiffusePBR": {
+    "enable": false,
+    "factor": 1,
+    "color": [
+     0.866667,
+     0.866667,
+     0.866667
+    ]
+   },
+   "AlbedoPBR": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     0.866667,
+     0.866667,
+     0.866667
+    ]
+   },
+   "SpecularPBR": {
+    "enable": false,
+    "factor": 0.05,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "GlossinessPBR": {
+    "enable": false,
+    "factor": 0.4
+   },
+   "RoughnessPBR": {
+    "enable": true,
+    "factor": 0.6
+   },
+   "MetalnessPBR": {
+    "enable": true,
+    "factor": 0
+   },
+   "Sheen": {
+    "enable": false,
+    "factor": 1,
+    "colorFactor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SheenRoughness": {
+    "enable": false,
+    "factor": 1
+   },
+   "SpecularF0": {
+    "enable": true,
+    "factor": 0.5
+   },
+   "CavityPBR": {
+    "enable": false,
+    "factor": 1
+   },
+   "Anisotropy": {
+    "enable": false,
+    "factor": 1,
+    "direction": 0,
+    "flipXY": true
+   }
+  }
+ },
+ {
+  "cullFace": "BACK",
+  "id": "1f5dd6e0-1168-456f-9a06-0991ad80fc37",
+  "name": "_2020_Cadillac_CT5_tire_mat4",
+  "reflection": 0.1,
+  "shadeless": false,
+  "stateSetID": 7,
+  "version": 3,
+  "channels": {
+   "AlphaMask": {
+    "enable": false,
+    "factor": 1,
+    "invert": false
+   },
+   "Opacity": {
+    "enable": false,
+    "factor": 1,
+    "type": "alphaBlend",
+    "invert": false,
+    "ior": 1.05,
+    "roughnessFactor": 0,
+    "useMicrosurfaceTexture": true,
+    "useNormalOffset": false,
+    "useAlbedoTint": false,
+    "thinLayer": false,
+    "refractionColor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularHardness": {
+    "enable": true,
+    "factor": 12.5
+   },
+   "BumpMap": {
+    "enable": false,
+    "factor": 1
+   },
+   "Displacement": {
+    "enable": false,
+    "factor": 0
+   },
+   "SubsurfaceTranslucency": {
+    "enable": false,
+    "factor": 1,
+    "thicknessFactor": 5.562342825068658,
+    "color": [
+     1,
+     0.37,
+     0.3
+    ]
+   },
+   "EmitColor": {
+    "enable": false,
+    "factor": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "type": "additive"
+   },
+   "SubsurfaceScattering": {
+    "enable": false,
+    "factor": 5.562342825068658,
+    "profile": 1
+   },
+   "NormalMap": {
+    "enable": false,
+    "factor": 1,
+    "flipY": true
+   },
+   "AOPBR": {
+    "enable": false,
+    "factor": 1,
+    "occludeSpecular": false
+   },
+   "Matcap": {
+    "enable": true,
+    "factor": 1,
+    "curvature": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "texture": {
+     "magFilter": "LINEAR",
+     "minFilter": "LINEAR_MIPMAP_LINEAR",
+     "wrapS": "REPEAT",
+     "wrapT": "REPEAT",
+     "textureTarget": "TEXTURE_2D",
+     "internalFormat": "RGB",
+     "texCoordUnit": 1,
+     "uid": "35c4d334eded44d8a657f390954a32dd"
+    }
+   },
+   "ClearCoat": {
+    "enable": false,
+    "factor": 1,
+    "tint": [
+     0.914,
+     0.914,
+     0.914
+    ],
+    "thickness": 5,
+    "reflectivity": 0
+   },
+   "ClearCoatNormalMap": {
+    "enable": true,
+    "factor": 1,
+    "flipY": true
+   },
+   "ClearCoatRoughness": {
+    "enable": true,
+    "factor": 0.04
+   },
+   "DiffuseColor": {
+    "enable": true,
+    "factor": 1,
+    "texture": {
+     "magFilter": "LINEAR",
+     "minFilter": "LINEAR_MIPMAP_LINEAR",
+     "wrapS": "REPEAT",
+     "wrapT": "REPEAT",
+     "textureTarget": "TEXTURE_2D",
+     "internalFormat": "RGB",
+     "texCoordUnit": 1,
+     "uid": "43e1f9bb64634488b6c27f5dd865ee2e"
+    }
+   },
+   "DiffuseIntensity": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularColor": {
+    "enable": true,
+    "factor": 0,
+    "color": [
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "DiffusePBR": {
+    "enable": false,
+    "factor": 1,
+    "texture": {
+     "magFilter": "LINEAR",
+     "minFilter": "LINEAR_MIPMAP_LINEAR",
+     "wrapS": "REPEAT",
+     "wrapT": "REPEAT",
+     "textureTarget": "TEXTURE_2D",
+     "internalFormat": "RGB",
+     "texCoordUnit": 1,
+     "uid": "43e1f9bb64634488b6c27f5dd865ee2e"
+    }
+   },
+   "AlbedoPBR": {
+    "enable": true,
+    "factor": 1,
+    "texture": {
+     "magFilter": "LINEAR",
+     "minFilter": "LINEAR_MIPMAP_LINEAR",
+     "wrapS": "REPEAT",
+     "wrapT": "REPEAT",
+     "textureTarget": "TEXTURE_2D",
+     "internalFormat": "RGB",
+     "texCoordUnit": 1,
+     "uid": "43e1f9bb64634488b6c27f5dd865ee2e"
+    }
+   },
+   "SpecularPBR": {
+    "enable": false,
+    "factor": 0.05,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "GlossinessPBR": {
+    "enable": false,
+    "factor": 0.4
+   },
+   "RoughnessPBR": {
+    "enable": true,
+    "factor": 0.6
+   },
+   "MetalnessPBR": {
+    "enable": true,
+    "factor": 0
+   },
+   "Sheen": {
+    "enable": false,
+    "factor": 1,
+    "colorFactor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SheenRoughness": {
+    "enable": false,
+    "factor": 1
+   },
+   "SpecularF0": {
+    "enable": true,
+    "factor": 0.5
+   },
+   "CavityPBR": {
+    "enable": false,
+    "factor": 1
+   },
+   "Anisotropy": {
+    "enable": false,
+    "factor": 1,
+    "direction": 0,
+    "flipXY": true
+   }
+  }
+ },
+ {
+  "cullFace": "BACK",
+  "id": "27303b12-31b5-42fe-94f9-19a60cd8c0d7",
+  "name": "_2020_Cadillac_CT5_blue",
+  "reflection": 0.1,
+  "shadeless": false,
+  "stateSetID": 15,
+  "version": 3,
+  "channels": {
+   "AlphaMask": {
+    "enable": false,
+    "factor": 1,
+    "invert": false
+   },
+   "Opacity": {
+    "enable": false,
+    "factor": 1,
+    "type": "alphaBlend",
+    "invert": false,
+    "ior": 1.05,
+    "roughnessFactor": 0,
+    "useMicrosurfaceTexture": true,
+    "useNormalOffset": false,
+    "useAlbedoTint": false,
+    "thinLayer": false,
+    "refractionColor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularHardness": {
+    "enable": true,
+    "factor": 12.5
+   },
+   "BumpMap": {
+    "enable": false,
+    "factor": 1
+   },
+   "Displacement": {
+    "enable": false,
+    "factor": 0
+   },
+   "SubsurfaceTranslucency": {
+    "enable": false,
+    "factor": 1,
+    "thicknessFactor": 5.562342825068658,
+    "color": [
+     1,
+     0.37,
+     0.3
+    ]
+   },
+   "EmitColor": {
+    "enable": false,
+    "factor": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "type": "additive"
+   },
+   "SubsurfaceScattering": {
+    "enable": false,
+    "factor": 5.562342825068658,
+    "profile": 1
+   },
+   "NormalMap": {
+    "enable": false,
+    "factor": 1,
+    "flipY": true
+   },
+   "AOPBR": {
+    "enable": false,
+    "factor": 1,
+    "occludeSpecular": false
+   },
+   "Matcap": {
+    "enable": true,
+    "factor": 1,
+    "curvature": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "texture": {
+     "magFilter": "LINEAR",
+     "minFilter": "LINEAR_MIPMAP_LINEAR",
+     "wrapS": "REPEAT",
+     "wrapT": "REPEAT",
+     "textureTarget": "TEXTURE_2D",
+     "internalFormat": "RGB",
+     "texCoordUnit": 0,
+     "uid": "35c4d334eded44d8a657f390954a32dd"
+    }
+   },
+   "ClearCoat": {
+    "enable": false,
+    "factor": 1,
+    "tint": [
+     0.914,
+     0.914,
+     0.914
+    ],
+    "thickness": 5,
+    "reflectivity": 0
+   },
+   "ClearCoatNormalMap": {
+    "enable": true,
+    "factor": 1,
+    "flipY": true
+   },
+   "ClearCoatRoughness": {
+    "enable": true,
+    "factor": 0.04
+   },
+   "DiffuseColor": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     0.0196078,
+     0.0196078,
+     0.901961
+    ]
+   },
+   "DiffuseIntensity": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularColor": {
+    "enable": true,
+    "factor": 0,
+    "color": [
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "DiffusePBR": {
+    "enable": false,
+    "factor": 1,
+    "color": [
+     0.0196078,
+     0.0196078,
+     0.901961
+    ]
+   },
+   "AlbedoPBR": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     0.0196078,
+     0.0196078,
+     0.901961
+    ]
+   },
+   "SpecularPBR": {
+    "enable": false,
+    "factor": 0.05,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "GlossinessPBR": {
+    "enable": false,
+    "factor": 0.4
+   },
+   "RoughnessPBR": {
+    "enable": true,
+    "factor": 0.6
+   },
+   "MetalnessPBR": {
+    "enable": true,
+    "factor": 0
+   },
+   "Sheen": {
+    "enable": false,
+    "factor": 1,
+    "colorFactor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SheenRoughness": {
+    "enable": false,
+    "factor": 1
+   },
+   "SpecularF0": {
+    "enable": true,
+    "factor": 0.5
+   },
+   "CavityPBR": {
+    "enable": false,
+    "factor": 1
+   },
+   "Anisotropy": {
+    "enable": false,
+    "factor": 1,
+    "direction": 0,
+    "flipXY": true
+   }
+  }
+ },
+ {
+  "cullFace": "BACK",
+  "id": "2ebb248a-0f2d-49c3-9ac3-adb0a663b8b7",
+  "name": "_2020_Cadillac_CT5_black",
+  "reflection": 0.1,
+  "shadeless": false,
+  "stateSetID": 13,
+  "version": 3,
+  "channels": {
+   "AlphaMask": {
+    "enable": false,
+    "factor": 1,
+    "invert": false
+   },
+   "Opacity": {
+    "enable": false,
+    "factor": 1,
+    "type": "alphaBlend",
+    "invert": false,
+    "ior": 1.05,
+    "roughnessFactor": 0,
+    "useMicrosurfaceTexture": true,
+    "useNormalOffset": false,
+    "useAlbedoTint": false,
+    "thinLayer": false,
+    "refractionColor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularHardness": {
+    "enable": true,
+    "factor": 12.5
+   },
+   "BumpMap": {
+    "enable": false,
+    "factor": 1
+   },
+   "Displacement": {
+    "enable": false,
+    "factor": 0
+   },
+   "SubsurfaceTranslucency": {
+    "enable": false,
+    "factor": 1,
+    "thicknessFactor": 5.562342825068658,
+    "color": [
+     1,
+     0.37,
+     0.3
+    ]
+   },
+   "EmitColor": {
+    "enable": false,
+    "factor": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "type": "additive"
+   },
+   "SubsurfaceScattering": {
+    "enable": false,
+    "factor": 5.562342825068658,
+    "profile": 1
+   },
+   "NormalMap": {
+    "enable": false,
+    "factor": 1,
+    "flipY": true
+   },
+   "AOPBR": {
+    "enable": false,
+    "factor": 1,
+    "occludeSpecular": false
+   },
+   "Matcap": {
+    "enable": true,
+    "factor": 1,
+    "curvature": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "texture": {
+     "magFilter": "LINEAR",
+     "minFilter": "LINEAR_MIPMAP_LINEAR",
+     "wrapS": "REPEAT",
+     "wrapT": "REPEAT",
+     "textureTarget": "TEXTURE_2D",
+     "internalFormat": "RGB",
+     "texCoordUnit": 0,
+     "uid": "35c4d334eded44d8a657f390954a32dd"
+    }
+   },
+   "ClearCoat": {
+    "enable": false,
+    "factor": 1,
+    "tint": [
+     0.914,
+     0.914,
+     0.914
+    ],
+    "thickness": 5,
+    "reflectivity": 0
+   },
+   "ClearCoatNormalMap": {
+    "enable": true,
+    "factor": 1,
+    "flipY": true
+   },
+   "ClearCoatRoughness": {
+    "enable": true,
+    "factor": 0.04
+   },
+   "DiffuseColor": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "DiffuseIntensity": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularColor": {
+    "enable": true,
+    "factor": 0,
+    "color": [
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "DiffusePBR": {
+    "enable": false,
+    "factor": 1,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "AlbedoPBR": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "SpecularPBR": {
+    "enable": false,
+    "factor": 0.05,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "GlossinessPBR": {
+    "enable": false,
+    "factor": 0.4
+   },
+   "RoughnessPBR": {
+    "enable": true,
+    "factor": 0.6
+   },
+   "MetalnessPBR": {
+    "enable": true,
+    "factor": 0
+   },
+   "Sheen": {
+    "enable": false,
+    "factor": 1,
+    "colorFactor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SheenRoughness": {
+    "enable": false,
+    "factor": 1
+   },
+   "SpecularF0": {
+    "enable": true,
+    "factor": 0.5
+   },
+   "CavityPBR": {
+    "enable": false,
+    "factor": 1
+   },
+   "Anisotropy": {
+    "enable": false,
+    "factor": 1,
+    "direction": 0,
+    "flipXY": true
+   }
+  }
+ },
+ {
+  "cullFace": "BACK",
+  "id": "5a2df4b4-ee3c-4876-8ba3-377c5c2268e1",
+  "name": "_2020_Cadillac_CT5_yellow",
+  "reflection": 0.1,
+  "shadeless": false,
+  "stateSetID": 19,
+  "version": 3,
+  "channels": {
+   "AlphaMask": {
+    "enable": false,
+    "factor": 1,
+    "invert": false
+   },
+   "Opacity": {
+    "enable": false,
+    "factor": 1,
+    "type": "alphaBlend",
+    "invert": false,
+    "ior": 1.05,
+    "roughnessFactor": 0,
+    "useMicrosurfaceTexture": true,
+    "useNormalOffset": false,
+    "useAlbedoTint": false,
+    "thinLayer": false,
+    "refractionColor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularHardness": {
+    "enable": true,
+    "factor": 12.5
+   },
+   "BumpMap": {
+    "enable": false,
+    "factor": 1
+   },
+   "Displacement": {
+    "enable": false,
+    "factor": 0
+   },
+   "SubsurfaceTranslucency": {
+    "enable": false,
+    "factor": 1,
+    "thicknessFactor": 5.562342825068658,
+    "color": [
+     1,
+     0.37,
+     0.3
+    ]
+   },
+   "EmitColor": {
+    "enable": false,
+    "factor": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "type": "additive"
+   },
+   "SubsurfaceScattering": {
+    "enable": false,
+    "factor": 5.562342825068658,
+    "profile": 1
+   },
+   "NormalMap": {
+    "enable": false,
+    "factor": 1,
+    "flipY": true
+   },
+   "AOPBR": {
+    "enable": false,
+    "factor": 1,
+    "occludeSpecular": false
+   },
+   "Matcap": {
+    "enable": true,
+    "factor": 1,
+    "curvature": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "texture": {
+     "magFilter": "LINEAR",
+     "minFilter": "LINEAR_MIPMAP_LINEAR",
+     "wrapS": "REPEAT",
+     "wrapT": "REPEAT",
+     "textureTarget": "TEXTURE_2D",
+     "internalFormat": "RGB",
+     "texCoordUnit": 0,
+     "uid": "35c4d334eded44d8a657f390954a32dd"
+    }
+   },
+   "ClearCoat": {
+    "enable": false,
+    "factor": 1,
+    "tint": [
+     0.914,
+     0.914,
+     0.914
+    ],
+    "thickness": 5,
+    "reflectivity": 0
+   },
+   "ClearCoatNormalMap": {
+    "enable": true,
+    "factor": 1,
+    "flipY": true
+   },
+   "ClearCoatRoughness": {
+    "enable": true,
+    "factor": 0.04
+   },
+   "DiffuseColor": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     0.960784,
+     0.694118,
+     0.0470588
+    ]
+   },
+   "DiffuseIntensity": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularColor": {
+    "enable": true,
+    "factor": 0,
+    "color": [
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "DiffusePBR": {
+    "enable": false,
+    "factor": 1,
+    "color": [
+     0.960784,
+     0.694118,
+     0.0470588
+    ]
+   },
+   "AlbedoPBR": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     0.960784,
+     0.694118,
+     0.0470588
+    ]
+   },
+   "SpecularPBR": {
+    "enable": false,
+    "factor": 0.05,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "GlossinessPBR": {
+    "enable": false,
+    "factor": 0.4
+   },
+   "RoughnessPBR": {
+    "enable": true,
+    "factor": 0.6
+   },
+   "MetalnessPBR": {
+    "enable": true,
+    "factor": 0
+   },
+   "Sheen": {
+    "enable": false,
+    "factor": 1,
+    "colorFactor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SheenRoughness": {
+    "enable": false,
+    "factor": 1
+   },
+   "SpecularF0": {
+    "enable": true,
+    "factor": 0.5
+   },
+   "CavityPBR": {
+    "enable": false,
+    "factor": 1
+   },
+   "Anisotropy": {
+    "enable": false,
+    "factor": 1,
+    "direction": 0,
+    "flipXY": true
+   }
+  }
+ },
+ {
+  "cullFace": "BACK",
+  "id": "5b69c1f4-7fd9-4166-b107-c241580c1285",
+  "name": "_2020_Cadillac_CT5_d_glass",
+  "reflection": 0.1,
+  "shadeless": false,
+  "stateSetID": 14,
+  "version": 3,
+  "channels": {
+   "AlphaMask": {
+    "enable": false,
+    "factor": 1,
+    "invert": false
+   },
+   "Opacity": {
+    "enable": false,
+    "factor": 1,
+    "type": "alphaBlend",
+    "invert": false,
+    "ior": 1.05,
+    "roughnessFactor": 0,
+    "useMicrosurfaceTexture": true,
+    "useNormalOffset": false,
+    "useAlbedoTint": false,
+    "thinLayer": false,
+    "refractionColor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularHardness": {
+    "enable": true,
+    "factor": 12.5
+   },
+   "BumpMap": {
+    "enable": false,
+    "factor": 1
+   },
+   "Displacement": {
+    "enable": false,
+    "factor": 0
+   },
+   "SubsurfaceTranslucency": {
+    "enable": false,
+    "factor": 1,
+    "thicknessFactor": 5.562342825068658,
+    "color": [
+     1,
+     0.37,
+     0.3
+    ]
+   },
+   "EmitColor": {
+    "enable": false,
+    "factor": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "type": "additive"
+   },
+   "SubsurfaceScattering": {
+    "enable": false,
+    "factor": 5.562342825068658,
+    "profile": 1
+   },
+   "NormalMap": {
+    "enable": false,
+    "factor": 1,
+    "flipY": true
+   },
+   "AOPBR": {
+    "enable": false,
+    "factor": 1,
+    "occludeSpecular": false
+   },
+   "Matcap": {
+    "enable": true,
+    "factor": 1,
+    "curvature": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "texture": {
+     "magFilter": "LINEAR",
+     "minFilter": "LINEAR_MIPMAP_LINEAR",
+     "wrapS": "REPEAT",
+     "wrapT": "REPEAT",
+     "textureTarget": "TEXTURE_2D",
+     "internalFormat": "RGB",
+     "texCoordUnit": 0,
+     "uid": "35c4d334eded44d8a657f390954a32dd"
+    }
+   },
+   "ClearCoat": {
+    "enable": false,
+    "factor": 1,
+    "tint": [
+     0.914,
+     0.914,
+     0.914
+    ],
+    "thickness": 5,
+    "reflectivity": 0
+   },
+   "ClearCoatNormalMap": {
+    "enable": true,
+    "factor": 1,
+    "flipY": true
+   },
+   "ClearCoatRoughness": {
+    "enable": true,
+    "factor": 0.04
+   },
+   "DiffuseColor": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "DiffuseIntensity": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularColor": {
+    "enable": true,
+    "factor": 0,
+    "color": [
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "DiffusePBR": {
+    "enable": false,
+    "factor": 1,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "AlbedoPBR": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "SpecularPBR": {
+    "enable": false,
+    "factor": 0.05,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "GlossinessPBR": {
+    "enable": false,
+    "factor": 0.4
+   },
+   "RoughnessPBR": {
+    "enable": true,
+    "factor": 0.6
+   },
+   "MetalnessPBR": {
+    "enable": true,
+    "factor": 0
+   },
+   "Sheen": {
+    "enable": false,
+    "factor": 1,
+    "colorFactor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SheenRoughness": {
+    "enable": false,
+    "factor": 1
+   },
+   "SpecularF0": {
+    "enable": true,
+    "factor": 0.5
+   },
+   "CavityPBR": {
+    "enable": false,
+    "factor": 1
+   },
+   "Anisotropy": {
+    "enable": false,
+    "factor": 1,
+    "direction": 0,
+    "flipXY": true
+   }
+  }
+ },
+ {
+  "cullFace": "BACK",
+  "id": "65ab9b26-6c15-4ea2-820d-9495f4e1282f",
+  "name": "_2020_Cadillac_CT5_interior",
+  "reflection": 0.1,
+  "shadeless": false,
+  "stateSetID": 16,
+  "version": 3,
+  "channels": {
+   "AlphaMask": {
+    "enable": false,
+    "factor": 1,
+    "invert": false
+   },
+   "Opacity": {
+    "enable": false,
+    "factor": 1,
+    "type": "alphaBlend",
+    "invert": false,
+    "ior": 1.05,
+    "roughnessFactor": 0,
+    "useMicrosurfaceTexture": true,
+    "useNormalOffset": false,
+    "useAlbedoTint": false,
+    "thinLayer": false,
+    "refractionColor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularHardness": {
+    "enable": true,
+    "factor": 12.5
+   },
+   "BumpMap": {
+    "enable": false,
+    "factor": 1
+   },
+   "Displacement": {
+    "enable": false,
+    "factor": 0
+   },
+   "SubsurfaceTranslucency": {
+    "enable": false,
+    "factor": 1,
+    "thicknessFactor": 5.562342825068658,
+    "color": [
+     1,
+     0.37,
+     0.3
+    ]
+   },
+   "EmitColor": {
+    "enable": false,
+    "factor": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "type": "additive"
+   },
+   "SubsurfaceScattering": {
+    "enable": false,
+    "factor": 5.562342825068658,
+    "profile": 1
+   },
+   "NormalMap": {
+    "enable": false,
+    "factor": 1,
+    "flipY": true
+   },
+   "AOPBR": {
+    "enable": false,
+    "factor": 1,
+    "occludeSpecular": false
+   },
+   "Matcap": {
+    "enable": true,
+    "factor": 1,
+    "curvature": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "texture": {
+     "magFilter": "LINEAR",
+     "minFilter": "LINEAR_MIPMAP_LINEAR",
+     "wrapS": "REPEAT",
+     "wrapT": "REPEAT",
+     "textureTarget": "TEXTURE_2D",
+     "internalFormat": "RGB",
+     "texCoordUnit": 0,
+     "uid": "35c4d334eded44d8a657f390954a32dd"
+    }
+   },
+   "ClearCoat": {
+    "enable": false,
+    "factor": 1,
+    "tint": [
+     0.914,
+     0.914,
+     0.914
+    ],
+    "thickness": 5,
+    "reflectivity": 0
+   },
+   "ClearCoatNormalMap": {
+    "enable": true,
+    "factor": 1,
+    "flipY": true
+   },
+   "ClearCoatRoughness": {
+    "enable": true,
+    "factor": 0.04
+   },
+   "DiffuseColor": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     0.286274,
+     0.286274,
+     0.286274
+    ]
+   },
+   "DiffuseIntensity": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularColor": {
+    "enable": true,
+    "factor": 0,
+    "color": [
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "DiffusePBR": {
+    "enable": false,
+    "factor": 1,
+    "color": [
+     0.286274,
+     0.286274,
+     0.286274
+    ]
+   },
+   "AlbedoPBR": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     0.286274,
+     0.286274,
+     0.286274
+    ]
+   },
+   "SpecularPBR": {
+    "enable": false,
+    "factor": 0.05,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "GlossinessPBR": {
+    "enable": false,
+    "factor": 0.4
+   },
+   "RoughnessPBR": {
+    "enable": true,
+    "factor": 0.6
+   },
+   "MetalnessPBR": {
+    "enable": true,
+    "factor": 0
+   },
+   "Sheen": {
+    "enable": false,
+    "factor": 1,
+    "colorFactor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SheenRoughness": {
+    "enable": false,
+    "factor": 1
+   },
+   "SpecularF0": {
+    "enable": true,
+    "factor": 0.5
+   },
+   "CavityPBR": {
+    "enable": false,
+    "factor": 1
+   },
+   "Anisotropy": {
+    "enable": false,
+    "factor": 1,
+    "direction": 0,
+    "flipXY": true
+   }
+  }
+ },
+ {
+  "cullFace": "BACK",
+  "id": "767d9099-5753-4394-92f3-b9d85e15a4e3",
+  "name": "_2020_Cadillac_CT5_red",
+  "reflection": 0.1,
+  "shadeless": false,
+  "stateSetID": 18,
+  "version": 3,
+  "channels": {
+   "AlphaMask": {
+    "enable": false,
+    "factor": 1,
+    "invert": false
+   },
+   "Opacity": {
+    "enable": false,
+    "factor": 1,
+    "type": "alphaBlend",
+    "invert": false,
+    "ior": 1.05,
+    "roughnessFactor": 0,
+    "useMicrosurfaceTexture": true,
+    "useNormalOffset": false,
+    "useAlbedoTint": false,
+    "thinLayer": false,
+    "refractionColor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularHardness": {
+    "enable": true,
+    "factor": 12.5
+   },
+   "BumpMap": {
+    "enable": false,
+    "factor": 1
+   },
+   "Displacement": {
+    "enable": false,
+    "factor": 0
+   },
+   "SubsurfaceTranslucency": {
+    "enable": false,
+    "factor": 1,
+    "thicknessFactor": 5.562342825068658,
+    "color": [
+     1,
+     0.37,
+     0.3
+    ]
+   },
+   "EmitColor": {
+    "enable": false,
+    "factor": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "type": "additive"
+   },
+   "SubsurfaceScattering": {
+    "enable": false,
+    "factor": 5.562342825068658,
+    "profile": 1
+   },
+   "NormalMap": {
+    "enable": false,
+    "factor": 1,
+    "flipY": true
+   },
+   "AOPBR": {
+    "enable": false,
+    "factor": 1,
+    "occludeSpecular": false
+   },
+   "Matcap": {
+    "enable": true,
+    "factor": 1,
+    "curvature": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "texture": {
+     "magFilter": "LINEAR",
+     "minFilter": "LINEAR_MIPMAP_LINEAR",
+     "wrapS": "REPEAT",
+     "wrapT": "REPEAT",
+     "textureTarget": "TEXTURE_2D",
+     "internalFormat": "RGB",
+     "texCoordUnit": 0,
+     "uid": "35c4d334eded44d8a657f390954a32dd"
+    }
+   },
+   "ClearCoat": {
+    "enable": false,
+    "factor": 1,
+    "tint": [
+     0.914,
+     0.914,
+     0.914
+    ],
+    "thickness": 5,
+    "reflectivity": 0
+   },
+   "ClearCoatNormalMap": {
+    "enable": true,
+    "factor": 1,
+    "flipY": true
+   },
+   "ClearCoatRoughness": {
+    "enable": true,
+    "factor": 0.04
+   },
+   "DiffuseColor": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     0.831372,
+     0.105882,
+     0.105882
+    ]
+   },
+   "DiffuseIntensity": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularColor": {
+    "enable": true,
+    "factor": 0,
+    "color": [
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "DiffusePBR": {
+    "enable": false,
+    "factor": 1,
+    "color": [
+     0.831372,
+     0.105882,
+     0.105882
+    ]
+   },
+   "AlbedoPBR": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     0.831372,
+     0.105882,
+     0.105882
+    ]
+   },
+   "SpecularPBR": {
+    "enable": false,
+    "factor": 0.05,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "GlossinessPBR": {
+    "enable": false,
+    "factor": 0.4
+   },
+   "RoughnessPBR": {
+    "enable": true,
+    "factor": 0.6
+   },
+   "MetalnessPBR": {
+    "enable": true,
+    "factor": 0
+   },
+   "Sheen": {
+    "enable": false,
+    "factor": 1,
+    "colorFactor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SheenRoughness": {
+    "enable": false,
+    "factor": 1
+   },
+   "SpecularF0": {
+    "enable": true,
+    "factor": 0.5
+   },
+   "CavityPBR": {
+    "enable": false,
+    "factor": 1
+   },
+   "Anisotropy": {
+    "enable": false,
+    "factor": 1,
+    "direction": 0,
+    "flipXY": true
+   }
+  }
+ },
+ {
+  "cullFace": "BACK",
+  "id": "8523cc77-cba5-4968-b8a0-a36c9aab38ee",
+  "name": "_2020_Cadillac_CT5_o_glass",
+  "reflection": 0.1,
+  "shadeless": false,
+  "stateSetID": 21,
+  "version": 3,
+  "channels": {
+   "AlphaMask": {
+    "enable": false,
+    "factor": 1,
+    "invert": false
+   },
+   "Opacity": {
+    "enable": true,
+    "factor": 0.6,
+    "type": "alphaBlend",
+    "invert": false,
+    "ior": 1.05,
+    "roughnessFactor": 0,
+    "useMicrosurfaceTexture": true,
+    "useNormalOffset": false,
+    "useAlbedoTint": false,
+    "thinLayer": false,
+    "refractionColor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularHardness": {
+    "enable": true,
+    "factor": 12.5
+   },
+   "BumpMap": {
+    "enable": false,
+    "factor": 1
+   },
+   "Displacement": {
+    "enable": false,
+    "factor": 0
+   },
+   "SubsurfaceTranslucency": {
+    "enable": false,
+    "factor": 1,
+    "thicknessFactor": 5.562342825068658,
+    "color": [
+     1,
+     0.37,
+     0.3
+    ]
+   },
+   "EmitColor": {
+    "enable": false,
+    "factor": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "type": "additive"
+   },
+   "SubsurfaceScattering": {
+    "enable": false,
+    "factor": 5.562342825068658,
+    "profile": 1
+   },
+   "NormalMap": {
+    "enable": false,
+    "factor": 1,
+    "flipY": true
+   },
+   "AOPBR": {
+    "enable": false,
+    "factor": 1,
+    "occludeSpecular": false
+   },
+   "Matcap": {
+    "enable": true,
+    "factor": 1,
+    "curvature": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "texture": {
+     "magFilter": "LINEAR",
+     "minFilter": "LINEAR_MIPMAP_LINEAR",
+     "wrapS": "REPEAT",
+     "wrapT": "REPEAT",
+     "textureTarget": "TEXTURE_2D",
+     "internalFormat": "RGB",
+     "texCoordUnit": 0,
+     "uid": "35c4d334eded44d8a657f390954a32dd"
+    }
+   },
+   "ClearCoat": {
+    "enable": false,
+    "factor": 1,
+    "tint": [
+     0.914,
+     0.914,
+     0.914
+    ],
+    "thickness": 5,
+    "reflectivity": 0
+   },
+   "ClearCoatNormalMap": {
+    "enable": true,
+    "factor": 1,
+    "flipY": true
+   },
+   "ClearCoatRoughness": {
+    "enable": true,
+    "factor": 0.04
+   },
+   "DiffuseColor": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     0.992157,
+     0.290196,
+     0.0156863
+    ]
+   },
+   "DiffuseIntensity": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularColor": {
+    "enable": true,
+    "factor": 0,
+    "color": [
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "DiffusePBR": {
+    "enable": false,
+    "factor": 1,
+    "color": [
+     0.992157,
+     0.290196,
+     0.0156863
+    ]
+   },
+   "AlbedoPBR": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     0.992157,
+     0.290196,
+     0.0156863
+    ]
+   },
+   "SpecularPBR": {
+    "enable": false,
+    "factor": 0.05,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "GlossinessPBR": {
+    "enable": false,
+    "factor": 0.4
+   },
+   "RoughnessPBR": {
+    "enable": true,
+    "factor": 0.6
+   },
+   "MetalnessPBR": {
+    "enable": true,
+    "factor": 0
+   },
+   "Sheen": {
+    "enable": false,
+    "factor": 1,
+    "colorFactor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SheenRoughness": {
+    "enable": false,
+    "factor": 1
+   },
+   "SpecularF0": {
+    "enable": true,
+    "factor": 0.5
+   },
+   "CavityPBR": {
+    "enable": false,
+    "factor": 1
+   },
+   "Anisotropy": {
+    "enable": false,
+    "factor": 1,
+    "direction": 0,
+    "flipXY": true
+   }
+  }
+ },
+ {
+  "cullFace": "BACK",
+  "id": "98de1807-ce32-4652-8f8c-2cb78c595938",
+  "name": "_2020_Cadillac_CT5_vd_glass",
+  "reflection": 0.1,
+  "shadeless": false,
+  "stateSetID": 17,
+  "version": 3,
+  "channels": {
+   "AlphaMask": {
+    "enable": false,
+    "factor": 1,
+    "invert": false
+   },
+   "Opacity": {
+    "enable": false,
+    "factor": 1,
+    "type": "alphaBlend",
+    "invert": false,
+    "ior": 1.05,
+    "roughnessFactor": 0,
+    "useMicrosurfaceTexture": true,
+    "useNormalOffset": false,
+    "useAlbedoTint": false,
+    "thinLayer": false,
+    "refractionColor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularHardness": {
+    "enable": true,
+    "factor": 12.5
+   },
+   "BumpMap": {
+    "enable": false,
+    "factor": 1
+   },
+   "Displacement": {
+    "enable": false,
+    "factor": 0
+   },
+   "SubsurfaceTranslucency": {
+    "enable": false,
+    "factor": 1,
+    "thicknessFactor": 5.562342825068658,
+    "color": [
+     1,
+     0.37,
+     0.3
+    ]
+   },
+   "EmitColor": {
+    "enable": false,
+    "factor": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "type": "additive"
+   },
+   "SubsurfaceScattering": {
+    "enable": false,
+    "factor": 5.562342825068658,
+    "profile": 1
+   },
+   "NormalMap": {
+    "enable": false,
+    "factor": 1,
+    "flipY": true
+   },
+   "AOPBR": {
+    "enable": false,
+    "factor": 1,
+    "occludeSpecular": false
+   },
+   "Matcap": {
+    "enable": true,
+    "factor": 1,
+    "curvature": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "texture": {
+     "magFilter": "LINEAR",
+     "minFilter": "LINEAR_MIPMAP_LINEAR",
+     "wrapS": "REPEAT",
+     "wrapT": "REPEAT",
+     "textureTarget": "TEXTURE_2D",
+     "internalFormat": "RGB",
+     "texCoordUnit": 0,
+     "uid": "35c4d334eded44d8a657f390954a32dd"
+    }
+   },
+   "ClearCoat": {
+    "enable": false,
+    "factor": 1,
+    "tint": [
+     0.914,
+     0.914,
+     0.914
+    ],
+    "thickness": 5,
+    "reflectivity": 0
+   },
+   "ClearCoatNormalMap": {
+    "enable": true,
+    "factor": 1,
+    "flipY": true
+   },
+   "ClearCoatRoughness": {
+    "enable": true,
+    "factor": 0.04
+   },
+   "DiffuseColor": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "DiffuseIntensity": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularColor": {
+    "enable": true,
+    "factor": 0,
+    "color": [
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "DiffusePBR": {
+    "enable": false,
+    "factor": 1,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "AlbedoPBR": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     0,
+     0,
+     0
+    ]
+   },
+   "SpecularPBR": {
+    "enable": false,
+    "factor": 0.05,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "GlossinessPBR": {
+    "enable": false,
+    "factor": 0.4
+   },
+   "RoughnessPBR": {
+    "enable": true,
+    "factor": 0.6
+   },
+   "MetalnessPBR": {
+    "enable": true,
+    "factor": 0
+   },
+   "Sheen": {
+    "enable": false,
+    "factor": 1,
+    "colorFactor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SheenRoughness": {
+    "enable": false,
+    "factor": 1
+   },
+   "SpecularF0": {
+    "enable": true,
+    "factor": 0.5
+   },
+   "CavityPBR": {
+    "enable": false,
+    "factor": 1
+   },
+   "Anisotropy": {
+    "enable": false,
+    "factor": 1,
+    "direction": 0,
+    "flipXY": true
+   }
+  }
+ },
+ {
+  "cullFace": "BACK",
+  "id": "98eae0ae-330c-447c-8135-3ef9497a4092",
+  "name": "_2020_Cadillac_CT5_calipers",
+  "reflection": 0.1,
+  "shadeless": false,
+  "stateSetID": 6,
+  "version": 3,
+  "channels": {
+   "AlphaMask": {
+    "enable": false,
+    "factor": 1,
+    "invert": false
+   },
+   "Opacity": {
+    "enable": false,
+    "factor": 1,
+    "type": "alphaBlend",
+    "invert": false,
+    "ior": 1.05,
+    "roughnessFactor": 0,
+    "useMicrosurfaceTexture": true,
+    "useNormalOffset": false,
+    "useAlbedoTint": false,
+    "thinLayer": false,
+    "refractionColor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularHardness": {
+    "enable": true,
+    "factor": 12.5
+   },
+   "BumpMap": {
+    "enable": false,
+    "factor": 1
+   },
+   "Displacement": {
+    "enable": false,
+    "factor": 0
+   },
+   "SubsurfaceTranslucency": {
+    "enable": false,
+    "factor": 1,
+    "thicknessFactor": 5.562342825068658,
+    "color": [
+     1,
+     0.37,
+     0.3
+    ]
+   },
+   "EmitColor": {
+    "enable": false,
+    "factor": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "type": "additive"
+   },
+   "SubsurfaceScattering": {
+    "enable": false,
+    "factor": 5.562342825068658,
+    "profile": 1
+   },
+   "NormalMap": {
+    "enable": false,
+    "factor": 1,
+    "flipY": true
+   },
+   "AOPBR": {
+    "enable": false,
+    "factor": 1,
+    "occludeSpecular": false
+   },
+   "Matcap": {
+    "enable": true,
+    "factor": 1,
+    "curvature": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "texture": {
+     "magFilter": "LINEAR",
+     "minFilter": "LINEAR_MIPMAP_LINEAR",
+     "wrapS": "REPEAT",
+     "wrapT": "REPEAT",
+     "textureTarget": "TEXTURE_2D",
+     "internalFormat": "RGB",
+     "texCoordUnit": 0,
+     "uid": "35c4d334eded44d8a657f390954a32dd"
+    }
+   },
+   "ClearCoat": {
+    "enable": false,
+    "factor": 1,
+    "tint": [
+     0.914,
+     0.914,
+     0.914
+    ],
+    "thickness": 5,
+    "reflectivity": 0
+   },
+   "ClearCoatNormalMap": {
+    "enable": true,
+    "factor": 1,
+    "flipY": true
+   },
+   "ClearCoatRoughness": {
+    "enable": true,
+    "factor": 0.04
+   },
+   "DiffuseColor": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     0.831372,
+     0.105882,
+     0.105882
+    ]
+   },
+   "DiffuseIntensity": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularColor": {
+    "enable": true,
+    "factor": 0,
+    "color": [
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "DiffusePBR": {
+    "enable": false,
+    "factor": 1,
+    "color": [
+     0.831372,
+     0.105882,
+     0.105882
+    ]
+   },
+   "AlbedoPBR": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     0.831372,
+     0.105882,
+     0.105882
+    ]
+   },
+   "SpecularPBR": {
+    "enable": false,
+    "factor": 0.05,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "GlossinessPBR": {
+    "enable": false,
+    "factor": 0.4
+   },
+   "RoughnessPBR": {
+    "enable": true,
+    "factor": 0.6
+   },
+   "MetalnessPBR": {
+    "enable": true,
+    "factor": 0
+   },
+   "Sheen": {
+    "enable": false,
+    "factor": 1,
+    "colorFactor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SheenRoughness": {
+    "enable": false,
+    "factor": 1
+   },
+   "SpecularF0": {
+    "enable": true,
+    "factor": 0.5
+   },
+   "CavityPBR": {
+    "enable": false,
+    "factor": 1
+   },
+   "Anisotropy": {
+    "enable": false,
+    "factor": 1,
+    "direction": 0,
+    "flipXY": true
+   }
+  }
+ },
+ {
+  "cullFace": "BACK",
+  "id": "a085f80d-6770-4687-8879-1fc5fe68ea96",
+  "name": "_2020_Cadillac_CT5_black_matt",
+  "reflection": 0.1,
+  "shadeless": false,
+  "stateSetID": 5,
+  "version": 3,
+  "channels": {
+   "AlphaMask": {
+    "enable": false,
+    "factor": 1,
+    "invert": false
+   },
+   "Opacity": {
+    "enable": false,
+    "factor": 1,
+    "type": "alphaBlend",
+    "invert": false,
+    "ior": 1.05,
+    "roughnessFactor": 0,
+    "useMicrosurfaceTexture": true,
+    "useNormalOffset": false,
+    "useAlbedoTint": false,
+    "thinLayer": false,
+    "refractionColor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularHardness": {
+    "enable": true,
+    "factor": 12.5
+   },
+   "BumpMap": {
+    "enable": false,
+    "factor": 1
+   },
+   "Displacement": {
+    "enable": false,
+    "factor": 0
+   },
+   "SubsurfaceTranslucency": {
+    "enable": false,
+    "factor": 1,
+    "thicknessFactor": 5.562342825068658,
+    "color": [
+     1,
+     0.37,
+     0.3
+    ]
+   },
+   "EmitColor": {
+    "enable": false,
+    "factor": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "type": "additive"
+   },
+   "SubsurfaceScattering": {
+    "enable": false,
+    "factor": 5.562342825068658,
+    "profile": 1
+   },
+   "NormalMap": {
+    "enable": false,
+    "factor": 1,
+    "flipY": true
+   },
+   "AOPBR": {
+    "enable": false,
+    "factor": 1,
+    "occludeSpecular": false
+   },
+   "Matcap": {
+    "enable": true,
+    "factor": 1,
+    "curvature": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "texture": {
+     "magFilter": "LINEAR",
+     "minFilter": "LINEAR_MIPMAP_LINEAR",
+     "wrapS": "REPEAT",
+     "wrapT": "REPEAT",
+     "textureTarget": "TEXTURE_2D",
+     "internalFormat": "RGB",
+     "texCoordUnit": 0,
+     "uid": "35c4d334eded44d8a657f390954a32dd"
+    }
+   },
+   "ClearCoat": {
+    "enable": false,
+    "factor": 1,
+    "tint": [
+     0.914,
+     0.914,
+     0.914
+    ],
+    "thickness": 5,
+    "reflectivity": 0
+   },
+   "ClearCoatNormalMap": {
+    "enable": true,
+    "factor": 1,
+    "flipY": true
+   },
+   "ClearCoatRoughness": {
+    "enable": true,
+    "factor": 0.04
+   },
+   "DiffuseColor": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     0.109804,
+     0.109804,
+     0.109804
+    ]
+   },
+   "DiffuseIntensity": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularColor": {
+    "enable": true,
+    "factor": 0,
+    "color": [
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "DiffusePBR": {
+    "enable": false,
+    "factor": 1,
+    "color": [
+     0.109804,
+     0.109804,
+     0.109804
+    ]
+   },
+   "AlbedoPBR": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     0.109804,
+     0.109804,
+     0.109804
+    ]
+   },
+   "SpecularPBR": {
+    "enable": false,
+    "factor": 0.05,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "GlossinessPBR": {
+    "enable": false,
+    "factor": 0.4
+   },
+   "RoughnessPBR": {
+    "enable": true,
+    "factor": 0.6
+   },
+   "MetalnessPBR": {
+    "enable": true,
+    "factor": 0
+   },
+   "Sheen": {
+    "enable": false,
+    "factor": 1,
+    "colorFactor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SheenRoughness": {
+    "enable": false,
+    "factor": 1
+   },
+   "SpecularF0": {
+    "enable": true,
+    "factor": 0.5
+   },
+   "CavityPBR": {
+    "enable": false,
+    "factor": 1
+   },
+   "Anisotropy": {
+    "enable": false,
+    "factor": 1,
+    "direction": 0,
+    "flipXY": true
+   }
+  }
+ },
+ {
+  "cullFace": "BACK",
+  "id": "ab2b3865-e7ae-4d9e-b0d8-fc6ef82f3532",
+  "name": "_2020_Cadillac_CT5_body",
+  "reflection": 0.1,
+  "shadeless": false,
+  "stateSetID": 8,
+  "version": 3,
+  "channels": {
+   "AlphaMask": {
+    "enable": false,
+    "factor": 1,
+    "invert": false
+   },
+   "Opacity": {
+    "enable": false,
+    "factor": 1,
+    "type": "alphaBlend",
+    "invert": false,
+    "ior": 1.05,
+    "roughnessFactor": 0,
+    "useMicrosurfaceTexture": true,
+    "useNormalOffset": false,
+    "useAlbedoTint": false,
+    "thinLayer": false,
+    "refractionColor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularHardness": {
+    "enable": true,
+    "factor": 12.5
+   },
+   "BumpMap": {
+    "enable": false,
+    "factor": 1
+   },
+   "Displacement": {
+    "enable": false,
+    "factor": 0
+   },
+   "SubsurfaceTranslucency": {
+    "enable": false,
+    "factor": 1,
+    "thicknessFactor": 5.562342825068658,
+    "color": [
+     1,
+     0.36999999999999983,
+     0.2999999999999998
+    ]
+   },
+   "EmitColor": {
+    "enable": false,
+    "factor": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "type": "additive"
+   },
+   "SubsurfaceScattering": {
+    "enable": false,
+    "factor": 5.562342825068658,
+    "profile": 1
+   },
+   "NormalMap": {
+    "enable": false,
+    "factor": 1,
+    "flipY": true
+   },
+   "AOPBR": {
+    "enable": false,
+    "factor": 1,
+    "occludeSpecular": false
+   },
+   "Matcap": {
+    "enable": true,
+    "factor": 1,
+    "curvature": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "texture": {
+     "magFilter": "LINEAR",
+     "minFilter": "LINEAR_MIPMAP_LINEAR",
+     "wrapS": "REPEAT",
+     "wrapT": "REPEAT",
+     "textureTarget": "TEXTURE_2D",
+     "internalFormat": "RGB",
+     "texCoordUnit": 0,
+     "uid": "35c4d334eded44d8a657f390954a32dd"
+    }
+   },
+   "ClearCoat": {
+    "enable": false,
+    "factor": 1,
+    "tint": [
+     0.914,
+     0.914,
+     0.914
+    ],
+    "thickness": 5,
+    "reflectivity": 0
+   },
+   "ClearCoatNormalMap": {
+    "enable": true,
+    "factor": 1,
+    "flipY": true
+   },
+   "ClearCoatRoughness": {
+    "enable": true,
+    "factor": 0.04
+   },
+   "DiffuseColor": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     0.301961,
+     0.301961,
+     0.301961
+    ]
+   },
+   "DiffuseIntensity": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularColor": {
+    "enable": true,
+    "factor": 0,
+    "color": [
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "DiffusePBR": {
+    "enable": false,
+    "factor": 1,
+    "color": [
+     0.301961,
+     0.301961,
+     0.301961
+    ]
+   },
+   "AlbedoPBR": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     1,
+     0,
+     0
+    ]
+   },
+   "SpecularPBR": {
+    "enable": false,
+    "factor": 0.05,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "GlossinessPBR": {
+    "enable": false,
+    "factor": 0.4
+   },
+   "RoughnessPBR": {
+    "enable": true,
+    "factor": 0.6
+   },
+   "MetalnessPBR": {
+    "enable": true,
+    "factor": 0
+   },
+   "Sheen": {
+    "enable": false,
+    "factor": 1,
+    "colorFactor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SheenRoughness": {
+    "enable": false,
+    "factor": 1
+   },
+   "SpecularF0": {
+    "enable": true,
+    "factor": 0.5
+   },
+   "CavityPBR": {
+    "enable": false,
+    "factor": 1
+   },
+   "Anisotropy": {
+    "enable": false,
+    "factor": 1,
+    "direction": 0,
+    "flipXY": true
+   }
+  }
+ },
+ {
+  "cullFace": "BACK",
+  "id": "b701d642-737a-41b0-b6a5-f86594f9addb",
+  "name": "_2020_Cadillac_CT5_brakes1",
+  "reflection": 0.1,
+  "shadeless": false,
+  "stateSetID": 4,
+  "version": 3,
+  "channels": {
+   "AlphaMask": {
+    "enable": false,
+    "factor": 1,
+    "invert": false
+   },
+   "Opacity": {
+    "enable": false,
+    "factor": 1,
+    "type": "alphaBlend",
+    "invert": false,
+    "ior": 1.05,
+    "roughnessFactor": 0,
+    "useMicrosurfaceTexture": true,
+    "useNormalOffset": false,
+    "useAlbedoTint": false,
+    "thinLayer": false,
+    "refractionColor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularHardness": {
+    "enable": true,
+    "factor": 12.5
+   },
+   "BumpMap": {
+    "enable": false,
+    "factor": 1
+   },
+   "Displacement": {
+    "enable": false,
+    "factor": 0
+   },
+   "SubsurfaceTranslucency": {
+    "enable": false,
+    "factor": 1,
+    "thicknessFactor": 5.562342825068658,
+    "color": [
+     1,
+     0.37,
+     0.3
+    ]
+   },
+   "EmitColor": {
+    "enable": false,
+    "factor": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "type": "additive"
+   },
+   "SubsurfaceScattering": {
+    "enable": false,
+    "factor": 5.562342825068658,
+    "profile": 1
+   },
+   "NormalMap": {
+    "enable": false,
+    "factor": 1,
+    "flipY": true
+   },
+   "AOPBR": {
+    "enable": false,
+    "factor": 1,
+    "occludeSpecular": false
+   },
+   "Matcap": {
+    "enable": true,
+    "factor": 1,
+    "curvature": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "texture": {
+     "magFilter": "LINEAR",
+     "minFilter": "LINEAR_MIPMAP_LINEAR",
+     "wrapS": "REPEAT",
+     "wrapT": "REPEAT",
+     "textureTarget": "TEXTURE_2D",
+     "internalFormat": "RGB",
+     "texCoordUnit": 1,
+     "uid": "35c4d334eded44d8a657f390954a32dd"
+    }
+   },
+   "ClearCoat": {
+    "enable": false,
+    "factor": 1,
+    "tint": [
+     0.914,
+     0.914,
+     0.914
+    ],
+    "thickness": 5,
+    "reflectivity": 0
+   },
+   "ClearCoatNormalMap": {
+    "enable": true,
+    "factor": 1,
+    "flipY": true
+   },
+   "ClearCoatRoughness": {
+    "enable": true,
+    "factor": 0.04
+   },
+   "DiffuseColor": {
+    "enable": true,
+    "factor": 1,
+    "texture": {
+     "magFilter": "LINEAR",
+     "minFilter": "LINEAR_MIPMAP_LINEAR",
+     "wrapS": "REPEAT",
+     "wrapT": "REPEAT",
+     "textureTarget": "TEXTURE_2D",
+     "internalFormat": "RGB",
+     "texCoordUnit": 1,
+     "uid": "efc0c152067345adb35f12059521693f"
+    }
+   },
+   "DiffuseIntensity": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularColor": {
+    "enable": true,
+    "factor": 0,
+    "color": [
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "DiffusePBR": {
+    "enable": false,
+    "factor": 1,
+    "texture": {
+     "magFilter": "LINEAR",
+     "minFilter": "LINEAR_MIPMAP_LINEAR",
+     "wrapS": "REPEAT",
+     "wrapT": "REPEAT",
+     "textureTarget": "TEXTURE_2D",
+     "internalFormat": "RGB",
+     "texCoordUnit": 1,
+     "uid": "efc0c152067345adb35f12059521693f"
+    }
+   },
+   "AlbedoPBR": {
+    "enable": true,
+    "factor": 1,
+    "texture": {
+     "magFilter": "LINEAR",
+     "minFilter": "LINEAR_MIPMAP_LINEAR",
+     "wrapS": "REPEAT",
+     "wrapT": "REPEAT",
+     "textureTarget": "TEXTURE_2D",
+     "internalFormat": "RGB",
+     "texCoordUnit": 1,
+     "uid": "efc0c152067345adb35f12059521693f"
+    }
+   },
+   "SpecularPBR": {
+    "enable": false,
+    "factor": 0.05,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "GlossinessPBR": {
+    "enable": false,
+    "factor": 0.4
+   },
+   "RoughnessPBR": {
+    "enable": true,
+    "factor": 0.6
+   },
+   "MetalnessPBR": {
+    "enable": true,
+    "factor": 0
+   },
+   "Sheen": {
+    "enable": false,
+    "factor": 1,
+    "colorFactor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SheenRoughness": {
+    "enable": false,
+    "factor": 1
+   },
+   "SpecularF0": {
+    "enable": true,
+    "factor": 0.5
+   },
+   "CavityPBR": {
+    "enable": false,
+    "factor": 1
+   },
+   "Anisotropy": {
+    "enable": false,
+    "factor": 1,
+    "direction": 0,
+    "flipXY": true
+   }
+  }
+ },
+ {
+  "cullFace": "BACK",
+  "id": "bc240fa0-ef2a-41e4-9f14-87c10c91de7c",
+  "name": "_2020_Cadillac_CT5_black_shiny",
+  "reflection": 0.1,
+  "shadeless": false,
+  "stateSetID": 9,
+  "version": 3,
+  "channels": {
+   "AlphaMask": {
+    "enable": false,
+    "factor": 1,
+    "invert": false
+   },
+   "Opacity": {
+    "enable": false,
+    "factor": 1,
+    "type": "alphaBlend",
+    "invert": false,
+    "ior": 1.05,
+    "roughnessFactor": 0,
+    "useMicrosurfaceTexture": true,
+    "useNormalOffset": false,
+    "useAlbedoTint": false,
+    "thinLayer": false,
+    "refractionColor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularHardness": {
+    "enable": true,
+    "factor": 12.5
+   },
+   "BumpMap": {
+    "enable": false,
+    "factor": 1
+   },
+   "Displacement": {
+    "enable": false,
+    "factor": 0
+   },
+   "SubsurfaceTranslucency": {
+    "enable": false,
+    "factor": 1,
+    "thicknessFactor": 5.562342825068658,
+    "color": [
+     1,
+     0.37,
+     0.3
+    ]
+   },
+   "EmitColor": {
+    "enable": false,
+    "factor": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "type": "additive"
+   },
+   "SubsurfaceScattering": {
+    "enable": false,
+    "factor": 5.562342825068658,
+    "profile": 1
+   },
+   "NormalMap": {
+    "enable": false,
+    "factor": 1,
+    "flipY": true
+   },
+   "AOPBR": {
+    "enable": false,
+    "factor": 1,
+    "occludeSpecular": false
+   },
+   "Matcap": {
+    "enable": true,
+    "factor": 1,
+    "curvature": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "texture": {
+     "magFilter": "LINEAR",
+     "minFilter": "LINEAR_MIPMAP_LINEAR",
+     "wrapS": "REPEAT",
+     "wrapT": "REPEAT",
+     "textureTarget": "TEXTURE_2D",
+     "internalFormat": "RGB",
+     "texCoordUnit": 0,
+     "uid": "35c4d334eded44d8a657f390954a32dd"
+    }
+   },
+   "ClearCoat": {
+    "enable": false,
+    "factor": 1,
+    "tint": [
+     0.914,
+     0.914,
+     0.914
+    ],
+    "thickness": 5,
+    "reflectivity": 0
+   },
+   "ClearCoatNormalMap": {
+    "enable": true,
+    "factor": 1,
+    "flipY": true
+   },
+   "ClearCoatRoughness": {
+    "enable": true,
+    "factor": 0.04
+   },
+   "DiffuseColor": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     0.105882,
+     0.105882,
+     0.105882
+    ]
+   },
+   "DiffuseIntensity": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularColor": {
+    "enable": true,
+    "factor": 0,
+    "color": [
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "DiffusePBR": {
+    "enable": false,
+    "factor": 1,
+    "color": [
+     0.105882,
+     0.105882,
+     0.105882
+    ]
+   },
+   "AlbedoPBR": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     0.105882,
+     0.105882,
+     0.105882
+    ]
+   },
+   "SpecularPBR": {
+    "enable": false,
+    "factor": 0.05,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "GlossinessPBR": {
+    "enable": false,
+    "factor": 0.4
+   },
+   "RoughnessPBR": {
+    "enable": true,
+    "factor": 0.6
+   },
+   "MetalnessPBR": {
+    "enable": true,
+    "factor": 0
+   },
+   "Sheen": {
+    "enable": false,
+    "factor": 1,
+    "colorFactor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SheenRoughness": {
+    "enable": false,
+    "factor": 1
+   },
+   "SpecularF0": {
+    "enable": true,
+    "factor": 0.5
+   },
+   "CavityPBR": {
+    "enable": false,
+    "factor": 1
+   },
+   "Anisotropy": {
+    "enable": false,
+    "factor": 1,
+    "direction": 0,
+    "flipXY": true
+   }
+  }
+ },
+ {
+  "cullFace": "BACK",
+  "id": "cac90fb4-eebc-4fe4-a273-04c459600955",
+  "name": "_2020_Cadillac_CT5_silver",
+  "reflection": 0.1,
+  "shadeless": false,
+  "stateSetID": 2,
+  "version": 3,
+  "channels": {
+   "AlphaMask": {
+    "enable": false,
+    "factor": 1,
+    "invert": false
+   },
+   "Opacity": {
+    "enable": false,
+    "factor": 1,
+    "type": "alphaBlend",
+    "invert": false,
+    "ior": 1.05,
+    "roughnessFactor": 0,
+    "useMicrosurfaceTexture": true,
+    "useNormalOffset": false,
+    "useAlbedoTint": false,
+    "thinLayer": false,
+    "refractionColor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularHardness": {
+    "enable": true,
+    "factor": 12.5
+   },
+   "BumpMap": {
+    "enable": false,
+    "factor": 1
+   },
+   "Displacement": {
+    "enable": false,
+    "factor": 0
+   },
+   "SubsurfaceTranslucency": {
+    "enable": false,
+    "factor": 1,
+    "thicknessFactor": 5.562342825068658,
+    "color": [
+     1,
+     0.37,
+     0.3
+    ]
+   },
+   "EmitColor": {
+    "enable": false,
+    "factor": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "type": "additive"
+   },
+   "SubsurfaceScattering": {
+    "enable": false,
+    "factor": 5.562342825068658,
+    "profile": 1
+   },
+   "NormalMap": {
+    "enable": false,
+    "factor": 1,
+    "flipY": true
+   },
+   "AOPBR": {
+    "enable": false,
+    "factor": 1,
+    "occludeSpecular": false
+   },
+   "Matcap": {
+    "enable": true,
+    "factor": 1,
+    "curvature": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "texture": {
+     "magFilter": "LINEAR",
+     "minFilter": "LINEAR_MIPMAP_LINEAR",
+     "wrapS": "REPEAT",
+     "wrapT": "REPEAT",
+     "textureTarget": "TEXTURE_2D",
+     "internalFormat": "RGB",
+     "texCoordUnit": 0,
+     "uid": "35c4d334eded44d8a657f390954a32dd"
+    }
+   },
+   "ClearCoat": {
+    "enable": false,
+    "factor": 1,
+    "tint": [
+     0.914,
+     0.914,
+     0.914
+    ],
+    "thickness": 5,
+    "reflectivity": 0
+   },
+   "ClearCoatNormalMap": {
+    "enable": true,
+    "factor": 1,
+    "flipY": true
+   },
+   "ClearCoatRoughness": {
+    "enable": true,
+    "factor": 0.04
+   },
+   "DiffuseColor": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     0.670588,
+     0.670588,
+     0.670588
+    ]
+   },
+   "DiffuseIntensity": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularColor": {
+    "enable": true,
+    "factor": 0,
+    "color": [
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "DiffusePBR": {
+    "enable": false,
+    "factor": 1,
+    "color": [
+     0.670588,
+     0.670588,
+     0.670588
+    ]
+   },
+   "AlbedoPBR": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     0.670588,
+     0.670588,
+     0.670588
+    ]
+   },
+   "SpecularPBR": {
+    "enable": false,
+    "factor": 0.05,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "GlossinessPBR": {
+    "enable": false,
+    "factor": 0.4
+   },
+   "RoughnessPBR": {
+    "enable": true,
+    "factor": 0.6
+   },
+   "MetalnessPBR": {
+    "enable": true,
+    "factor": 0
+   },
+   "Sheen": {
+    "enable": false,
+    "factor": 1,
+    "colorFactor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SheenRoughness": {
+    "enable": false,
+    "factor": 1
+   },
+   "SpecularF0": {
+    "enable": true,
+    "factor": 0.5
+   },
+   "CavityPBR": {
+    "enable": false,
+    "factor": 1
+   },
+   "Anisotropy": {
+    "enable": false,
+    "factor": 1,
+    "direction": 0,
+    "flipXY": true
+   }
+  }
+ },
+ {
+  "cullFace": "BACK",
+  "id": "d51e69fd-9e20-46c1-a09e-835816eb0d23",
+  "name": "edge_color000255",
+  "reflection": 0.1,
+  "shadeless": false,
+  "stateSetID": 1,
+  "version": 3,
+  "channels": {
+   "AlphaMask": {
+    "enable": false,
+    "factor": 1,
+    "invert": false
+   },
+   "Opacity": {
+    "enable": false,
+    "factor": 1,
+    "type": "alphaBlend",
+    "invert": false,
+    "ior": 1.05,
+    "roughnessFactor": 0,
+    "useMicrosurfaceTexture": true,
+    "useNormalOffset": false,
+    "useAlbedoTint": false,
+    "thinLayer": false,
+    "refractionColor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularHardness": {
+    "enable": true,
+    "factor": 12.5
+   },
+   "BumpMap": {
+    "enable": false,
+    "factor": 1
+   },
+   "Displacement": {
+    "enable": false,
+    "factor": 0
+   },
+   "SubsurfaceTranslucency": {
+    "enable": false,
+    "factor": 1,
+    "thicknessFactor": 5.562342825068658,
+    "color": [
+     1,
+     0.36999999999999983,
+     0.2999999999999998
+    ]
+   },
+   "EmitColor": {
+    "enable": false,
+    "factor": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "type": "additive"
+   },
+   "SubsurfaceScattering": {
+    "enable": false,
+    "factor": 5.562342825068658,
+    "profile": 1
+   },
+   "NormalMap": {
+    "enable": false,
+    "factor": 1,
+    "flipY": true
+   },
+   "AOPBR": {
+    "enable": false,
+    "factor": 1,
+    "occludeSpecular": false
+   },
+   "Matcap": {
+    "enable": true,
+    "factor": 1,
+    "curvature": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "texture": {
+     "magFilter": "LINEAR",
+     "minFilter": "LINEAR_MIPMAP_LINEAR",
+     "wrapS": "REPEAT",
+     "wrapT": "REPEAT",
+     "textureTarget": "TEXTURE_2D",
+     "internalFormat": "RGB",
+     "texCoordUnit": 0,
+     "uid": "35c4d334eded44d8a657f390954a32dd"
+    }
+   },
+   "ClearCoat": {
+    "enable": false,
+    "factor": 1,
+    "tint": [
+     0.914,
+     0.914,
+     0.914
+    ],
+    "thickness": 5,
+    "reflectivity": 0
+   },
+   "ClearCoatNormalMap": {
+    "enable": true,
+    "factor": 1,
+    "flipY": true
+   },
+   "ClearCoatRoughness": {
+    "enable": true,
+    "factor": 0.04
+   },
+   "DiffuseColor": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "DiffuseIntensity": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularColor": {
+    "enable": true,
+    "factor": 0,
+    "color": [
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "DiffusePBR": {
+    "enable": false,
+    "factor": 1,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "AlbedoPBR": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularPBR": {
+    "enable": false,
+    "factor": 0.05,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "GlossinessPBR": {
+    "enable": false,
+    "factor": 0.4
+   },
+   "RoughnessPBR": {
+    "enable": true,
+    "factor": 0.6
+   },
+   "MetalnessPBR": {
+    "enable": true,
+    "factor": 0
+   },
+   "Sheen": {
+    "enable": false,
+    "factor": 1,
+    "colorFactor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SheenRoughness": {
+    "enable": false,
+    "factor": 1
+   },
+   "SpecularF0": {
+    "enable": true,
+    "factor": 0.5
+   },
+   "CavityPBR": {
+    "enable": false,
+    "factor": 1
+   },
+   "Anisotropy": {
+    "enable": false,
+    "factor": 1,
+    "direction": 0,
+    "flipXY": true
+   }
+  }
+ },
+ {
+  "cullFace": "BACK",
+  "id": "fdda8ece-0c51-47bf-827f-788843ed461b",
+  "name": "_2020_Cadillac_CT5_orange",
+  "reflection": 0.1,
+  "shadeless": false,
+  "stateSetID": 20,
+  "version": 3,
+  "channels": {
+   "AlphaMask": {
+    "enable": false,
+    "factor": 1,
+    "invert": false
+   },
+   "Opacity": {
+    "enable": false,
+    "factor": 1,
+    "type": "alphaBlend",
+    "invert": false,
+    "ior": 1.05,
+    "roughnessFactor": 0,
+    "useMicrosurfaceTexture": true,
+    "useNormalOffset": false,
+    "useAlbedoTint": false,
+    "thinLayer": false,
+    "refractionColor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularHardness": {
+    "enable": true,
+    "factor": 12.5
+   },
+   "BumpMap": {
+    "enable": false,
+    "factor": 1
+   },
+   "Displacement": {
+    "enable": false,
+    "factor": 0
+   },
+   "SubsurfaceTranslucency": {
+    "enable": false,
+    "factor": 1,
+    "thicknessFactor": 5.562342825068658,
+    "color": [
+     1,
+     0.37,
+     0.3
+    ]
+   },
+   "EmitColor": {
+    "enable": false,
+    "factor": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "type": "additive"
+   },
+   "SubsurfaceScattering": {
+    "enable": false,
+    "factor": 5.562342825068658,
+    "profile": 1
+   },
+   "NormalMap": {
+    "enable": false,
+    "factor": 1,
+    "flipY": true
+   },
+   "AOPBR": {
+    "enable": false,
+    "factor": 1,
+    "occludeSpecular": false
+   },
+   "Matcap": {
+    "enable": true,
+    "factor": 1,
+    "curvature": 0,
+    "color": [
+     1,
+     1,
+     1
+    ],
+    "texture": {
+     "magFilter": "LINEAR",
+     "minFilter": "LINEAR_MIPMAP_LINEAR",
+     "wrapS": "REPEAT",
+     "wrapT": "REPEAT",
+     "textureTarget": "TEXTURE_2D",
+     "internalFormat": "RGB",
+     "texCoordUnit": 0,
+     "uid": "35c4d334eded44d8a657f390954a32dd"
+    }
+   },
+   "ClearCoat": {
+    "enable": false,
+    "factor": 1,
+    "tint": [
+     0.914,
+     0.914,
+     0.914
+    ],
+    "thickness": 5,
+    "reflectivity": 0
+   },
+   "ClearCoatNormalMap": {
+    "enable": true,
+    "factor": 1,
+    "flipY": true
+   },
+   "ClearCoatRoughness": {
+    "enable": true,
+    "factor": 0.04
+   },
+   "DiffuseColor": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     0.941176,
+     0.419608,
+     0.105882
+    ]
+   },
+   "DiffuseIntensity": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SpecularColor": {
+    "enable": true,
+    "factor": 0,
+    "color": [
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "DiffusePBR": {
+    "enable": false,
+    "factor": 1,
+    "color": [
+     0.941176,
+     0.419608,
+     0.105882
+    ]
+   },
+   "AlbedoPBR": {
+    "enable": true,
+    "factor": 1,
+    "color": [
+     0.941176,
+     0.419608,
+     0.105882
+    ]
+   },
+   "SpecularPBR": {
+    "enable": false,
+    "factor": 0.05,
+    "color": [
+     1,
+     1,
+     1
+    ]
+   },
+   "GlossinessPBR": {
+    "enable": false,
+    "factor": 0.4
+   },
+   "RoughnessPBR": {
+    "enable": true,
+    "factor": 0.6
+   },
+   "MetalnessPBR": {
+    "enable": true,
+    "factor": 0
+   },
+   "Sheen": {
+    "enable": false,
+    "factor": 1,
+    "colorFactor": [
+     1,
+     1,
+     1
+    ]
+   },
+   "SheenRoughness": {
+    "enable": false,
+    "factor": 1
+   },
+   "SpecularF0": {
+    "enable": true,
+    "factor": 0.5
+   },
+   "CavityPBR": {
+    "enable": false,
+    "factor": 1
+   },
+   "Anisotropy": {
+    "enable": false,
+    "factor": 1,
+    "direction": 0,
+    "flipXY": true
+   }
+  }
+ }
+]

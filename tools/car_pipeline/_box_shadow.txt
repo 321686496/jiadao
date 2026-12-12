@@ -1,0 +1,10 @@
+    // 低角度阳光投下的接触阴影，让道具真正落在地面上
+    final shadowPts = b
+        .map((e) => cam.project(P3(e.x + .55, e.y + .012, e.z + .38)))
+        .toList();
+    if (!shadowPts.any((e) => e == null)) {
+      canvas.drawPath(
+        Path()..addPolygon(shadowPts.cast<Offset>(), true),
+        Paint()..color = Colors.black.withOpacity(.12),
+      );
+    }

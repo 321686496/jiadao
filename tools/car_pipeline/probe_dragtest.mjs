@@ -1,0 +1,28 @@
+import { chromium } from 'playwright-core';
+const browser = await chromium.connectOverCDP('http://127.0.0.1:9225');
+const ctx = browser.contexts()[0];
+const page = await ctx.newPage();
+await page.addInitScript(() => { for (const C of [window.WebGLRenderingContext, window.WebGL2RenderingContext]) { if (!C) continue; const o=C.prototype.getParameter; C.prototype.getParameter=function(p){ if(p===37445)return'NVIDIA Corporation'; if(p===37446)return'NVIDIA GeForce RTX 4090/PCIe/SSE2'; return o.call(this,p); }; } });
+await page.setViewportSize({width:1000,height:800});
+await page.goto('file:///E:/Project/jiakaobaodian/tools/car_pipeline/viewer_host.html');
+await page.evaluate(() => new Promise((resolve,reject)=>{
+  const iframe=document.getElementById('viewer'); iframe.style.width='1000px'; iframe.style.height='800px';
+  const c=new Sketchfab(iframe); const t=setTimeout(()=>reject(new Error('to')),120000);
+  c.init('04925f2cea0c4090a58d13d88e3f16d9',{autostart:1,transparent:1,continuousRender:1,ui_infos:0,ui_controls:0,ui_stop:0,ui_watermark:0,ui_annotations:0,ui_hint:0,success(api){ window.__api=api; api.addEventListener('viewerready',()=>{clearTimeout(t);api.removeAllAnnotations(()=>{});resolve();}); api.start(); },error(e){clearTimeout(t);reject(new Error(String(e)));}});
+}));
+await page.waitForTimeout(3500);
+const c0 = await page.evaluate(()=>new Promise(r=>window.__api.getCameraLookAt((e,c)=>r(c))));
+console.log('c0', c0.position.map(v=>+v.toFixed(2)).join(','), c0.target.map(v=>+v.toFixed(2)).join(','));
+const T=c0.target, P=c0.position;
+const dx=P[0]-T[0],dy=P[1]-T[1],l=Math.hypot(dx,dy),a=[dx/l,dy/l,0];
+const pos=[T[0]+a[0]*30,T[1]+a[1]*30,T[2]];
+await page.evaluate(({pos,tgt})=>new Promise(r=>window.__api.setCameraLookAt(pos,tgt,0,()=>r())),{pos,tgt:T});
+await page.waitForTimeout(1200);
+const c1 = await page.evaluate(()=>new Promise(r=>window.__api.getCameraLookAt((e,c)=>r(c))));
+console.log('c1', c1.position.map(v=>+v.toFixed(2)).join(','));
+await page.mouse.move(500,400); await page.mouse.down(); await page.mouse.move(500,400+150,{steps:30}); await page.mouse.up();
+await page.waitForTimeout(1500);
+const c2 = await page.evaluate(()=>new Promise(r=>window.__api.getCameraLookAt((e,c)=>r(c))));
+console.log('c2', c2.position.map(v=>+v.toFixed(2)).join(','));
+await page.screenshot({path:'tools/car_pipeline/dragtest.png',omitBackground:true});
+await page.close();

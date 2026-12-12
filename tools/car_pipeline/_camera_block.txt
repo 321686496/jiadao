@@ -1,0 +1,29 @@
+    final focal = chase
+        ? size.height * 1.02 * engine.camFovScale
+        : size.height * (realCockpit ? .77 : .92);
+    final basePitch = chase ? .27 : (realCockpit ? .10 : .13);
+    final pitch = (basePitch + engine.viewPitchOffset).clamp(-.02, .48).toDouble();
+    final heading = engine.heading;
+    // 车外：镜头在车后上方，并带转向滞后与高速轻微抖动；车内：驾驶员眼位
+    final chaseYaw = engine.camYaw + engine.viewYawOffset;
+    final shakeX = chase ? math.sin(engine.elapsed * 21) * engine.speed.abs() * .012 : 0.0;
+    final shakeY = chase ? math.cos(engine.elapsed * 17) * engine.speed.abs() * .008 : 0.0;
+    final eye = chase
+        ? P3(
+            engine.x - math.sin(chaseYaw) * engine.camDist + math.cos(chaseYaw) * engine.steer * .8,
+            engine.camHeight + engine.bodyBob,
+            engine.z - math.cos(chaseYaw) * engine.camDist - math.sin(chaseYaw) * engine.steer * .8,
+          )
+        : P3(engine.x + math.sin(heading) * .15, 1.32, engine.z + math.cos(heading) * .15);
+    // 挂倒挡时车内镜头随之后转，便于观察库位
+    final yaw = chase
+        ? chaseYaw
+        : (((engine.gear == 'R') ? heading + math.pi : heading) + engine.viewYawOffset);
+    // 真实座舱整体上移，让仪表台与方向盘避开底部控制台；
+    // 场景相机同步下移，挡风玻璃内的地平线仍然对齐。
+    final center = Offset(
+      size.width / 2 + shakeX,
+      size.height * (chase ? .50 : (realCockpit ? .37 : .46)) + shakeY,
+    );
+    final cam = SimCamera(yaw: yaw, pitch: pitch, focal: focal, center: center, eye: eye);
+    final horizon = center.dy - focal * math.tan(pitch);

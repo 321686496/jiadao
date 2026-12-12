@@ -1,0 +1,2485 @@
+{
+  "subject": 1,
+  "chapter": {
+    "id": "km1-c3",
+    "title": "安全行车与文明驾驶基础",
+    "questions": [
+      {
+        "id": "km1-0141",
+        "type": "single",
+        "stem": "驾驶人上车起步前绕车一周检查的主要目的是什么？",
+        "options": [
+          "查看是否有人盗取燃油",
+          "查看车辆周围有无障碍物、行人以及轮胎和灯光状况",
+          "检查车辆外观是否美观",
+          "确认车辆是否已被他人占用"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "起步前绕车检查可以发现车下的儿童、宠物、石块等障碍物，同时观察轮胎气压、车身有无渗漏、灯光是否完好。车头车尾存在视野盲区，仅靠后视镜无法完全发现危险。",
+        "tags": [
+          "起步"
+        ],
+        "citation": "《道路交通安全法》第二十一条",
+        "knowledgePointId": "km1-c3-kp01",
+        "knowledgePoint": "起步",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0142",
+        "type": "judge",
+        "stem": "车辆起步时只要前方没有障碍物，就可以不观察后方交通情况直接起步。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "起步前必须通过后视镜和侧头观察确认后方及侧方没有来车和行人，并开启左转向灯。突然起步会使后方非机动车或机动车措手不及，是城市道路常见的剐蹭原因。",
+        "tags": [
+          "起步"
+        ],
+        "citation": "《道路交通安全法实施条例》第五十条",
+        "knowledgePointId": "km1-c3-kp01",
+        "knowledgePoint": "起步",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0143",
+        "type": "single",
+        "stem": "行车中保持安全车距的主要作用是什么？",
+        "options": [
+          "减少燃油消耗",
+          "便于后车超越",
+          "避免被其他车辆加塞",
+          "为发现危险后的反应和制动留出足够的距离"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "从发现险情到踩下制动踏板存在反应时间，车辆在此期间仍以原速行驶。保持安全车距可以为反应和制动提供缓冲空间，前车突然减速时才有足够距离避免追尾。",
+        "tags": [
+          "安全车距"
+        ],
+        "citation": "《道路交通安全法》第四十三条",
+        "knowledgePointId": "km1-c3-kp02",
+        "knowledgePoint": "安全车距",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0144",
+        "type": "judge",
+        "stem": "为防止其他车辆加塞，跟车时应当尽量缩短与前车的距离。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "跟车过近会大幅压缩反应和制动距离，前车一旦紧急制动就必然追尾，也容易因前车遮挡视线而无法预判前方路况。保持足够车距才是安全与效率兼顾的做法。",
+        "tags": [
+          "安全车距"
+        ],
+        "citation": "《道路交通安全法》第四十三条",
+        "knowledgePointId": "km1-c3-kp02",
+        "knowledgePoint": "安全车距",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0145",
+        "type": "single",
+        "stem": "雨天在湿滑路面上行驶，应当怎样控制车速和车距？",
+        "options": [
+          "紧跟前车以免被加塞",
+          "降低车速并加大跟车距离",
+          "保持晴天的车速和车距",
+          "提高车速尽快通过雨区"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "雨天轮胎与路面之间容易形成水膜，附着力明显下降，制动距离可比干燥路面延长一倍以上。应降低车速、加大跟车距离，避免急加速、急制动和急打方向。",
+        "tags": [
+          "雨天行车"
+        ],
+        "citation": "《道路交通安全法》第四十二条",
+        "knowledgePointId": "km1-c3-kp03",
+        "knowledgePoint": "雨天行车",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0146",
+        "type": "single",
+        "stem": "雨天在湿滑路面上，车辆的制动距离与干燥路面相比会怎样？",
+        "options": [
+          "基本不变",
+          "先缩短后延长",
+          "明显延长",
+          "明显缩短"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "雨水使轮胎与路面之间的摩擦系数下降，制动时车轮更容易抱死或滑动，制动距离明显延长。因此雨天必须降低车速、提前制动，并适当加大与前车的距离。",
+        "tags": [
+          "雨天行车"
+        ],
+        "citation": "《道路交通安全法》第四十二条",
+        "knowledgePointId": "km1-c3-kp03",
+        "knowledgePoint": "雨天行车",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0147",
+        "type": "single",
+        "stem": "在高速公路上遇能见度小于100米的雾天，最高时速不得超过多少？",
+        "options": [
+          "每小时60公里",
+          "每小时80公里",
+          "每小时100公里",
+          "每小时40公里"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "《道路交通安全法实施条例》第八十一条规定，能见度小于100米时，应开启雾灯、近光灯、示廓灯、前后位灯和危险报警闪光灯，车速不得超过每小时40公里，并与前车保持50米以上距离。",
+        "tags": [
+          "雾天行车"
+        ],
+        "citation": "《道路交通安全法实施条例》第八十一条",
+        "knowledgePointId": "km1-c3-kp04",
+        "knowledgePoint": "雾天行车",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0148",
+        "type": "judge",
+        "stem": "雾天行驶时开启远光灯可以看得更远，因此应当使用远光灯。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "雾由大量悬浮水滴组成，远光灯光线会被水滴反射形成白色光幕，反而使驾驶人看不清前方。雾天应使用雾灯和近光灯，必要时开启危险报警闪光灯，并降低车速。",
+        "tags": [
+          "雾天行车"
+        ],
+        "citation": "《道路交通安全法实施条例》第五十八条",
+        "knowledgePointId": "km1-c3-kp04",
+        "knowledgePoint": "雾天行车",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0149",
+        "type": "single",
+        "stem": "在冰雪路面上行驶，下列做法正确的是？",
+        "options": [
+          "高速通过以减少打滑时间",
+          "起步缓加油，行驶中缓转向、缓制动",
+          "起步猛加油以尽快获得附着力",
+          "频繁使用紧急制动"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "冰雪路面附着力极低，任何急加速、急转向、急制动都会使车轮失去附着而侧滑。应使用低速挡平稳起步，保持直线行驶，提前预判并缓慢制动，必要时安装防滑链。",
+        "tags": [
+          "冰雪路面"
+        ],
+        "citation": "《道路交通安全法》第四十二条",
+        "knowledgePointId": "km1-c3-kp05",
+        "knowledgePoint": "冰雪路面",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0150",
+        "type": "single",
+        "stem": "在冰雪路面行驶时，正确的操作要领是什么？",
+        "options": [
+          "频繁使用紧急制动",
+          "紧跟前车减少打滑",
+          "缓加速、缓制动、缓转向，并加大跟车距离",
+          "急加速迅速通过"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "冰雪路面附着系数只有干燥路面的几分之一，制动距离成倍增加。操作上应做到缓加速、缓制动、缓转向，并加大跟车距离，转弯前提前减速，避免在弯中制动。",
+        "tags": [
+          "冰雪路面"
+        ],
+        "citation": "《道路交通安全法》第四十二条",
+        "knowledgePointId": "km1-c3-kp05",
+        "knowledgePoint": "冰雪路面",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0151",
+        "type": "single",
+        "stem": "夜间行车时，车速应当如何掌握？",
+        "options": [
+          "与白天保持一致",
+          "比白天适当提高以缩短行车时间",
+          "根据心情随意控制",
+          "比白天适当降低，保证能在灯光照射范围内停车"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "夜间可视距离受灯光照射范围限制，发现险情后的可用反应距离比白天更短。因此夜间行车应降低车速，使停车距离小于灯光照射距离，尤其在无路灯路段更要谨慎。",
+        "tags": [
+          "夜间行车"
+        ],
+        "citation": "《道路交通安全法实施条例》第五十八条",
+        "knowledgePointId": "km1-c3-kp06",
+        "knowledgePoint": "夜间行车",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0152",
+        "type": "judge",
+        "stem": "夜间会车时，可以使用远光灯持续照射对向车辆以看清道路。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "远光灯会使对向驾驶人瞬间眩目，短时间内在视觉上形成盲区。法规要求夜间会车在距对向来车150米以外改用近光灯，这既是法律义务，也是避免正面相撞的基本礼貌。",
+        "tags": [
+          "夜间行车"
+        ],
+        "citation": "《道路交通安全法实施条例》第五十八条",
+        "knowledgePointId": "km1-c3-kp06",
+        "knowledgePoint": "夜间行车",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0153",
+        "type": "single",
+        "stem": "驶入隧道前，驾驶人应当做好哪些准备？",
+        "options": [
+          "在隧道口临时停车观察",
+          "降低车速、开启前照灯并摘下墨镜",
+          "加速通过以缩短隧道内行驶时间",
+          "关闭所有灯光以免反光"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "隧道内外亮度差异大，人眼从明到暗需要适应时间。驶入前应减速、开启前照灯、摘下墨镜，并与前车保持更大距离，避免因短暂视觉盲区而追尾。",
+        "tags": [
+          "隧道行车"
+        ],
+        "citation": "《道路交通安全法实施条例》第五十九条",
+        "knowledgePointId": "km1-c3-kp07",
+        "knowledgePoint": "隧道行车",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0154",
+        "type": "judge",
+        "stem": "驶入隧道前应当提前开启前照灯并适当降低车速。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "隧道内光线昏暗，开启前照灯既便于自己观察路面，也便于其他车辆发现本车。提前减速可以缓解明暗交替带来的视觉不适，减少进入隧道瞬间判断失误的风险。",
+        "tags": [
+          "隧道行车"
+        ],
+        "citation": "《道路交通安全法实施条例》第五十九条",
+        "knowledgePointId": "km1-c3-kp07",
+        "knowledgePoint": "隧道行车",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0155",
+        "type": "single",
+        "stem": "在山区道路下长坡时，正确的做法是什么？",
+        "options": [
+          "空挡滑行以节省燃油",
+          "持续踩住制动踏板下坡",
+          "关闭发动机滑行",
+          "挂低速挡，利用发动机制动配合间歇制动控制车速"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "长时间连续制动会使制动器温度急剧升高，导致制动效能衰退甚至失效。应挂入低速挡利用发动机制动，配合间歇轻踩制动，将车速控制在安全范围内。",
+        "tags": [
+          "山区行车"
+        ],
+        "citation": "《道路交通安全法实施条例》第六十二条",
+        "knowledgePointId": "km1-c3-kp08",
+        "knowledgePoint": "山区行车",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0156",
+        "type": "judge",
+        "stem": "下长坡时可以空挡滑行，这样既能省油又能减少制动磨损。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "空挡滑行会失去发动机制动，车速只能依靠行车制动控制，长时间制动会使制动器过热失效；同时空挡状态下车辆操控性下降，属于法规禁止的危险驾驶行为。",
+        "tags": [
+          "山区行车"
+        ],
+        "citation": "《道路交通安全法实施条例》第六十二条",
+        "knowledgePointId": "km1-c3-kp08",
+        "knowledgePoint": "山区行车",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0157",
+        "type": "single",
+        "stem": "高速行驶中突然爆胎，驾驶人应当如何处置？",
+        "options": [
+          "立即拉紧驻车制动",
+          "紧握方向盘控制方向，缓慢减速后靠边停车",
+          "立即猛踩制动踏板",
+          "迅速向路边急打方向"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "爆胎瞬间车辆会向爆胎一侧跑偏，猛踩制动或急打方向极易导致侧翻。正确做法是紧握方向盘保持直线行驶，松抬加速踏板，待车速降低后轻踩制动，缓慢驶向应急车道停车。",
+        "tags": [
+          "应急处置"
+        ],
+        "citation": "《道路交通安全法》第五十二条",
+        "knowledgePointId": "km1-c3-kp09",
+        "knowledgePoint": "应急处置",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0158",
+        "type": "judge",
+        "stem": "高速行驶中发生爆胎时，应当立即紧急制动使车辆尽快停下。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "爆胎后紧急制动会使左右轮制动力严重不平衡，车辆容易甩尾甚至侧翻。应先控制方向保持直线，松抬加速踏板自然减速，车速降低后再轻踩制动靠边停车。",
+        "tags": [
+          "应急处置"
+        ],
+        "citation": "《道路交通安全法》第五十二条",
+        "knowledgePointId": "km1-c3-kp09",
+        "knowledgePoint": "应急处置",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0159",
+        "type": "single",
+        "stem": "行驶中发现行车制动突然失效，应当首先采取什么措施？",
+        "options": [
+          "立即关闭发动机",
+          "跳车逃生",
+          "猛拉驻车制动一次到底",
+          "抢挂低速挡利用发动机制动减速"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "制动失效时应保持冷静，迅速抢挂低速挡利用发动机制动降低车速，再配合缓慢使用驻车制动，必要时驶入避险车道或利用路边障碍物摩擦减速，切忌一次拉死驻车制动。",
+        "tags": [
+          "应急处置"
+        ],
+        "citation": "《道路交通安全法》第五十二条",
+        "knowledgePointId": "km1-c3-kp09",
+        "knowledgePoint": "应急处置",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0160",
+        "type": "judge",
+        "stem": "行车制动失效时，可以利用发动机制动和驻车制动逐渐降低车速。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "发动机制动通过降低挡位使发动机牵阻车速，驻车制动可提供额外制动力。两者配合使用能够使车辆逐步减速，比一次拉死驻车制动更安全，可避免车轮抱死导致甩尾。",
+        "tags": [
+          "应急处置"
+        ],
+        "citation": "《道路交通安全法》第五十二条",
+        "knowledgePointId": "km1-c3-kp09",
+        "knowledgePoint": "应急处置",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0161",
+        "type": "single",
+        "stem": "车辆在湿滑路面发生侧滑时，驾驶人应当怎么做？",
+        "options": [
+          "加速摆脱侧滑",
+          "松抬加速踏板，方向盘向后轮侧滑的方向适度修正",
+          "立即猛踩制动",
+          "向侧滑相反方向猛打方向"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "后轮侧滑时应松抬加速踏板，让车轮恢复附着，方向盘朝车尾滑动的方向适度修正，车身回正后及时回方向。全程不可急制动或急加速，否则会加剧失控。",
+        "tags": [
+          "应急处置"
+        ],
+        "citation": "《道路交通安全法》第四十二条",
+        "knowledgePointId": "km1-c3-kp09",
+        "knowledgePoint": "应急处置",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0162",
+        "type": "judge",
+        "stem": "车辆后轮发生侧滑时，应当向侧滑的相反方向转动方向盘进行修正。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "后轮侧滑时应向车尾滑动的方向转动方向盘，即向侧滑的同方向修正，使车头跟随车尾摆动方向，车身回正后及时回方向。向相反方向打方向会加剧甩尾。",
+        "tags": [
+          "应急处置"
+        ],
+        "citation": "《道路交通安全法》第四十二条",
+        "knowledgePointId": "km1-c3-kp09",
+        "knowledgePoint": "应急处置",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0163",
+        "type": "single",
+        "stem": "车辆通过积水路段时，正确的做法是什么？",
+        "options": [
+          "高速冲过以减少涉水时间",
+          "在积水中停车观察",
+          "涉水时反复换挡试探",
+          "先探明水深，低速匀速一次通过，中途不停车不换挡"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "通过积水前应判断水深是否超过排气管和进气口高度，通过时挂低速挡匀速行驶，保持发动机转速防止进水熄火，中途不得停车、换挡或急转向，通过后轻踩制动恢复效能。",
+        "tags": [
+          "涉水行车"
+        ],
+        "citation": "《道路交通安全法》第四十二条",
+        "knowledgePointId": "km1-c3-kp10",
+        "knowledgePoint": "涉水行车",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0164",
+        "type": "single",
+        "stem": "车辆涉水后，为恢复制动效能应当怎么做？",
+        "options": [
+          "低速行驶并轻踩制动数次，使制动器摩擦生热蒸发水分",
+          "立即高速行驶吹干制动器",
+          "原地反复猛踩制动踏板",
+          "停车等待制动器自然晾干"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "涉水后制动摩擦片与制动盘之间存在水膜，制动力会明显下降。应以较低车速轻踩制动数次，通过摩擦生热将水分蒸发，确认制动恢复正常后再按正常车速行驶。",
+        "tags": [
+          "涉水行车"
+        ],
+        "citation": "《道路交通安全法》第四十二条",
+        "knowledgePointId": "km1-c3-kp10",
+        "knowledgePoint": "涉水行车",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0165",
+        "type": "single",
+        "stem": "在没有中心隔离设施的道路上超车，驾驶人应当重点观察什么？",
+        "options": [
+          "只听取同车人指挥",
+          "对向车道有无来车以及前车的行驶动态",
+          "只观察本车道前方",
+          "只观察车内后视镜"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "借对向车道超车时，必须确认对向无来车、前车没有左转或超车意图，并留有足够的超越距离。视距不足、前车遮挡视线或对向有车时，应立即放弃超车。",
+        "tags": [
+          "超车安全"
+        ],
+        "citation": "《道路交通安全法实施条例》第四十七条",
+        "knowledgePointId": "km1-c3-kp11",
+        "knowledgePoint": "超车安全",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0166",
+        "type": "judge",
+        "stem": "超车完成后可以立即驶回原车道，以尽快让出左侧车道。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "超车完成后应从后视镜确认与被超越车辆拉开足够距离，再开启右转向灯平稳驶回原车道。过早并线会逼迫被超车辆减速，甚至发生侧面碰撞，属于危险驾驶行为。",
+        "tags": [
+          "超车安全"
+        ],
+        "citation": "《道路交通安全法实施条例》第四十七条",
+        "knowledgePointId": "km1-c3-kp11",
+        "knowledgePoint": "超车安全",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0167",
+        "type": "single",
+        "stem": "在没有中心线的道路上会车时，双方应当怎样通行？",
+        "options": [
+          "各自保持原速直行",
+          "靠左行驶以便互相观察",
+          "鸣喇叭后加速通过",
+          "各自减速靠右行驶，保持横向安全距离"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "在没有中心线的道路上会车，应减速靠右行驶，与对向车辆和路边行人保持足够的横向间距。路面狭窄或一侧有障碍时，应主动停车让行，避免抢行造成剐蹭。",
+        "tags": [
+          "会车安全"
+        ],
+        "citation": "《道路交通安全法实施条例》第四十八条",
+        "knowledgePointId": "km1-c3-kp12",
+        "knowledgePoint": "会车安全",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0168",
+        "type": "judge",
+        "stem": "夜间会车时，只要道路宽阔就可以一直使用远光灯。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "夜间会车应在距对向来车150米以外改用近光灯，与道路宽窄无关。远光灯会造成对方驾驶人眩目，若对方因此偏离车道，可能直接引发正面相撞，后果十分严重。",
+        "tags": [
+          "会车安全"
+        ],
+        "citation": "《道路交通安全法实施条例》第五十八条",
+        "knowledgePointId": "km1-c3-kp12",
+        "knowledgePoint": "会车安全",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0169",
+        "type": "single",
+        "stem": "上坡路段跟车行驶时，应当注意什么？",
+        "options": [
+          "上坡时可以频繁变换车道",
+          "适当加大跟车距离，防止前车溜车或后溜",
+          "尽量贴近前车以便超车",
+          "跟车时使用空挡滑行"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "上坡路段前车起步时可能后溜，尤其载重货车和手动挡车辆风险更高。后车应适当加大跟车距离，停车等候时与前车错开一定横向位置，以便观察和避让。",
+        "tags": [
+          "跟车安全"
+        ],
+        "citation": "《道路交通安全法》第四十三条",
+        "knowledgePointId": "km1-c3-kp13",
+        "knowledgePoint": "跟车安全",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0170",
+        "type": "single",
+        "stem": "夜间在没有中心隔离设施的道路上会车，应当怎样使用灯光？",
+        "options": [
+          "反复交替使用远光灯提醒对方",
+          "关闭全部灯光以免刺激对方",
+          "在距对向来车150米以外改用近光灯",
+          "一直使用远光灯以看得更远"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "夜间会车应在距相对方向来车150米以外改用近光灯，避免对方驾驶人眩目。若对方坚持使用远光灯，应减速靠右行驶，必要时停车避让，不可以远光对射。",
+        "tags": [
+          "会车安全"
+        ],
+        "citation": "《道路交通安全法实施条例》第五十八条",
+        "knowledgePointId": "km1-c3-kp12",
+        "knowledgePoint": "会车安全",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0171",
+        "type": "single",
+        "stem": "驾驶机动车通过没有交通信号灯的人行横道时，应当怎么做？",
+        "options": [
+          "保持原速通过",
+          "鸣喇叭示意行人让路",
+          "加速从行人前方通过",
+          "提前减速，注意观察，遇行人通过时停车让行"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "行人在人行横道内具有优先通行权。机动车通过无信号灯的人行横道应提前松抬加速踏板减速，左右观察行人动态，遇行人正在通过时必须停车让行，待其通过后再起步。",
+        "tags": [
+          "文明驾驶"
+        ],
+        "citation": "《道路交通安全法》第四十七条",
+        "knowledgePointId": "km1-c3-kp14",
+        "knowledgePoint": "文明驾驶",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0172",
+        "type": "single",
+        "stem": "机动车行经人行横道，遇行人正在通过时应当怎么做？",
+        "options": [
+          "停车让行，待行人通过后再起步",
+          "鸣喇叭催促行人加快通过",
+          "从行人身后加速绕行",
+          "缓慢向前挤压行人"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "《道路交通安全法》第四十七条规定，遇行人正在通过人行横道时应当停车让行。绕行或挤压行人不仅违法，还会因行人突然改变步态而引发碰撞，属于典型的不文明驾驶。",
+        "tags": [
+          "文明驾驶"
+        ],
+        "citation": "《道路交通安全法》第四十七条",
+        "knowledgePointId": "km1-c3-kp14",
+        "knowledgePoint": "文明驾驶",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0173",
+        "type": "single",
+        "stem": "通过学校、幼儿园门前路段时，驾驶人应当怎么做？",
+        "options": [
+          "加速尽快驶离该路段",
+          "降低车速，注意观察，随时准备停车",
+          "保持正常车速通过",
+          "连续鸣喇叭提醒学生"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "学校周边儿童集中，行为突发性强，可能出现突然横穿、追逐打闹等情况。驾驶人应主动降速、扩大观察范围，脚放在制动踏板上备刹，遇有儿童时停车等待。",
+        "tags": [
+          "文明驾驶"
+        ],
+        "citation": "《道路交通安全法》第四十四条",
+        "knowledgePointId": "km1-c3-kp14",
+        "knowledgePoint": "文明驾驶",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0174",
+        "type": "judge",
+        "stem": "通过公共汽车站时，只要没有公交车停靠，就可以不减速通过。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "公共汽车站常有乘客从车前车后突然横穿，视线被停靠的公交车遮挡。即使没有公交车停靠，也应减速并注意观察站台和车流之间的行人动态，随时准备停车。",
+        "tags": [
+          "文明驾驶"
+        ],
+        "citation": "《道路交通安全法》第四十四条",
+        "knowledgePointId": "km1-c3-kp14",
+        "knowledgePoint": "文明驾驶",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0175",
+        "type": "single",
+        "stem": "倒车时，驾驶人应当怎样做？",
+        "options": [
+          "只依靠倒车影像即可快速倒车",
+          "鸣喇叭后直接快速倒车",
+          "打开远光灯照亮后方后倒车",
+          "车速要慢，通过后视镜和回头观察确认后方安全"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "倒车时视野受限，车尾盲区较大。应保持低速，交替观察左右后视镜并回头查看车后情况，必要时请人指挥。倒车影像只能作为辅助，无法完全覆盖侧后方盲区。",
+        "tags": [
+          "倒车安全"
+        ],
+        "citation": "《道路交通安全法实施条例》第五十条",
+        "knowledgePointId": "km1-c3-kp15",
+        "knowledgePoint": "倒车安全",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0176",
+        "type": "judge",
+        "stem": "装有倒车影像的车辆倒车时，可以只观察屏幕，不必再看后视镜。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "倒车影像的视角有限，无法覆盖车辆两侧和车头两角，屏幕也存在畸变和延迟。倒车时必须结合左右后视镜和回头直接观察，尤其在儿童、宠物较多的区域更要谨慎。",
+        "tags": [
+          "倒车安全"
+        ],
+        "citation": "《道路交通安全法实施条例》第五十条",
+        "knowledgePointId": "km1-c3-kp15",
+        "knowledgePoint": "倒车安全",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0177",
+        "type": "single",
+        "stem": "车辆转弯时应当特别注意什么？",
+        "options": [
+          "转弯时可以占用对向车道",
+          "A柱和车头两侧的视野盲区，减速并观察非机动车和行人",
+          "只需观察正前方",
+          "转弯时可以边打方向边加速"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "转弯时A柱会遮挡部分视线，车头两侧和内侧后轮附近也存在盲区，非机动车和行人容易进入。应提前减速、开启转向灯，侧头观察并让直行车辆和行人先行。",
+        "tags": [
+          "转弯安全"
+        ],
+        "citation": "《道路交通安全法实施条例》第五十一条",
+        "knowledgePointId": "km1-c3-kp16",
+        "knowledgePoint": "转弯安全",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0178",
+        "type": "judge",
+        "stem": "大型车辆右转弯时存在内轮差，行人和其他车辆应与其保持足够距离。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "大型车辆轴距长，转弯时前后轮轨迹不同，内侧后轮会向弯内偏移，形成内轮差盲区。行人、非机动车若紧贴其右侧等候，很容易被后轮卷入，因此必须保持距离。",
+        "tags": [
+          "转弯安全"
+        ],
+        "citation": "《道路交通安全法实施条例》第五十一条",
+        "knowledgePointId": "km1-c3-kp16",
+        "knowledgePoint": "转弯安全",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0179",
+        "type": "single",
+        "stem": "驾驶过程中感到困倦、注意力难以集中时，应当怎么做？",
+        "options": [
+          "开窗吹风继续行驶",
+          "提高车速尽快到达目的地",
+          "吸烟提神后继续长时间驾驶",
+          "选择安全地点停车休息，待精神恢复后再继续驾驶"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "困倦说明大脑已经进入疲劳状态，靠吹风、吸烟只能短暂缓解，反应能力仍在下降。应尽快驶入服务区或安全地点停车休息，必要时小睡片刻，切不可勉强继续驾驶。",
+        "tags": [
+          "疲劳驾驶"
+        ],
+        "citation": "《道路交通安全法》第二十二条",
+        "knowledgePointId": "km1-c3-kp17",
+        "knowledgePoint": "疲劳驾驶",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0180",
+        "type": "judge",
+        "stem": "长途驾驶感到疲劳时，开窗吹风或喝浓咖啡就可以继续长时间驾驶。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "吹风、咖啡只能短暂掩盖疲劳，无法消除大脑的疲劳积累，反而可能在药效过后出现更严重的困倦。正确做法是停车休息，保证足够的睡眠时间后再继续行驶。",
+        "tags": [
+          "疲劳驾驶"
+        ],
+        "citation": "《道路交通安全法》第二十二条",
+        "knowledgePointId": "km1-c3-kp17",
+        "knowledgePoint": "疲劳驾驶",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0181",
+        "type": "single",
+        "stem": "下列哪种行为属于分心驾驶？",
+        "options": [
+          "停车后接听电话",
+          "行车中低头设置导航或收发信息",
+          "行车前调整好座椅和后视镜",
+          "行车中注视前方路面"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "低头看手机、设置导航会使视线离开路面数秒，以每小时60公里计算，车辆已盲驶数十米。分心驾驶会显著延长反应时间，是追尾和碰撞行人的重要原因。",
+        "tags": [
+          "分心驾驶"
+        ],
+        "citation": "《道路交通安全法实施条例》第六十二条",
+        "knowledgePointId": "km1-c3-kp18",
+        "knowledgePoint": "分心驾驶",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0182",
+        "type": "judge",
+        "stem": "驾驶机动车时观看车载视频属于妨碍安全驾驶的行为。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "《道路交通安全法实施条例》第六十二条规定，驾驶机动车不得有观看电视等妨碍安全驾驶的行为。视频画面会吸引驾驶人的注意力，使其无法持续观察路面情况。",
+        "tags": [
+          "分心驾驶"
+        ],
+        "citation": "《道路交通安全法实施条例》第六十二条",
+        "knowledgePointId": "km1-c3-kp18",
+        "knowledgePoint": "分心驾驶",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0183",
+        "type": "single",
+        "stem": "行车中与其他驾驶人发生争执、情绪激动时，应当怎么做？",
+        "options": [
+          "加速别车以示警告",
+          "连续鸣喇叭和闪灯发泄",
+          "追上去逼停对方理论",
+          "调整情绪，必要时靠边停车冷静后再继续行驶"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "愤怒情绪会使驾驶人判断力下降、动作粗暴，容易做出急加速、急制动、别车等危险动作。应主动深呼吸调整情绪，必要时在安全地点停车冷静，避免因斗气引发事故。",
+        "tags": [
+          "文明驾驶"
+        ],
+        "citation": "《道路交通安全法》第二十二条",
+        "knowledgePointId": "km1-c3-kp14",
+        "knowledgePoint": "文明驾驶",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0184",
+        "type": "judge",
+        "stem": "被其他车辆强行超车后，可以加速追赶并别回对方车辆。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "开斗气车、故意别车属于危险驾驶行为，可能构成寻衅滋事或危害公共安全，造成事故还要承担法律责任。遇他人违法驾驶应保持克制，记下车牌并可向交管部门举报。",
+        "tags": [
+          "文明驾驶"
+        ],
+        "citation": "《道路交通安全法》第二十二条",
+        "knowledgePointId": "km1-c3-kp14",
+        "knowledgePoint": "文明驾驶",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0185",
+        "type": "single",
+        "stem": "带领儿童乘车出行时，下列做法正确的是？",
+        "options": [
+          "让儿童独自坐在副驾驶并系成人安全带",
+          "让儿童坐在后排并使用符合其年龄体重的安全座椅",
+          "让儿童站在副驾驶位置",
+          "由成人抱着儿童坐在前排"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "儿童身高体重与成人差异大，成人安全带可能勒住颈部或腹部。应让儿童坐在后排并使用适合其年龄和体重的安全座椅，避免安全气囊在碰撞时对儿童造成伤害。",
+        "tags": [
+          "儿童安全"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第二十二条",
+        "knowledgePointId": "km1-c3-kp19",
+        "knowledgePoint": "儿童安全",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0186",
+        "type": "single",
+        "stem": "关于儿童乘车安全，下列做法最科学的是？",
+        "options": [
+          "让儿童使用成人安全带单独坐前排",
+          "让儿童在车内自由站立以便观看风景",
+          "根据儿童年龄和体重选用合适的安全座椅并固定在后排",
+          "由成人怀抱儿童坐在副驾驶位置"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "碰撞时成人怀抱无法约束儿童，反而可能因挤压造成伤害；成人安全带位置也不适合儿童身体。应使用与年龄体重匹配的儿童安全座椅，并安装在后排座位。",
+        "tags": [
+          "儿童安全"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第二十二条",
+        "knowledgePointId": "km1-c3-kp19",
+        "knowledgePoint": "儿童安全",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0187",
+        "type": "single",
+        "stem": "关于安全带的使用，下列说法正确的是？",
+        "options": [
+          "只有驾驶人需要系安全带",
+          "只有高速公路行驶时才需要系",
+          "后排乘客可以不系安全带",
+          "驾驶人和乘坐人员都应当按规定使用安全带"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "《道路交通安全法》第五十一条规定，机动车行驶时，驾驶人、乘坐人员应当按规定使用安全带。碰撞时未系安全带的乘员会被抛出座位，造成二次碰撞或被甩出车外。",
+        "tags": [
+          "安全装备"
+        ],
+        "citation": "《道路交通安全法》第五十一条",
+        "knowledgePointId": "km1-c3-kp20",
+        "knowledgePoint": "安全装备",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0188",
+        "type": "judge",
+        "stem": "后排乘客不系安全带不会影响行车安全，因此可以不系。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "碰撞时后排未系安全带的乘客会向前猛烈抛出，撞击前排座椅和乘员，造成双方重伤，甚至被甩出车外。法规要求所有乘坐人员按规定使用安全带，后排同样不可例外。",
+        "tags": [
+          "安全装备"
+        ],
+        "citation": "《道路交通安全法》第五十一条",
+        "knowledgePointId": "km1-c3-kp20",
+        "knowledgePoint": "安全装备",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0189",
+        "type": "single",
+        "stem": "在高速公路上行驶时突然发现前方车辆排队，正确的做法是？",
+        "options": [
+          "加速从车流缝隙中穿插",
+          "提前松抬加速踏板减速，观察后方并开启危险报警闪光灯",
+          "立即向应急车道变道绕行",
+          "紧急制动并原地停车"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "高速公路上后车速度高、制动距离长，突然排队极易引发追尾。应提前减速、观察后视镜了解后方车况，必要时开启危险报警闪光灯提示后车，不得占用应急车道或随意穿插。",
+        "tags": [
+          "高速公路"
+        ],
+        "citation": "《道路交通安全法实施条例》第八十条",
+        "knowledgePointId": "km1-c3-kp21",
+        "knowledgePoint": "高速公路",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0190",
+        "type": "judge",
+        "stem": "在高速公路上遇前方拥堵时，可以借用应急车道超越排队车辆。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "应急车道是救护、消防和清障车辆的救援通道，非紧急情况不得占用。拥堵时借道超车会阻断救援，且应急车道内可能有故障车和人员，极易发生严重碰撞。",
+        "tags": [
+          "高速公路"
+        ],
+        "citation": "《道路交通安全法实施条例》第八十二条",
+        "knowledgePointId": "km1-c3-kp21",
+        "knowledgePoint": "高速公路",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0191",
+        "type": "single",
+        "stem": "雨天在高速公路上行驶，容易出现的危险情况是什么？",
+        "options": [
+          "轮胎温度过高爆胎",
+          "路面附着力明显提高",
+          "制动距离明显缩短",
+          "高速行驶时车轮产生水滑现象，附着力急剧下降"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "车速较高时，轮胎来不及排开积水，会在轮胎与路面之间形成水膜，产生水滑现象，转向和制动几乎失效。雨天应降低车速、加大车距，避免驶过积水较深的路段。",
+        "tags": [
+          "雨天行车"
+        ],
+        "citation": "《道路交通安全法》第四十二条",
+        "knowledgePointId": "km1-c3-kp03",
+        "knowledgePoint": "雨天行车",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0192",
+        "type": "single",
+        "stem": "雨天在高速公路上行驶，正确的做法是什么？",
+        "options": [
+          "降低车速、增大跟车距离，避免急打方向和急制动",
+          "保持最高限速行驶以尽快通过",
+          "紧跟前车以减少水雾影响",
+          "频繁变更车道寻找快车道"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "雨天路面附着力下降，高速行驶易出现水滑和侧滑。应降低车速、增大跟车距离，平缓操作转向和制动，尽量选择中间车道行驶，减少驶过路面积水的机会。",
+        "tags": [
+          "雨天行车"
+        ],
+        "citation": "《道路交通安全法》第四十二条",
+        "knowledgePointId": "km1-c3-kp03",
+        "knowledgePoint": "雨天行车",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0193",
+        "type": "single",
+        "stem": "在停车场倒车入位时，正确的做法是？",
+        "options": [
+          "倒车时打开车门探头观察",
+          "低速倒车，观察后视镜和车后情况，必要时请人指挥",
+          "快速倒入以节省时间",
+          "只看倒车雷达提示音即可"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "停车场内行人、车辆和立柱较多，倒车时车尾盲区大。应保持低速，交替观察两侧后视镜并回头确认，雷达和影像只作辅助，必要时请同车人员下车指挥。",
+        "tags": [
+          "停车安全"
+        ],
+        "citation": "《道路交通安全法实施条例》第五十条",
+        "knowledgePointId": "km1-c3-kp22",
+        "knowledgePoint": "停车安全",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0194",
+        "type": "single",
+        "stem": "车辆停放后驾驶人离开前，应当做好哪些事项？",
+        "options": [
+          "保持发动机怠速运转以便空调工作",
+          "挂空挡且不拉驻车制动",
+          "拉紧驻车制动、关闭电源、锁好车门并带走钥匙",
+          "只关闭车窗即可离开"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "停车后应拉紧驻车制动防止车辆溜滑，关闭电源和灯光避免蓄电池亏电，锁好车门并带走钥匙防止被盗。坡道停车还应将前轮转向路缘，必要时加垫三角木。",
+        "tags": [
+          "停车安全"
+        ],
+        "citation": "《道路交通安全法》第五十六条",
+        "knowledgePointId": "km1-c3-kp22",
+        "knowledgePoint": "停车安全",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0195",
+        "type": "single",
+        "stem": "车辆在路口起步时熄火，驾驶人应当怎么做？",
+        "options": [
+          "连续猛踩加速踏板强行起步",
+          "立即打开车门下车查看",
+          "挂高档位再次起步",
+          "保持冷静，踩住制动和离合，重新启动后确认安全再起步"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "起步熄火后应先踩住制动踏板防止溜车，重新启动发动机，观察路口信号和周围交通情况，确认安全后再按起步要领缓慢起步。后车鸣喇叭时不可慌乱操作。",
+        "tags": [
+          "起步"
+        ],
+        "citation": "《道路交通安全法实施条例》第五十条",
+        "knowledgePointId": "km1-c3-kp01",
+        "knowledgePoint": "起步",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0196",
+        "type": "single",
+        "stem": "驾驶手动挡车辆上坡起步时，防止后溜的正确做法是？",
+        "options": [
+          "配合驻车制动，待离合器接合、车辆有前进趋势后松开",
+          "快速松开驻车制动并猛踩加速踏板",
+          "始终踩住制动踏板不放",
+          "挂空挡后松开制动"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "上坡起步应先拉紧驻车制动，缓抬离合器至半联动，轻踩加速踏板，待车辆出现前冲趋势时再平稳松开驻车制动，这样可以避免因动力不足而后溜碰撞后车。",
+        "tags": [
+          "起步"
+        ],
+        "citation": "《道路交通安全法实施条例》第五十条",
+        "knowledgePointId": "km1-c3-kp01",
+        "knowledgePoint": "起步",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0197",
+        "type": "single",
+        "stem": "行驶中发现车辆发动机舱冒烟起火，应当首先怎么做？",
+        "options": [
+          "向发动机舱泼水降温",
+          "立即靠边停车、熄火断电，组织人员撤离并报警",
+          "继续行驶到维修站处理",
+          "打开机盖查看火势"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "车辆起火应迅速靠边停车、关闭发动机并切断电源，组织车内人员撤离到安全地带，拨打119报警。切勿完全打开机盖，以免大量空气进入使火势骤然增大。",
+        "tags": [
+          "应急处置"
+        ],
+        "citation": "《道路交通安全法》第五十二条",
+        "knowledgePointId": "km1-c3-kp09",
+        "knowledgePoint": "应急处置",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0198",
+        "type": "judge",
+        "stem": "车辆发动机舱起火时，应立即完全打开机盖以便用灭火器对准火源喷射。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "完全打开机盖会让大量空气涌入，火势瞬间猛烈燃烧并可能喷出火焰伤人。应先将机盖打开一条缝隙，把灭火器喷嘴对准缝隙内喷射，同时组织人员撤离并报警。",
+        "tags": [
+          "应急处置"
+        ],
+        "citation": "《道路交通安全法》第五十二条",
+        "knowledgePointId": "km1-c3-kp09",
+        "knowledgePoint": "应急处置",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0199",
+        "type": "single",
+        "stem": "交通事故中遇伤员昏迷但有呼吸，在专业救援到达前应当怎么做？",
+        "options": [
+          "立即喂水使其清醒",
+          "随意翻动身体检查伤情",
+          "让其站立走动以恢复意识",
+          "保持其呼吸道通畅，注意保暖并持续观察生命体征"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "昏迷伤员可能因舌根后坠或呕吐物堵塞气道而窒息。应将其头部偏向一侧、清除口鼻异物，保持呼吸道通畅，注意保暖并持续观察呼吸，不要随意搬动或喂水喂药。",
+        "tags": [
+          "急救常识"
+        ],
+        "citation": "《道路交通安全法》第七十条",
+        "knowledgePointId": "km1-c3-kp23",
+        "knowledgePoint": "急救常识",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0200",
+        "type": "judge",
+        "stem": "怀疑伤员脊柱受伤时，可以随意搬动其身体以便尽快送医。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "脊柱受伤后随意搬动可能使骨折错位压迫脊髓，造成终身瘫痪。应保持伤员平卧、颈部固定，使用硬板担架并由多人协同平抬，等待专业急救人员到场处置。",
+        "tags": [
+          "急救常识"
+        ],
+        "citation": "《道路交通安全法》第七十条",
+        "knowledgePointId": "km1-c3-kp23",
+        "knowledgePoint": "急救常识",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0393",
+        "type": "judge",
+        "stem": "机动车行驶时，只有驾驶人需要系安全带，后排乘车人可以不系。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "驾驶人和其他乘车人都应按规定使用安全带，后排乘客同样存在碰撞受伤风险。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "安全带"
+        ],
+        "knowledgePointId": "km1-c3-kp24",
+        "knowledgePoint": "安全带",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0394",
+        "type": "single",
+        "stem": "车速提高后，与前车保持安全距离应怎样调整？",
+        "options": [
+          "保持不变",
+          "适当增大",
+          "适当减小",
+          "紧贴前车最安全"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "车速越高，制动距离和反应距离越长，应相应增大跟车距离。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "安全距离"
+        ],
+        "knowledgePointId": "km1-c3-kp25",
+        "knowledgePoint": "安全距离",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0395",
+        "type": "judge",
+        "stem": "机动车可以在人行横道上超越正在缓慢行驶的前车。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "人行横道及附近超车会遮挡视线并威胁行人安全，应依法禁止或谨慎避免。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "禁止超车"
+        ],
+        "knowledgePointId": "km1-c3-kp26",
+        "knowledgePoint": "禁止超车",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0396",
+        "type": "single",
+        "stem": "准备超越前车时，发现前车正在左转，应怎样处理？",
+        "options": [
+          "放弃超车并保持安全距离",
+          "从其右侧加速超越",
+          "鸣喇叭迫使其让路",
+          "紧贴其车尾通过"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "前车左转时两车轨迹可能交叉，不能强行超越。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "禁止超车"
+        ],
+        "knowledgePointId": "km1-c3-kp26",
+        "knowledgePoint": "禁止超车",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0397",
+        "type": "judge",
+        "stem": "变更车道前应提前开启转向灯，并观察后视镜和盲区，确认安全后再变道。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "转向灯用于向他人示意，后视镜无法覆盖全部盲区，因此还需主动观察。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "变更车道"
+        ],
+        "knowledgePointId": "km1-c3-kp27",
+        "knowledgePoint": "变更车道",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0398",
+        "type": "single",
+        "stem": "驾驶机动车变更车道前，最关键的安全步骤是什么？",
+        "options": [
+          "先转方向再观察",
+          "只看车内后视镜",
+          "提前示意并观察确认安全",
+          "加速挤入目标车道"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "变更车道应先示意、再观察、后操作，并给其他车辆留有反应空间。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "变更车道"
+        ],
+        "knowledgePointId": "km1-c3-kp27",
+        "knowledgePoint": "变更车道",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0399",
+        "type": "judge",
+        "stem": "进入弯道前应提前减速，弯道内不宜占用对向车道超车。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "弯道视线受限，提前减速可降低离心风险和会车冲突。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "弯道驾驶"
+        ],
+        "knowledgePointId": "km1-c3-kp28",
+        "knowledgePoint": "弯道驾驶",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0400",
+        "type": "single",
+        "stem": "进入视线受阻的弯道前，正确做法是什么？",
+        "options": [
+          "加速占用对向车道",
+          "提前减速并靠右行驶",
+          "关闭车灯减少干扰",
+          "在弯中紧急制动"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "弯道前减速可以保留观察和修正空间，避免进入弯道后发现危险来不及处理。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "弯道驾驶"
+        ],
+        "knowledgePointId": "km1-c3-kp28",
+        "knowledgePoint": "弯道驾驶",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0401",
+        "type": "judge",
+        "stem": "进入隧道时应提前开启灯光，出隧道后也应根据光线继续合理使用灯光。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "隧道内外明暗变化明显，提前开灯有助于看清道路并让他人识别车辆。",
+        "citation": "《中华人民共和国道路交通安全法实施条例》",
+        "tags": [
+          "隧道驾驶"
+        ],
+        "knowledgePointId": "km1-c3-kp29",
+        "knowledgePoint": "隧道驾驶",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0402",
+        "type": "single",
+        "stem": "驾驶机动车进入隧道前，应提前开启什么？",
+        "options": [
+          "前照灯",
+          "危险报警闪光灯",
+          "车内阅读灯",
+          "远光灯并持续不变"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "隧道内照明可能不足，应开启前照灯并保持安全距离，避免明暗适应造成误判。",
+        "citation": "《中华人民共和国道路交通安全法实施条例》",
+        "tags": [
+          "隧道驾驶"
+        ],
+        "knowledgePointId": "km1-c3-kp29",
+        "knowledgePoint": "隧道驾驶",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0403",
+        "type": "judge",
+        "stem": "夜间会车时，应在距对向来车较远时就改用近光灯，避免影响对方视线。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "远光灯会使对向驾驶人眩目，会车时应及时切换近光灯。",
+        "citation": "《中华人民共和国道路交通安全法实施条例》",
+        "tags": [
+          "夜间会车"
+        ],
+        "knowledgePointId": "km1-c3-kp30",
+        "knowledgePoint": "夜间会车",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0404",
+        "type": "single",
+        "stem": "夜间与对向车辆会车时，正确的灯光操作是什么？",
+        "options": [
+          "保持远光灯照射对方",
+          "关闭所有灯光",
+          "及时切换为近光灯",
+          "连续闪烁远光灯催促"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "会车使用近光灯可以减少眩目，保留双方观察道路的能力。",
+        "citation": "《中华人民共和国道路交通安全法实施条例》",
+        "tags": [
+          "夜间会车"
+        ],
+        "knowledgePointId": "km1-c3-kp30",
+        "knowledgePoint": "夜间会车",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0405",
+        "type": "judge",
+        "stem": "在有路灯且照明良好的城市道路上，夜间通常应使用近光灯。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "照明良好时近光灯足以看清道路，使用远光灯反而容易干扰他人。",
+        "citation": "《中华人民共和国道路交通安全法实施条例》",
+        "tags": [
+          "灯光使用"
+        ],
+        "knowledgePointId": "km1-c3-kp31",
+        "knowledgePoint": "灯光使用",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0406",
+        "type": "single",
+        "stem": "夜间在有路灯、照明良好的城市道路行驶，通常应使用什么灯光？",
+        "options": [
+          "远光灯",
+          "近光灯",
+          "危险报警闪光灯",
+          "仅示廓灯"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "照明良好路段应使用近光灯，避免远光灯造成会车和对向行人眩目。",
+        "citation": "《中华人民共和国道路交通安全法实施条例》",
+        "tags": [
+          "灯光使用"
+        ],
+        "knowledgePointId": "km1-c3-kp31",
+        "knowledgePoint": "灯光使用",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0407",
+        "type": "judge",
+        "stem": "在禁止鸣喇叭的区域，遇到行人也只能合理减速让行，不能以鸣喇叭替代制动。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "禁止鸣喇叭区域应通过减速、停车和观察来保障安全，不能依赖鸣笛。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "文明驾驶"
+        ],
+        "knowledgePointId": "km1-c3-kp14",
+        "knowledgePoint": "文明驾驶",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0408",
+        "type": "single",
+        "stem": "驶近设有禁止鸣喇叭标志的医院路段时，应采取什么措施？",
+        "options": [
+          "减速观察并依法让行",
+          "持续鸣喇叭提醒",
+          "加速通过",
+          "在人行横道停车等候无关车辆"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "医院等噪声敏感区域应遵守禁鸣规定，并通过低速和观察控制风险。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "文明驾驶"
+        ],
+        "knowledgePointId": "km1-c3-kp14",
+        "knowledgePoint": "文明驾驶",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0409",
+        "type": "judge",
+        "stem": "行人正在通过人行横道时，机动车应停车让行，不得鸣喇叭催促。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "行人依法通过人行横道时享有优先通行权，机动车应停车让行。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "礼让行人"
+        ],
+        "knowledgePointId": "km1-c3-kp32",
+        "knowledgePoint": "礼让行人",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0410",
+        "type": "single",
+        "stem": "行人已经进入人行横道准备通过，驾驶人应怎样做？",
+        "options": [
+          "从行人前方绕过",
+          "鸣喇叭让其后退",
+          "停车让行",
+          "加速通过剩余路面"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "停车让行能够避免双方向移动产生冲突，是行人优先原则的具体要求。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "礼让行人"
+        ],
+        "knowledgePointId": "km1-c3-kp32",
+        "knowledgePoint": "礼让行人",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0411",
+        "type": "judge",
+        "stem": "通过学校门前路段时，应适当降低车速并注意学生可能突然横穿道路。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "学校周边儿童观察和判断能力有限，驾驶人应降低车速并扩大观察范围。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "学校路段"
+        ],
+        "knowledgePointId": "km1-c3-kp33",
+        "knowledgePoint": "学校路段",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0412",
+        "type": "single",
+        "stem": "上下学时段经过学校门口，驾驶人最应采取什么措施？",
+        "options": [
+          "保持最高限速通过",
+          "提前减速并注意观察",
+          "紧贴路边停车",
+          "连续鸣喇叭快速通过"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "学生行动具有突然性，低速和观察能够留出更多反应空间。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "学校路段"
+        ],
+        "knowledgePointId": "km1-c3-kp33",
+        "knowledgePoint": "学校路段",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0413",
+        "type": "judge",
+        "stem": "公交车停靠站附近，乘客可能从车前后突然出现，驾驶人应减速防范。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "停靠的公交车会遮挡视线，驾驶人应预判乘客横穿风险并减速。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "公交站路段"
+        ],
+        "knowledgePointId": "km1-c3-kp34",
+        "knowledgePoint": "公交站路段",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0414",
+        "type": "single",
+        "stem": "经过停靠中的公交车时，应重点防范什么情况？",
+        "options": [
+          "乘客从车头或车尾突然横穿",
+          "公交车所有车门关闭",
+          "路面完全空旷",
+          "后方车辆全部停止"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "公交车车身会形成视线盲区，因此应降低车速并做好随时停车准备。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "公交站路段"
+        ],
+        "knowledgePointId": "km1-c3-kp34",
+        "knowledgePoint": "公交站路段",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0415",
+        "type": "judge",
+        "stem": "高速公路应急车道可以在拥堵时作为普通行车道使用。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "应急车道用于紧急救援和车辆故障处置，非紧急情况不得占用。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "应急车道"
+        ],
+        "knowledgePointId": "km1-c3-kp35",
+        "knowledgePoint": "应急车道",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0416",
+        "type": "single",
+        "stem": "高速公路发生拥堵时，普通车辆应如何使用应急车道？",
+        "options": [
+          "借应急车道超车",
+          "停车休息",
+          "不得占用，继续按车道排队",
+          "逆向驶离"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "占用应急车道会阻碍救护和清障车辆，必须保持其畅通。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "应急车道"
+        ],
+        "knowledgePointId": "km1-c3-kp35",
+        "knowledgePoint": "应急车道",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0417",
+        "type": "judge",
+        "stem": "驾驶机动车时浏览手机导航文字，只要车辆仍在缓慢移动，就不算分心驾驶。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "只要驾驶过程中注意力离开道路就存在分心风险，应使用不妨碍驾驶的方式获取导航信息。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "分心驾驶"
+        ],
+        "knowledgePointId": "km1-c3-kp18",
+        "knowledgePoint": "分心驾驶",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0418",
+        "type": "single",
+        "stem": "行驶中需要调整导航目的地，安全的做法是什么？",
+        "options": [
+          "边驾驶边连续输入",
+          "在允许停车处停稳后操作",
+          "让方向盘自行修正",
+          "低头快速操作即可"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "调整导航会占用视觉和注意力资源，应停车完成或使用语音等低干扰方式。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "分心驾驶"
+        ],
+        "knowledgePointId": "km1-c3-kp18",
+        "knowledgePoint": "分心驾驶",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0419",
+        "type": "judge",
+        "stem": "连续驾驶机动车超过 4 小时，应停车休息且休息时间不少于 20 分钟。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "长时间连续驾驶容易疲劳，应按规定停车休息，恢复注意力后再继续行驶。",
+        "citation": "《中华人民共和国道路交通安全法实施条例》",
+        "tags": [
+          "疲劳驾驶"
+        ],
+        "knowledgePointId": "km1-c3-kp17",
+        "knowledgePoint": "疲劳驾驶",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0420",
+        "type": "single",
+        "stem": "连续驾驶超过 4 小时后，应至少停车休息多长时间？",
+        "options": [
+          "20 分钟",
+          "2 分钟",
+          "5 分钟",
+          "无需休息"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "连续驾驶时间过长会显著提高疲劳风险，停车休息不少于 20 分钟有助于恢复警觉。",
+        "citation": "《中华人民共和国道路交通安全法实施条例》",
+        "tags": [
+          "疲劳驾驶"
+        ],
+        "knowledgePointId": "km1-c3-kp17",
+        "knowledgePoint": "疲劳驾驶",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0421",
+        "type": "judge",
+        "stem": "出现频繁打哈欠、注意力难以集中时，应通过加大音量继续驾驶。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "这些是疲劳信号，应尽快在安全地点停车休息，不能依靠音乐或刺激物强行继续。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "疲劳驾驶"
+        ],
+        "knowledgePointId": "km1-c3-kp17",
+        "knowledgePoint": "疲劳驾驶",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0422",
+        "type": "single",
+        "stem": "驾驶中不断打哈欠并难以保持车道，正确做法是什么？",
+        "options": [
+          "提高车速尽快到达",
+          "打开车窗继续驾驶",
+          "尽快驶入安全地点停车休息",
+          "缩小跟车距离"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "疲劳会降低反应和判断能力，停车休息是唯一可靠的处置方式。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "疲劳驾驶"
+        ],
+        "knowledgePointId": "km1-c3-kp17",
+        "knowledgePoint": "疲劳驾驶",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0423",
+        "type": "judge",
+        "stem": "跟随大型货车行驶时，应保持比跟随小客车更大的距离，以减少视线遮挡。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "大型车辆遮挡前方视野，且制动距离较长，应扩大跟车距离。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "大型车辆"
+        ],
+        "knowledgePointId": "km1-c3-kp36",
+        "knowledgePoint": "大型车辆",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0424",
+        "type": "single",
+        "stem": "尾随大型货车时，正确做法是什么？",
+        "options": [
+          "紧贴货车尾部减少风阻",
+          "增大距离并寻找安全超车时机",
+          "长时间处于货车侧后方盲区",
+          "通过鸣喇叭迫使货车加速"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "扩大距离可以改善视野、预留制动空间，并避免进入货车盲区。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "大型车辆"
+        ],
+        "knowledgePointId": "km1-c3-kp36",
+        "knowledgePoint": "大型车辆",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0425",
+        "type": "judge",
+        "stem": "雨天路面湿滑时，跟车距离应与干燥路面保持相同。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "湿滑路面制动距离增加，应增大跟车距离并降低车速。",
+        "citation": "《中华人民共和国道路交通安全法实施条例》",
+        "tags": [
+          "雨天驾驶"
+        ],
+        "knowledgePointId": "km1-c3-kp37",
+        "knowledgePoint": "雨天驾驶",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0426",
+        "type": "single",
+        "stem": "雨天行驶时，与前车距离应如何调整？",
+        "options": [
+          "适当增大",
+          "保持不变",
+          "缩短",
+          "紧贴前车轮胎印"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "雨天轮胎抓地力下降、制动距离变长，增大距离能够降低追尾风险。",
+        "citation": "《中华人民共和国道路交通安全法实施条例》",
+        "tags": [
+          "雨天驾驶"
+        ],
+        "knowledgePointId": "km1-c3-kp37",
+        "knowledgePoint": "雨天驾驶",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0427",
+        "type": "judge",
+        "stem": "车内堆放物品只要不妨碍驾驶人就座即可，可以遮挡侧窗视线。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "车内物品不得遮挡驾驶视线，也不能影响转向、制动等操作。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "装载安全"
+        ],
+        "knowledgePointId": "km1-c3-kp38",
+        "knowledgePoint": "装载安全",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0428",
+        "type": "single",
+        "stem": "车内放置大件物品时，必须满足什么要求？",
+        "options": [
+          "只遮挡后窗即可",
+          "可压在换挡杆上",
+          "不得遮挡视线或影响安全操作",
+          "由乘车人抱住即可"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "车内装载必须固定并避开驾驶操作区域，确保驾驶视线和空间。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "装载安全"
+        ],
+        "knowledgePointId": "km1-c3-kp38",
+        "knowledgePoint": "装载安全",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      }
+    ],
+    "knowledgePoints": [
+      {
+        "id": "km1-c3-kp01",
+        "title": "起步"
+      },
+      {
+        "id": "km1-c3-kp02",
+        "title": "安全车距"
+      },
+      {
+        "id": "km1-c3-kp03",
+        "title": "雨天行车"
+      },
+      {
+        "id": "km1-c3-kp04",
+        "title": "雾天行车"
+      },
+      {
+        "id": "km1-c3-kp05",
+        "title": "冰雪路面"
+      },
+      {
+        "id": "km1-c3-kp06",
+        "title": "夜间行车"
+      },
+      {
+        "id": "km1-c3-kp07",
+        "title": "隧道行车"
+      },
+      {
+        "id": "km1-c3-kp08",
+        "title": "山区行车"
+      },
+      {
+        "id": "km1-c3-kp09",
+        "title": "应急处置"
+      },
+      {
+        "id": "km1-c3-kp10",
+        "title": "涉水行车"
+      },
+      {
+        "id": "km1-c3-kp11",
+        "title": "超车安全"
+      },
+      {
+        "id": "km1-c3-kp12",
+        "title": "会车安全"
+      },
+      {
+        "id": "km1-c3-kp13",
+        "title": "跟车安全"
+      },
+      {
+        "id": "km1-c3-kp14",
+        "title": "文明驾驶"
+      },
+      {
+        "id": "km1-c3-kp15",
+        "title": "倒车安全"
+      },
+      {
+        "id": "km1-c3-kp16",
+        "title": "转弯安全"
+      },
+      {
+        "id": "km1-c3-kp17",
+        "title": "疲劳驾驶"
+      },
+      {
+        "id": "km1-c3-kp18",
+        "title": "分心驾驶"
+      },
+      {
+        "id": "km1-c3-kp19",
+        "title": "儿童安全"
+      },
+      {
+        "id": "km1-c3-kp20",
+        "title": "安全装备"
+      },
+      {
+        "id": "km1-c3-kp21",
+        "title": "高速公路"
+      },
+      {
+        "id": "km1-c3-kp22",
+        "title": "停车安全"
+      },
+      {
+        "id": "km1-c3-kp23",
+        "title": "急救常识"
+      },
+      {
+        "id": "km1-c3-kp24",
+        "title": "安全带"
+      },
+      {
+        "id": "km1-c3-kp25",
+        "title": "安全距离"
+      },
+      {
+        "id": "km1-c3-kp26",
+        "title": "禁止超车"
+      },
+      {
+        "id": "km1-c3-kp27",
+        "title": "变更车道"
+      },
+      {
+        "id": "km1-c3-kp28",
+        "title": "弯道驾驶"
+      },
+      {
+        "id": "km1-c3-kp29",
+        "title": "隧道驾驶"
+      },
+      {
+        "id": "km1-c3-kp30",
+        "title": "夜间会车"
+      },
+      {
+        "id": "km1-c3-kp31",
+        "title": "灯光使用"
+      },
+      {
+        "id": "km1-c3-kp32",
+        "title": "礼让行人"
+      },
+      {
+        "id": "km1-c3-kp33",
+        "title": "学校路段"
+      },
+      {
+        "id": "km1-c3-kp34",
+        "title": "公交站路段"
+      },
+      {
+        "id": "km1-c3-kp35",
+        "title": "应急车道"
+      },
+      {
+        "id": "km1-c3-kp36",
+        "title": "大型车辆"
+      },
+      {
+        "id": "km1-c3-kp37",
+        "title": "雨天驾驶"
+      },
+      {
+        "id": "km1-c3-kp38",
+        "title": "装载安全"
+      }
+    ]
+  }
+}

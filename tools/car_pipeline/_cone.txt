@@ -1,0 +1,51 @@
+  void _drawCone(Canvas canvas, SimCamera cam, double x, double z) {
+    final base = cam.project(P3(x, 0, z));
+    final tip = cam.project(P3(x, .68, z));
+    if (base == null || tip == null) return;
+    final d = math.max(cam.depth(P3(x, 0, z)), .8);
+    final w = (.22 * 480 / d).clamp(.8, 30.0).toDouble();
+    final hgt = base.dy - tip.dy;
+    final shadow = Rect.fromCenter(center: base + Offset(w * .32, w * .10), width: w * 3.0, height: w * 1.12);
+    canvas.drawOval(
+      shadow,
+      Paint()
+        ..shader = RadialGradient(colors: [
+          Colors.black.withOpacity(.26),
+          Colors.black.withOpacity(0),
+        ]).createShader(shadow),
+    );
+    canvas.drawOval(
+      Rect.fromCenter(center: base, width: w * 2.45, height: w * .72),
+      Paint()..color = const Color(0xFF1C2226),
+    );
+    final body = Path()
+      ..moveTo(base.dx - w, base.dy)
+      ..lineTo(base.dx + w, base.dy)
+      ..lineTo(tip.dx, tip.dy)
+      ..close();
+    canvas.drawPath(
+      body,
+      Paint()
+        ..shader = LinearGradient(
+          begin: Alignment.centerLeft,
+          end: Alignment.centerRight,
+          colors: [
+            const Color(0xFFB94618),
+            const Color(0xFFF07834),
+            const Color(0xFFC14A1A),
+          ],
+          stops: const [0, .42, 1],
+        ).createShader(body.getBounds()),
+    );
+    for (final bandTop in const [.40, .60]) {
+      final band = Path()
+        ..moveTo(base.dx - w * (1 - bandTop * .70), base.dy - hgt * bandTop)
+        ..lineTo(base.dx + w * (1 - bandTop * .70), base.dy - hgt * bandTop)
+        ..lineTo(base.dx + w * (1 - bandTop * .70 - .10), base.dy - hgt * (bandTop + .11))
+        ..lineTo(base.dx - w * (1 - bandTop * .70 - .10), base.dy - hgt * (bandTop + .11))
+        ..close();
+      canvas.drawPath(band, Paint()..color = Colors.white.withOpacity(.82));
+    }
+    canvas.drawLine(tip, base, Paint()..color = Colors.black.withOpacity(.07));
+  }
+

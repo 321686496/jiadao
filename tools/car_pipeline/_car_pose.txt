@@ -1,0 +1,34 @@
+    // 车身姿态：侧倾 + 悬挂起伏 + 轻微俯仰
+    canvas.save();
+    final pivot = rect.center;
+    canvas.translate(pivot.dx, pivot.dy + engine.bodyBob * 26);
+    canvas.rotate(engine.bodyRoll);
+    canvas.scale(1.0, 1.0 + engine.bodyPitch * .5);
+    canvas.translate(-pivot.dx, -pivot.dy);
+    canvas.saveLayer(rect.inflate(24), Paint());
+    canvas.drawImageRect(
+      image,
+      Rect.fromLTWH(0, 0, image.width.toDouble(), image.height.toDouble()),
+      rect,
+      Paint()..filterQuality = FilterQuality.high,
+    );
+    // 阳光反射只落在车身像素上，让车漆、玻璃和棱线更有层次
+    canvas.drawRect(
+      rect,
+      Paint()
+        ..blendMode = BlendMode.srcATop
+        ..shader = const LinearGradient(
+          begin: Alignment(-.85, -.95),
+          end: Alignment(.9, .85),
+          colors: [
+            Color(0x33FFF0C8),
+            Color(0x00FFFFFF),
+            Color(0x1A0E243D),
+          ],
+          stops: [0, .46, 1],
+        ).createShader(rect),
+    );
+    canvas.restore();
+    canvas.restore();
+    _drawWheelContacts(canvas, cam, sprites);
+    _drawCarGlow(canvas, cam, sprites);

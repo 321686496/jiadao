@@ -1,0 +1,8 @@
+  Future<ui.Image?> _loadOptionalImage(String path) async {
+    try {
+      return await _loadImage(path);
+    } catch (_) {
+      return null;
+    }
+  }
+

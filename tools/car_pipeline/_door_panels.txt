@@ -1,0 +1,75 @@
+  /// 四个车门按铰链角度向车外展开；只画靠近镜头的一侧，避免穿模。
+  void _drawDoorPanels(Canvas canvas, SimCamera cam, SimCarSprites sprites) {
+    final amounts = [frontLeftDoor, frontRightDoor, rearLeftDoor, rearRightDoor];
+    if (amounts.every((a) => a < .02)) return;
+    final sh = math.sin(engine.heading), ch = math.cos(engine.heading);
+    P3 w(double lx, double ly, double lz) =>
+        P3(engine.x + ch * lx + sh * lz, ly, engine.z - sh * lx + ch * lz);
+    final carDepth = cam.depth(P3(engine.x, .6, engine.z));
+
+    void panel(double side, bool front, double open) {
+      if (open < .02) return;
+      final halfW = sprites.widthMeters * .47;
+      final hingeZ = (front ? 1 : -1) * sprites.lengthMeters * .13;
+      final edgeClosedZ = (front ? 1 : -1) * sprites.lengthMeters * .36;
+      final doorLen = (edgeClosedZ - hingeZ).abs();
+      final angle = open * 1.18;
+      final hingeX = side * halfW;
+      final edgeX = hingeX + side * math.sin(angle) * doorLen;
+      final edgeZ = hingeZ + (front ? 1 : -1) * math.cos(angle) * doorLen;
+      final mid = w((hingeX + edgeX) / 2, .65, (hingeZ + edgeZ) / 2);
+      if (cam.depth(mid) > carDepth + .22) return;
+
+      final bottomH = cam.project(w(hingeX, .27, hingeZ));
+      final bottomE = cam.project(w(edgeX, .27, edgeZ));
+      final topE = cam.project(w(edgeX, 1.08, edgeZ));
+      final topH = cam.project(w(hingeX, 1.08, hingeZ));
+      if ([bottomH, bottomE, topE, topH].any((p) => p == null)) return;
+      final body = Path()
+        ..moveTo(bottomH!.dx, bottomH.dy)
+        ..lineTo(bottomE!.dx, bottomE.dy)
+        ..lineTo(topE!.dx, topE.dy)
+        ..lineTo(topH!.dx, topH.dy)
+        ..close();
+      canvas.drawPath(body, Paint()..color = sprites.accent.withOpacity(.94));
+      canvas.drawPath(
+        body,
+        Paint()
+          ..style = PaintingStyle.stroke
+          ..strokeWidth = 1.2
+          ..color = Colors.black.withOpacity(.34),
+      );
+
+      final gbH = cam.project(w(hingeX, .69, hingeZ));
+      final gbE = cam.project(w(edgeX, .69, edgeZ));
+      final gtE = cam.project(w(edgeX, 1.02, edgeZ));
+      final gtH = cam.project(w(hingeX, 1.02, hingeZ));
+      if ([gbH, gbE, gtE, gtH].every((p) => p != null)) {
+        final glass = Path()
+          ..moveTo(gbH!.dx, gbH.dy)
+          ..lineTo(gbE!.dx, gbE.dy)
+          ..lineTo(gtE!.dx, gtE.dy)
+          ..lineTo(gtH!.dx, gtH.dy)
+          ..close();
+        canvas.drawPath(
+          glass,
+          Paint()
+            ..shader = const LinearGradient(
+              begin: Alignment.topLeft,
+              end: Alignment.bottomRight,
+              colors: [Color(0xAA7290A2), Color(0xCC263947)],
+            ).createShader(glass.getBounds()),
+        );
+      }
+      final handle = cam.project(w(edgeX - side * .06, .72, edgeZ));
+      if (handle != null) {
+        canvas.drawCircle(handle, 1.7, Paint()..color = Colors.black.withOpacity(.58));
+      }
+    }
+
+    panel(-1, true, frontLeftDoor);
+    panel(1, true, frontRightDoor);
+    panel(-1, false, rearLeftDoor);
+    panel(1, false, rearRightDoor);
+  }
+

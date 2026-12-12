@@ -1,0 +1,10 @@
+const fs=require('fs');const p='app/lib/features/simulate/engine.dart';let s=fs.readFileSync(p,'utf8');
+const read=f=>fs.readFileSync('tools/car_pipeline/'+f,'utf8').replace(/\r\n/g,'\n');
+const viewState=read('_view_state.txt'),steer=read('_steer_block.txt'),camera=read('_camera_block.txt');
+s=s.replace('  bool _visualsReady = false;\n','  bool _visualsReady = false;\n'+viewState);
+const oldSteer="    final targetSteer = steerInput * .52;\n    steer += (targetSteer - steer) * math.min(1, dt * 7);\n    if (steerInput == 0) steer *= (1 - math.min(1, dt * 4));\n";
+if(!s.includes(oldSteer))throw new Error('steer marker');s=s.replace(oldSteer,steer);
+s=s.replace('    wheelSpin += spd * dt * 3;\n','    wheelSpin += (speed * dt) / .32;\n');
+const camStart=s.indexOf('    final focal = chase\n');const camEnd=s.indexOf('    final horizon = center.dy - focal * math.tan(pitch);\n',camStart);if(camStart<0||camEnd<0)throw new Error('camera markers');s=s.slice(0,camStart)+camera+s.slice(camEnd+'    final horizon = center.dy - focal * math.tan(pitch);\n'.length);
+s=s.replace('    _drawVignette(canvas, size);\n','    _drawAtmosphere(canvas, size, horizon, chase: chase);\n    _drawVignette(canvas, size);\n');
+fs.writeFileSync(p,s);console.log('patched engine core');

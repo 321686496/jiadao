@@ -1,0 +1,44 @@
+async function waitNodeMap(page, timeoutMs = 300000) {
+  const t0 = Date.now();
+  while (Date.now() - t0 < timeoutMs) {
+    const r = await page.evaluate(() => new Promise((resolve) => {
+      let done = false;
+      const timer = setTimeout(() => { if (!done) { done = true; resolve({ timeout: true }); } }, 5000);
+      try {
+        window.__api.getNodeMap((e, v) => {
+          if (done) return;
+          done = true; clearTimeout(timer);
+          resolve({ count: Object.keys(v || {}).length, err: String(e || '') });
+        });
+      } catch (err) { done = true; clearTimeout(timer); resolve({ error: String(err) }); }
+    }));
+    if ((r.count || 0) > 1) return r.count;
+    await sleep(2500);
+  }
+  throw new Error('node map timeout');
+}
+
+async function loadCar(page, uid) {
+  await page.goto(HOST, { waitUntil: 'domcontentloaded' });
+  await page.evaluate((uid) => new Promise((resolve, reject) => {
+    const iframe = document.getElementById('viewer');
+    const client = new Sketchfab(iframe);
+    const timer = setTimeout(() => reject(new Error('viewer init timeout')), 120000);
+    client.init(uid, {
+      autostart: 1, transparent: 1, continuousRender: 1,
+      ui_infos: 0, ui_controls: 0, ui_stop: 0, ui_watermark: 0, ui_annotations: 0,
+      ui_hint: 0, ui_general_controls: 0, ui_help: 0, ui_settings: 0, ui_fullscreen: 0,
+      ui_loading: 0, scrollwheel: 1, double_click: 0, shadow: 1,
+      success(api) {
+        window.__api = api;
+        clearTimeout(timer);
+        api.start();
+        resolve();
+      },
+      error(e) { clearTimeout(timer); reject(new Error(String(e))); },
+    });
+  }), uid);
+  const count = await waitNodeMap(page);
+  await sleep(4000);
+  return count;
+}

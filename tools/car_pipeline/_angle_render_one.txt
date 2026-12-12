@@ -1,0 +1,67 @@
+async function renderOne(page,car){
+  const log=m=>console.log(`  ${car.id} ${m}`);
+  await page.setViewportSize({width:1280,height:1280});
+  await loadCar(page,car.uid);
+  await hideUi(page);
+  await sleep(2000);
+  const base=await setup(page);
+  let C,front,right,scale,lengthUnits;
+  const infoFile=path.join(__dirname,'_shots',car.id+'_info.json');
+  if(fs.existsSync(infoFile)){
+    const info=JSON.parse(fs.readFileSync(infoFile,'utf8'));
+    C=info.C;front=info.front;right=info.right;scale=info.scale;lengthUnits=info.lengthUnits;
+    log(`info scale=${scale.toFixed(4)}`);
+  } else {
+    const {R,a0}=base;
+    const CCC=base.C;
+    await setFov(page,45);
+    const TW=1200,TH=1200,dTopR=1.55*R;
+    await setCam(page,v3.add(CCC,v3.add(v3.mul(UP,dTopR),v3.mul(a0,.10*R/3))),CCC);
+    const topRough=await shot(page,TW,TH);
+    const st=await alphaStats(topRough,200);
+    if(!st)throw new Error('top render failed');
+    const camTop=await getCam(page);
+    const viewDir=v3.norm(v3.sub(CCC,camTop.position));
+    const screenRight=v3.norm(v3.cross(viewDir,UP));
+    const screenUp=v3.norm(v3.cross(screenRight,viewDir));
+    const vImg=axisFromTop(st);
+    let axisW=v3.norm(v3.add(v3.mul(screenRight,vImg[0]),v3.mul(screenUp,-vImg[1])));
+    if(v3.dot(axisW,a0)<0)axisW=v3.mul(axisW,-1);
+    front=v3.norm([axisW[0],axisW[1],0]);
+    if(car.flip)front=v3.mul(front,-1);
+    right=[front[1],-front[0],0];
+    const SW=1200,SH=800,sideDist=2.1*R;
+    let sideBuf=null,sideBox=null;
+    for(let i=0;i<5;i++){
+      await setCam(page,v3.add(CCC,v3.mul(right,sideDist*(1.35+i*.18))),CCC);
+      sideBuf=await shot(page,SW,SH);
+      sideBox=await alphaStats(sideBuf,200);
+      if(sideBox&&sideBox.x0>3&&sideBox.x1<SW-4)break;
+    }
+    if(!sideBox)throw new Error('side render failed');
+    const fov=await getFov(page);
+    const wpp=(2*sideDist*Math.tan(fov*D2R/2))/SH;
+    lengthUnits=sideBox.w*wpp;
+    scale=car.length/lengthUnits;
+    C=CCC;
+    log(`computed scale=${scale.toFixed(4)} len=${lengthUnits.toFixed(1)}`);
+  }
+  await hideNamed(page,car.hideMaterials,log);
+  await setFov(page,22);
+  const elev=14*D2R;
+  const d=7.6*Math.max(1,car.length/4.9)/scale;
+  for(const [name,angle] of [['chase_l',-0.52],['chase_r',0.52]]){
+    const rear=[-front[0],-front[1]];
+    const rx=rear[0]*Math.cos(angle)-rear[1]*Math.sin(angle);
+    const ry=rear[0]*Math.sin(angle)+rear[1]*Math.cos(angle);
+    const pos=[C[0]+rx*d*Math.cos(elev),C[1]+ry*d*Math.cos(elev),C[2]+d*Math.sin(elev)];
+    const target=[C[0],C[1],C[2]-.05/scale];
+    await setCam(page,pos,target,800);
+    const buf=await shot(page,2400,1800,1000);
+    const out=path.join(ASSETS,car.id,name+'.png');
+    await sharp(await crop(buf,.04)).resize({height:900}).png().toFile(out);
+    log(`${name} ok`);
+  }
+  return {id:car.id,scale,lengthUnits,ok:true};
+}
+

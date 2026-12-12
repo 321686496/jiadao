@@ -1,0 +1,13 @@
+  void _orbitView(DragUpdateDetails details) {
+    if (_engine.view == SimView.top) return;
+    setState(() => _engine.orbitView(details.delta.dx, details.delta.dy));
+  }
+
+  void _resetViewLook() {
+    setState(() => _engine.resetViewLook());
+  }
+
+  void _cycleView() {
+    setState(() {
+      _engine.resetViewLook();
+      switch (_engine.view) {

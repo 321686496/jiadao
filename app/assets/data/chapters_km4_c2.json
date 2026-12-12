@@ -1,0 +1,2788 @@
+{
+  "subject": 4,
+  "chapter": {
+    "id": "km4-c2",
+    "title": "恶劣天气与复杂道路",
+    "questions": [
+      {
+        "id": "km4-0061",
+        "type": "single",
+        "stem": "雨天驾驶机动车，路面湿滑，正确的做法是什么？",
+        "options": [
+          "降低车速，加大跟车距离，避免紧急制动",
+          "提高车速尽快驶离雨区",
+          "跟车更近以免被加塞",
+          "频繁变更车道寻找快车道"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "雨天路面附着系数下降，制动距离明显延长，轮胎与路面之间还可能形成水膜。应降低车速、加大跟车距离，采用缓踩制动和缓打方向的方式操作，避免急刹急转导致侧滑失控。",
+        "tags": [
+          "雨天行车"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp01",
+        "knowledgePoint": "雨天行车",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0062",
+        "type": "judge",
+        "stem": "雨天路面湿滑，车辆的制动距离会比干燥路面缩短。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "雨水在轮胎与路面之间形成水膜，使附着力大幅下降，制动时车轮容易抱死打滑，制动距离反而明显延长。因此雨天必须降低车速并提前采取制动，不能按照干燥路面的经验判断刹车距离。",
+        "tags": [
+          "雨天行车"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp01",
+        "knowledgePoint": "雨天行车",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0063",
+        "type": "multiple",
+        "stem": "雨天行车应当注意哪些事项？",
+        "options": [
+          "开启示廓灯和近光灯，提高被发现的概率",
+          "通过积水路段后轻踩制动恢复制动效能",
+          "遇大暴雨时选择安全地点停车等待",
+          "雨天高速行驶时紧跟前车减少被溅水"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "雨天视线差，应开启灯光让他人及时发现本车；涉水后制动片沾水会导致制动效能下降，可通过轻踩制动烘干；暴雨严重影响视线时应选择安全地点停车。紧跟前车会因视线和制动距离不足而追尾。",
+        "tags": [
+          "雨天行车"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp01",
+        "knowledgePoint": "雨天行车",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0064",
+        "type": "single",
+        "stem": "雾天行车时，应当如何使用灯光？",
+        "options": [
+          "开启雾灯、近光灯、示廓灯和前后位灯",
+          "只开启远光灯",
+          "开启危险报警闪光灯并高速行驶",
+          "关闭所有灯光以免反光"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "雾天能见度低，应开启雾灯、近光灯、示廓灯和前后位灯，既照亮前方又让他人及早发现本车。远光灯会被雾气反射形成光幕，反而看不清路面；关闭灯光则完全失去警示作用。",
+        "tags": [
+          "雾天行车",
+          "灯光使用"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp02",
+        "knowledgePoint": "雾天行车",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0065",
+        "type": "judge",
+        "stem": "雾天行车开启远光灯可以看得更远更清楚。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "雾由大量悬浮水滴组成，远光灯的光线会被水滴强烈散射并反射回来，在车前形成白茫茫的光幕，反而使驾驶人看不清道路。雾天应使用雾灯和近光灯，并降低车速、加大车距。",
+        "tags": [
+          "雾天行车"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp02",
+        "knowledgePoint": "雾天行车",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0066",
+        "type": "multiple",
+        "stem": "雾天在高速公路上行驶，能见度小于50米时，下列做法正确的有哪些？",
+        "options": [
+          "开启雾灯、近光灯、示廓灯和危险报警闪光灯",
+          "车速不得超过每小时20公里",
+          "尽快从最近的出口驶离高速公路",
+          "保持每小时60公里以上速度通过"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "能见度小于50米时，应开启雾灯、近光灯、示廓灯和危险报警闪光灯，车速不得超过每小时20公里，并尽快从最近的出口驶离高速公路。此时保持较高车速通过极易发生多车连环相撞。",
+        "tags": [
+          "雾天行车",
+          "高速公路"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第七十八条、第八十条",
+        "knowledgePointId": "km4-c2-kp02",
+        "knowledgePoint": "雾天行车",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0067",
+        "type": "single",
+        "stem": "在冰雪路面上行驶，最需要注意的问题是什么？",
+        "options": [
+          "缓慢起步、平稳转向、避免急加速和急制动",
+          "提高车速以缩短行程",
+          "频繁踩制动试探路面",
+          "加大油门通过积雪"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "冰雪路面附着力极低，急加速、急制动和急转向都容易使车轮失去抓地力而发生侧滑。应缓抬离合器或缓踩加速踏板起步，转向和制动都要轻柔连贯，尽量保持车辆匀速直线行驶。",
+        "tags": [
+          "冰雪路面"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp03",
+        "knowledgePoint": "冰雪路面",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0068",
+        "type": "judge",
+        "stem": "在冰雪路面上车辆发生侧滑时，应立即猛打方向盘修正。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "冰雪路面上猛打方向会使车轮失去附着条件，侧滑反而加剧甚至造成车辆旋转。正确做法是松抬加速踏板、缓踩制动，并向侧滑方向适度转动方向盘，待车辆恢复抓地后再缓慢回正。",
+        "tags": [
+          "冰雪路面",
+          "侧滑"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp03",
+        "knowledgePoint": "冰雪路面",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0069",
+        "type": "single",
+        "stem": "在冰雪路面起步时，为防止车轮空转打滑，应当怎样做？",
+        "options": [
+          "缓抬离合器、轻踩加速踏板，必要时用二挡起步",
+          "大油门快速起步",
+          "原地猛轰油门",
+          "拉紧驻车制动强行起步"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "冰雪路面附着力小，起步扭矩过大会使驱动轮空转打滑。应缓抬离合器、轻踩加速踏板，让驱动力平缓输出，手动挡车辆可用二挡起步以减小轮上扭矩，必要时在驱动轮下铺垫防滑物。",
+        "tags": [
+          "冰雪路面",
+          "起步"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp03",
+        "knowledgePoint": "冰雪路面",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0070",
+        "type": "multiple",
+        "stem": "冰雪天气行车，下列做法正确的有哪些？",
+        "options": [
+          "安装防滑链或更换冬季轮胎",
+          "适当降低轮胎气压以增大接地面积",
+          "加大跟车距离，提前减速",
+          "通过结冰桥面时加速冲过"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "安装防滑链或冬季轮胎可显著提高附着力，适当降低胎压能增大接地面积，加大车距和提前减速则为制动留出余量。桥面悬空散热快更易结冰，加速冲过极易失去控制，应减速匀速通过。",
+        "tags": [
+          "冰雪路面"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp03",
+        "knowledgePoint": "冰雪路面",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0071",
+        "type": "single",
+        "stem": "驾驶机动车通过漫水路段前，首先应当做什么？",
+        "options": [
+          "停车观察水深和水底情况，判断车辆能否通过",
+          "加速冲过水面",
+          "跟随前车直接下水",
+          "鸣喇叭后直接通过"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "漫水路段的深度、流速和水底路况都不清楚，贸然下水可能造成熄火、车辆漂浮甚至被水流冲走。应先停车观察，确认水深不超过车辆安全涉水深度、水底坚实后，再低挡匀速缓慢通过。",
+        "tags": [
+          "涉水行车"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp04",
+        "knowledgePoint": "涉水行车",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0072",
+        "type": "judge",
+        "stem": "车辆涉水后可以立即高速行驶，让制动片上的水尽快甩干。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "涉水后制动片与制动盘之间残留水分，制动效能明显下降，此时高速行驶遇到情况将无法有效制动。正确做法是低速行驶并轻踩制动，通过摩擦产生的热量把水蒸发，待制动恢复正常后再正常行驶。",
+        "tags": [
+          "涉水行车",
+          "制动"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第七十八条、第八十条",
+        "knowledgePointId": "km4-c2-kp04",
+        "knowledgePoint": "涉水行车",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0073",
+        "type": "multiple",
+        "stem": "车辆涉水前应做哪些准备？",
+        "options": [
+          "确认水深不超过车辆安全涉水深度",
+          "关闭车窗，防止水进入车内",
+          "选择低挡位，保持稳定动力",
+          "在水中换挡或停车"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "涉水前应确认水深在安全范围内，关闭车窗避免水涌入，并选择低挡位保证稳定动力和排气压力。在水中换挡或停车会导致动力中断、排气管进水，极易造成发动机熄火且难以再次启动。",
+        "tags": [
+          "涉水行车"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp04",
+        "knowledgePoint": "涉水行车",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0074",
+        "type": "single",
+        "stem": "车辆通过积水路段时，正确的驾驶方式是什么？",
+        "options": [
+          "低挡匀速缓慢通过，中途不停车、不换挡",
+          "高速冲过以减少涉水时间",
+          "在积水中频繁加减速",
+          "空挡滑行通过"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "低挡匀速行驶可以保持较高的发动机转速和排气压力，防止水倒灌进排气管，同时避免激起大浪进入进气口。中途停车、换挡或空挡滑行都会中断动力，容易造成熄火和车辆被困水中。",
+        "tags": [
+          "涉水行车"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp04",
+        "knowledgePoint": "涉水行车",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0075",
+        "type": "judge",
+        "stem": "车辆在积水中熄火后，可以立即再次启动发动机。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "在积水中熄火往往是因为进气道或排气管进水，此时再次启动会使水被吸入气缸。水不可压缩，会造成连杆弯曲、缸体损坏等严重机械故障，正确做法是关闭电源、离开车辆并等待救援。",
+        "tags": [
+          "涉水行车"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp04",
+        "knowledgePoint": "涉水行车",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0076",
+        "type": "multiple",
+        "stem": "车辆涉水后应当检查哪些部位？",
+        "options": [
+          "制动效能是否正常",
+          "发动机运转是否平稳",
+          "车灯和电气设备是否正常",
+          "轮胎花纹深度是否变大"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "涉水后要检查制动效能是否恢复、发动机是否因进水而运转异常、车灯和电气设备是否受潮失效，这些直接关系到行车安全。轮胎花纹深度由磨损决定，不会因为涉水而变大。",
+        "tags": [
+          "涉水行车"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp04",
+        "knowledgePoint": "涉水行车",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0077",
+        "type": "single",
+        "stem": "在山区道路上行驶，遇到连续弯道时应当怎样做？",
+        "options": [
+          "提前减速、靠右行驶，必要时鸣喇叭示意",
+          "占用对向车道走直线以减小转弯半径",
+          "加速通过以缩短在弯道的时间",
+          "在弯道内超车"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "山区连续弯道视距短，无法预知对向来车。应提前减速并靠右行驶，视线受阻时鸣喇叭示意，同时注意山体一侧的落石和路肩塌陷。占用对向车道或弯内超车极易与来车正面相撞。",
+        "tags": [
+          "山区道路"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp05",
+        "knowledgePoint": "山区道路",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0078",
+        "type": "judge",
+        "stem": "山区连续下坡时，可以挂空挡滑行以节省燃油。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "空挡滑行失去了发动机的制动作用，车辆只能依靠行车制动减速，长时间使用会使制动器过热而失效，形成极度危险的失控状态。连续下坡应挂低挡，利用发动机制动控制车速。",
+        "tags": [
+          "山区道路",
+          "下坡"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp05",
+        "knowledgePoint": "山区道路",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0079",
+        "type": "single",
+        "stem": "长距离下坡时，控制车速的正确方法是什么？",
+        "options": [
+          "挂低挡利用发动机制动，配合间歇轻踩制动",
+          "全程踩住制动踏板",
+          "空挡滑行并频繁点刹",
+          "关闭发动机滑行"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "长下坡持续使用行车制动会使制动器温度急剧升高，出现热衰退甚至完全失灵。应挂入低挡借助发动机制动控制车速，只在需要时短促轻踩制动，使制动器有冷却的时间。",
+        "tags": [
+          "山区道路",
+          "下坡"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp05",
+        "knowledgePoint": "山区道路",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0080",
+        "type": "multiple",
+        "stem": "山区道路行车，下列做法正确的有哪些？",
+        "options": [
+          "狭窄坡路会车时下坡车让上坡车先行",
+          "靠山体一侧行驶时注意落石",
+          "会车时减速靠右，必要时停车",
+          "在临崖路段紧贴路边行驶以便让车"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "狭窄坡路会车应下坡让上坡，因上坡车起步困难；靠山体一侧要警惕落石；会车时应减速靠右，必要时停车避让。临崖路段路肩可能松软塌陷，紧贴路边行驶有坠崖风险。",
+        "tags": [
+          "山区道路"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp05",
+        "knowledgePoint": "山区道路",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0081",
+        "type": "single",
+        "stem": "驾驶机动车通过弯道时，正确的做法是什么？",
+        "options": [
+          "进弯前减速，弯中匀速，出弯后再加速",
+          "进弯前加速，弯中制动",
+          "在弯道内急打方向",
+          "弯道内占用对向车道取直"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "车辆转弯时会产生离心力，车速越高离心力越大，超过轮胎附着力就会侧滑。正确做法是进弯前完成减速，弯中保持匀速平稳通过，出弯时再逐渐加速，同时始终在本车道内行驶。",
+        "tags": [
+          "弯道驾驶"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp06",
+        "knowledgePoint": "弯道驾驶",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0082",
+        "type": "judge",
+        "stem": "在视线良好的弯道上可以借用对向车道超车。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "弯道内即使能看见一段对向路面，也无法保证弯道后方没有来车，且车辆在弯中横向偏移大、操控余量小。法律禁止在弯道超车，应在本车道内依次通过，待直线路段视线良好时再判断。",
+        "tags": [
+          "弯道驾驶",
+          "超车"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp06",
+        "knowledgePoint": "弯道驾驶",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0083",
+        "type": "multiple",
+        "stem": "通过弯道时应当注意哪些问题？",
+        "options": [
+          "控制车速，防止离心力过大导致侧滑",
+          "注意弯道内侧可能出现的行人或非机动车",
+          "握稳方向盘，避免急打急回",
+          "在弯道内紧急制动以降低车速"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "弯道行驶要控制车速以减小离心力，警惕内侧盲区突然出现的行人和非机动车，并握稳方向盘平顺转向。在弯道内紧急制动会使车轮抱死或载荷突变，极易造成侧滑甚至冲出路面。",
+        "tags": [
+          "弯道驾驶"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp06",
+        "knowledgePoint": "弯道驾驶",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0084",
+        "type": "single",
+        "stem": "通过窄桥、窄路时，正确的做法是什么？",
+        "options": [
+          "减速慢行，确认对向无来车或双方协调后依次通过",
+          "加速抢先通过",
+          "在桥面中间停车等待",
+          "鸣喇叭强行通过"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "窄桥窄路宽度有限，双向车辆难以并行。应提前减速，观察对向是否有来车，必要时在宽处等待，双方协调后依次通过。加速抢行或在桥面停车都会造成僵持甚至剐蹭坠桥。",
+        "tags": [
+          "窄桥窄路"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp07",
+        "knowledgePoint": "窄桥窄路",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0085",
+        "type": "judge",
+        "stem": "在狭窄的坡路会车时，下坡车应当让上坡车先行。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "上坡车辆中途停车后再起步容易后溜且动力不足，下坡车辆停车和重新起步相对容易，因此狭窄坡路会车时下坡车应让上坡车先行。但若下坡车已行至中途而上坡车尚未上坡，则应上坡车让行。",
+        "tags": [
+          "会车"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp08",
+        "knowledgePoint": "会车",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0086",
+        "type": "multiple",
+        "stem": "下列会车情形中，让行规则正确的有哪些？",
+        "options": [
+          "有障碍的一方让无障碍的一方先行",
+          "下坡车让上坡车先行",
+          "靠山体一侧的车辆让不靠山体的一侧先行",
+          "右转弯车辆让左转弯车辆先行"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "有障碍一方让无障碍一方、下坡让上坡、靠山体一侧让不靠山体一侧，都是为了保证通行空间和起步便利。转弯让行规则是左转弯车辆让直行车辆先行，右转让左转的说法与实际规定相反。",
+        "tags": [
+          "会车"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp08",
+        "knowledgePoint": "会车",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0087",
+        "type": "single",
+        "stem": "驾驶机动车进入隧道前，应当提前做好哪些准备？",
+        "options": [
+          "开启前照灯，降低车速，摘下墨镜",
+          "加速通过以缩短隧道内行驶时间",
+          "开启远光灯并鸣喇叭",
+          "在隧道口停车观察"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "隧道内照明有限，进出洞口还有明暗适应过程，因此进洞前应开启前照灯、适当降低车速并摘下墨镜，使眼睛有时间适应。加速通过或在洞口停车都会给后车造成危险。",
+        "tags": [
+          "隧道行车"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp09",
+        "knowledgePoint": "隧道行车",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0088",
+        "type": "judge",
+        "stem": "隧道内可以临时停车让乘员下车拍照。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "隧道内空间封闭、视线差、没有紧急停车带，停车会使后车在极短距离内发现障碍，极易造成追尾和连环事故。除车辆故障等紧急情况外，隧道内严禁停车，乘员更不应下车停留。",
+        "tags": [
+          "隧道行车"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp09",
+        "knowledgePoint": "隧道行车",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0089",
+        "type": "single",
+        "stem": "在隧道内行驶时，应当使用什么灯光？",
+        "options": [
+          "近光灯",
+          "远光灯",
+          "危险报警闪光灯",
+          "只开启示廓灯"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "隧道内照明条件有限，开启近光灯既能照亮前方道路，又不会使对向或前车驾驶人眩目。远光灯在封闭空间内反射强烈，会严重干扰其他驾驶人，危险报警闪光灯只在紧急情况使用。",
+        "tags": [
+          "隧道行车",
+          "灯光使用"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十八条、第五十八条",
+        "knowledgePointId": "km4-c2-kp09",
+        "knowledgePoint": "隧道行车",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0090",
+        "type": "multiple",
+        "stem": "在隧道内行车，下列做法正确的有哪些？",
+        "options": [
+          "按车道行驶，不随意变更车道",
+          "保持安全车距",
+          "遇前车缓行时耐心跟随",
+          "在隧道内超车以尽快驶出"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "隧道内应按车道依次行驶，保持安全车距，遇前车缓行时耐心跟随，因为隧道内变道和超车空间极小且视距受限。隧道内超车一旦发生刮碰，救援困难，极易造成长时间拥堵和次生事故。",
+        "tags": [
+          "隧道行车"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp09",
+        "knowledgePoint": "隧道行车",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0091",
+        "type": "single",
+        "stem": "大风天气行车，正确的做法是什么？",
+        "options": [
+          "双手握稳方向盘，降低车速，注意横风影响",
+          "单手扶方向盘以便随时调整",
+          "加速通过以缩短受风时间",
+          "紧贴大型车辆行驶以减少风阻"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "大风会使车辆产生横向偏移，尤其在驶出隧道、通过桥面和超越大型车辆时风力突变明显。应双手握稳方向盘、降低车速，随时修正方向。紧贴大型车辆会因气流扰动和视线遮挡而更危险。",
+        "tags": [
+          "大风天气"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp10",
+        "knowledgePoint": "大风天气",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0092",
+        "type": "judge",
+        "stem": "大风天气超越大型车辆时，要注意气流对车辆稳定性的影响。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "大型车辆行驶时会带动周围气流，超越过程中车辆先受排斥后受吸引，可能出现明显横向摆动。因此大风天超车要握稳方向盘、适当加大横向间距并降低车速，做好随时修正方向的准备。",
+        "tags": [
+          "大风天气"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp10",
+        "knowledgePoint": "大风天气",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0093",
+        "type": "multiple",
+        "stem": "大风天气行车应当注意哪些问题？",
+        "options": [
+          "注意行人、非机动车被风吹偏",
+          "警惕路面上的杂物和广告牌等坠落物",
+          "关闭车窗，防止沙尘进入车内",
+          "在风口处加速通过"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "大风天行人和非机动车容易被风吹得偏离方向，路面还可能有被吹落的杂物、广告牌等，应减速避让并关闭车窗。风口处风力突然增大，加速通过会放大车辆偏移，应减速稳握方向。",
+        "tags": [
+          "大风天气"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp10",
+        "knowledgePoint": "大风天气",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0094",
+        "type": "single",
+        "stem": "沙尘天气能见度很低时，应当怎样做？",
+        "options": [
+          "开启雾灯和近光灯，降低车速，必要时驶离道路停车等待",
+          "开启远光灯加速行驶",
+          "关闭灯光以减少扬尘",
+          "紧跟前车尾灯高速行驶"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "沙尘天气能见度显著下降，应开启雾灯、近光灯和示廓灯提高被发现概率，同时降低车速；能见度不足以安全行驶时应驶离道路，在安全地点停车等待。远光灯会被沙尘反射，反而看不清。",
+        "tags": [
+          "沙尘天气"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp11",
+        "knowledgePoint": "沙尘天气",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0095",
+        "type": "judge",
+        "stem": "沙尘天气开启远光灯可以穿透沙尘看清道路。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "沙尘中的颗粒会散射和反射光线，远光灯照射后在车前形成明亮的光幕，使驾驶人更难看清前方路况。沙尘天气应使用雾灯和近光灯，并降低车速、加大车距，必要时停车等待。",
+        "tags": [
+          "沙尘天气"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十八条、第五十八条",
+        "knowledgePointId": "km4-c2-kp11",
+        "knowledgePoint": "沙尘天气",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0096",
+        "type": "multiple",
+        "stem": "沙尘天气行车，下列做法正确的有哪些？",
+        "options": [
+          "关闭车窗并开启空调内循环",
+          "降低车速，加大跟车距离",
+          "注意路面浮沙可能导致附着力下降",
+          "为看清路况紧跟前方车辆"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "沙尘天应关闭车窗并使用内循环防止沙尘进入车内，同时降低车速、加大车距，并注意路面浮沙会使附着力下降。紧跟前方车辆会因视线遮挡和车距不足而在前车急刹时追尾。",
+        "tags": [
+          "沙尘天气"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp11",
+        "knowledgePoint": "沙尘天气",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0097",
+        "type": "single",
+        "stem": "夏季高温条件下长时间行车，最需要防范的车辆故障是什么？",
+        "options": [
+          "轮胎温度过高导致爆胎",
+          "车载音响失灵",
+          "座椅调节失灵",
+          "车内出现异味"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "高温会使轮胎内气压升高、橡胶老化加速，长时间高速行驶胎温进一步上升，容易发生爆胎。出车前应检查胎压和胎面状况，行驶中适当休息让轮胎降温，不可向高温轮胎直接泼冷水。",
+        "tags": [
+          "高温天气"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第五十二条",
+        "knowledgePointId": "km4-c2-kp12",
+        "knowledgePoint": "高温天气",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0098",
+        "type": "judge",
+        "stem": "夏季高温时轮胎气压过高，会增加爆胎的风险。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "胎压过高会使轮胎胎体张力增大、接地面积减小，遇到路面凸起或高温持续作用时更容易发生爆胎。夏季应按照厂家规定保持合适胎压，长途行驶中途适当休息，让轮胎自然降温。",
+        "tags": [
+          "高温天气"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp12",
+        "knowledgePoint": "高温天气",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0099",
+        "type": "multiple",
+        "stem": "夏季高温行车，下列做法正确的有哪些？",
+        "options": [
+          "出车前检查轮胎气压和胎面状况",
+          "避免长时间连续高速行驶",
+          "注意水温表，防止发动机过热",
+          "向高温轮胎浇冷水快速降温"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "高温行车要检查胎压和胎面、避免长时间高速行驶、关注水温防止发动机过热。向高温轮胎浇冷水会使橡胶和帘布层因骤冷产生内应力而损坏，正确方式是停车自然降温。",
+        "tags": [
+          "高温天气"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp12",
+        "knowledgePoint": "高温天气",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0100",
+        "type": "single",
+        "stem": "雷雨天气在空旷路段行车，应当注意什么？",
+        "options": [
+          "关闭车窗，不将手臂伸出车外，避免停留在孤立大树下",
+          "在孤立大树下停车避雨",
+          "打开车窗便于观察",
+          "将车辆停在广告牌下"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "雷雨天应关闭车窗待在车内，车厢金属壳体可起到一定的屏蔽作用。孤立大树、广告牌和高压线附近易遭雷击或发生倒塌，应远离这些位置，也不要把手臂伸出车外。",
+        "tags": [
+          "雷雨天气"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp13",
+        "knowledgePoint": "雷雨天气",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0101",
+        "type": "single",
+        "stem": "高速公路上突然遇到团雾，正确的做法是什么？",
+        "options": [
+          "立即开启雾灯和危险报警闪光灯，平稳减速，就近驶离",
+          "急踩制动立即停车",
+          "开启远光灯继续高速行驶",
+          "在行车道上停车等待雾散"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "团雾能见度骤降，后车同样来不及反应，急刹或在行车道停车会造成连环追尾。应立刻开启雾灯、近光灯和危险报警闪光灯，平稳减速，并尽快从最近的出口驶离高速公路。",
+        "tags": [
+          "团雾",
+          "高速公路"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第七十八条、第八十条",
+        "knowledgePointId": "km4-c2-kp14",
+        "knowledgePoint": "团雾",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0102",
+        "type": "judge",
+        "stem": "高速公路遇团雾时，应立即在行车道上紧急制动停车。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "高速公路后车车速高、跟车距离有限，突然在行车道紧急制动极易被追尾，而且团雾中后车发现前车的时间极短。正确做法是开启灯光、平稳减速，尽快驶离高速或驶入服务区。",
+        "tags": [
+          "团雾",
+          "高速公路"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第七十八条、第八十条",
+        "knowledgePointId": "km4-c2-kp14",
+        "knowledgePoint": "团雾",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0103",
+        "type": "multiple",
+        "stem": "在高速公路上遇到团雾，下列做法正确的有哪些？",
+        "options": [
+          "开启雾灯、近光灯、示廓灯和危险报警闪光灯",
+          "降低车速，加大与前车的距离",
+          "从最近的出口驶离高速公路",
+          "在应急车道内停车等待雾散"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "遇团雾应立即开启相应灯光、降低车速并加大车距，尽快从最近出口驶离。在应急车道停车仍然处在车流附近，能见度低时容易被后车追尾，且占用救援通道，不是安全的处置方式。",
+        "tags": [
+          "团雾",
+          "高速公路"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第七十八条、第八十条",
+        "knowledgePointId": "km4-c2-kp14",
+        "knowledgePoint": "团雾",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0104",
+        "type": "single",
+        "stem": "雨天在高速公路上行驶，遇到路面积水时应当怎样做？",
+        "options": [
+          "提前松抬加速踏板减速，握稳方向盘平稳通过",
+          "猛踩制动快速降速",
+          "加速冲过积水区",
+          "急打方向绕过积水"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "高速通过积水时轮胎会产生滑水现象而失去附着力，猛踩制动或急打方向都会使车辆瞬间失控。应提前松抬加速踏板平稳减速，双手握稳方向盘直线通过，通过后再缓慢恢复正常车速。",
+        "tags": [
+          "雨天行车",
+          "高速公路"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第七十八条、第八十条",
+        "knowledgePointId": "km4-c2-kp01",
+        "knowledgePoint": "雨天行车",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0105",
+        "type": "judge",
+        "stem": "雨天在高速公路上遇到积水，加速通过可以缩短滑水的时间。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "车速越高，轮胎与路面之间的水越难排出，滑水现象越严重，附着力几乎完全丧失。加速通过会使车辆在积水上失去转向和制动能力，正确做法是提前减速、匀速直线通过。",
+        "tags": [
+          "雨天行车",
+          "高速公路"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第七十八条、第八十条",
+        "knowledgePointId": "km4-c2-kp01",
+        "knowledgePoint": "雨天行车",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0106",
+        "type": "multiple",
+        "stem": "恶劣天气在高速公路上行驶，下列做法正确的有哪些？",
+        "options": [
+          "根据能见度降低车速并开启相应灯光",
+          "加大跟车距离，避免紧急制动",
+          "必要时驶入服务区休息等待",
+          "为保持车距而长时间占用应急车道行驶"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "恶劣天气高速行车要根据能见度调整车速和灯光，加大车距、避免急刹，必要时进入服务区等待天气好转。应急车道是救援通道，除紧急情况外不得行驶或停车，占用会阻碍救援并违法。",
+        "tags": [
+          "高速公路"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第七十八条、第八十条",
+        "knowledgePointId": "km4-c2-kp15",
+        "knowledgePoint": "高速公路",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0107",
+        "type": "single",
+        "stem": "冬季通过桥面时为什么要格外小心？",
+        "options": [
+          "桥面悬空散热快，比普通路面更容易结冰",
+          "桥面比普通路面更宽阔",
+          "桥面的限速更高",
+          "桥面不会有横风"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "桥面上下都与冷空气接触，热量散失快，在气温接近零度时往往比普通路面更早结冰，形成难以察觉的暗冰。通过桥面应提前减速、保持匀速直线行驶，避免制动和转向。",
+        "tags": [
+          "冰雪路面",
+          "桥面"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp03",
+        "knowledgePoint": "冰雪路面",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0108",
+        "type": "judge",
+        "stem": "冬季桥面和隧道口附近容易出现不易察觉的暗冰。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "桥面悬空散热快，隧道口背阴处日照不足，这两处温度低于普通路面，容易形成薄而透明的暗冰。暗冰与路面颜色接近不易发现，因此冬季经过这些位置必须提前减速、平稳通过。",
+        "tags": [
+          "冰雪路面"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp03",
+        "knowledgePoint": "冰雪路面",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0109",
+        "type": "multiple",
+        "stem": "关于防滑链的使用，下列说法正确的有哪些？",
+        "options": [
+          "应安装在驱动轮上",
+          "安装后车速不宜过高",
+          "驶出冰雪路段后应及时拆除",
+          "可以在干燥沥青路面长期使用"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "防滑链应装在驱动轮上才能有效传递驱动力，安装后须低速行驶，驶出冰雪路段应及时拆除。在干燥路面上使用防滑链会损坏路面和轮胎，还会降低操控稳定性，缩短链条寿命。",
+        "tags": [
+          "冰雪路面"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp03",
+        "knowledgePoint": "冰雪路面",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0110",
+        "type": "single",
+        "stem": "雨天行车时发现刮水器刮不干净，应当怎样处理？",
+        "options": [
+          "减速慢行，必要时停车检查或更换刮水片",
+          "加速行驶让雨水自行吹散",
+          "打开远光灯补充照明",
+          "用手擦拭前风窗玻璃"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "刮水器失效会使前风窗玻璃模糊，视线严重受阻，直接影响对路况的判断。此时应先降低车速，视线不足以安全行驶时靠边停车检查，必要时更换刮水片，不能边行驶边用手擦拭。",
+        "tags": [
+          "雨天行车",
+          "车辆检查"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp01",
+        "knowledgePoint": "雨天行车",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0111",
+        "type": "single",
+        "stem": "在能见度小于100米的雾天高速公路上行驶，车速和车距应如何控制？",
+        "options": [
+          "车速不超过每小时40公里，与前车保持50米以上距离",
+          "车速不超过每小时60公里，车距30米",
+          "保持每小时80公里以上",
+          "车速不限，只要开灯即可"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "能见度小于100米时，车速不得超过每小时40公里，与同车道前车保持50米以上距离。能见度小于200米时车速不得超过每小时60公里、车距100米以上；小于50米时车速不超过每小时20公里并尽快驶离。",
+        "tags": [
+          "雾天行车",
+          "高速公路"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第七十八条、第八十条",
+        "knowledgePointId": "km4-c2-kp02",
+        "knowledgePoint": "雾天行车",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0112",
+        "type": "single",
+        "stem": "车辆涉水后制动效能下降，正确的恢复方法是什么？",
+        "options": [
+          "低速行驶中轻踩制动，利用摩擦生热烘干制动片",
+          "立即高速行驶甩干水分",
+          "原地猛踩制动",
+          "停车等待自然晾干"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "制动片与制动盘之间残留水分会降低摩擦系数，通过低速行驶中连续轻踩制动，可使摩擦产生的热量把水分蒸发，逐步恢复制动效能。在效能未恢复前应保持低速，避免需要紧急制动。",
+        "tags": [
+          "涉水行车",
+          "制动"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km4-c2-kp04",
+        "knowledgePoint": "涉水行车",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0113",
+        "type": "multiple",
+        "stem": "恶劣天气行车，共同的安全原则有哪些？",
+        "options": [
+          "降低车速，加大安全距离",
+          "正确使用灯光，提高被发现的概率",
+          "避免急加速、急制动和急转向",
+          "依靠丰富的驾驶经验保持原速行驶"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "无论雨、雾、雪还是大风，降低车速、加大车距、正确使用灯光和柔和操作都是共同的安全原则。经验不能改变路面附着力和视距下降的客观事实，凭经验保持原速是恶劣天气事故的主要原因。",
+        "tags": [
+          "恶劣天气"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp16",
+        "knowledgePoint": "恶劣天气",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0114",
+        "type": "single",
+        "stem": "夜间在山区道路行驶，判断前方是弯道的重要依据是什么？",
+        "options": [
+          "路侧轮廓标、护栏走向和前照灯光柱的变化",
+          "前车的车速",
+          "路面颜色的深浅",
+          "发动机声音的变化"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "夜间山区视距有限，可通过路侧轮廓标和护栏的走向判断弯道方向，也可观察前照灯光柱是否被山体遮挡而出现明暗变化。发现光柱消失或轮廓标转向时，应提前减速并靠右行驶。",
+        "tags": [
+          "夜间行车",
+          "山区道路"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp17",
+        "knowledgePoint": "夜间行车",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0115",
+        "type": "multiple",
+        "stem": "通过泥泞路面时，下列做法正确的有哪些？",
+        "options": [
+          "选择低速挡匀速通过，避免中途换挡",
+          "握稳方向盘，顺着车辙行驶",
+          "发生侧滑时缓慢修正方向",
+          "在泥泞路段急加速冲过"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "泥泞路面附着力差，应低挡匀速通过、顺着已有车辙行驶、握稳方向盘缓慢修正，避免中途换挡造成动力中断。急加速会使驱动轮空转打滑，车辆反而陷入泥中或发生横向滑移。",
+        "tags": [
+          "泥泞路面"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp18",
+        "knowledgePoint": "泥泞路面",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0116",
+        "type": "single",
+        "stem": "通过坑洼不平的搓板路时，正确的做法是什么？",
+        "options": [
+          "降低车速，握稳方向盘，避免急制动",
+          "保持高速以减轻颠簸",
+          "频繁踩制动控制方向",
+          "在搓板路上紧急变道"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "搓板路会使车轮频繁跳动，轮胎接地不连续，制动和转向能力都会下降。应降低车速、双手握稳方向盘，选择相对平坦的路线通过，避免急制动和急打方向，防止车辆跑偏或失控。",
+        "tags": [
+          "复杂路面"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp19",
+        "knowledgePoint": "复杂路面",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0117",
+        "type": "multiple",
+        "stem": "在乡村道路上行驶，应当注意哪些情况？",
+        "options": [
+          "路面狭窄、路肩松软，会车要提前减速",
+          "可能有农用车辆、畜力车和行人突然出现",
+          "路口缺少信号灯和标志，需自行观察",
+          "乡村道路车少可以随意超速"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "乡村道路普遍狭窄、路肩不实，农用车、畜力车和行人出行随意，路口往往没有信号灯和标志，需要主动减速观察。车少并不代表安全，超速会使突发的会车和横穿来不及处置。",
+        "tags": [
+          "乡村道路"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp20",
+        "knowledgePoint": "乡村道路",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0118",
+        "type": "single",
+        "stem": "通过铁路道口时，正确的做法是什么？",
+        "options": [
+          "减速慢行，观察确认无列车通过后一次通过，不在道口内停车",
+          "跟随前车紧贴通过",
+          "在道口内停车观察",
+          "加速抢在列车前通过"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "铁路道口是列车与道路的交汇处，列车制动距离极长。应减速慢行，观察确认两侧无列车后一次通过，不得在道口内停车或换挡。栏杆关闭或警铃响时应停车等待，绝不抢行。",
+        "tags": [
+          "铁路道口"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp21",
+        "knowledgePoint": "铁路道口",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0119",
+        "type": "single",
+        "stem": "通过道路施工路段时，遇到路面被挖开或堆放材料，应当怎样做？",
+        "options": [
+          "按导向标志减速绕行，与施工人员和机械保持距离",
+          "加速通过减少在施工区停留时间",
+          "鸣喇叭要求施工人员让路",
+          "直接驶过堆放的砂石"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "施工路段路况复杂，有开挖的路面、堆放的砂石和作业的机械人员。应按现场导向标志减速绕行，与施工人员和机械保持足够距离，避免碾压材料造成车辆颠簸失控或伤及施工人员。",
+        "tags": [
+          "施工路段"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp22",
+        "knowledgePoint": "施工路段",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0120",
+        "type": "single",
+        "stem": "通过漫水桥时，正确的做法是什么？",
+        "options": [
+          "停车观察水流和水深，确认安全后低挡匀速通过",
+          "跟随前车快速通过",
+          "在桥上停车观赏水景",
+          "涉水时中途换挡"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "漫水桥水流可能冲刷桥面并产生侧向推力，水深和水底情况都不确定。应停车观察水流速度和水深，确认安全后低挡匀速通过，中途不停车、不换挡，防止车辆被水流冲偏或熄火。",
+        "tags": [
+          "涉水行车",
+          "桥面"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c2-kp04",
+        "knowledgePoint": "涉水行车",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0266",
+        "type": "judge",
+        "stem": "雨天路面附着力下降，驾驶人应降低车速并增大跟车距离。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "雨水会降低轮胎与路面的摩擦，制动距离增加，需要更小速度差和更大间距。",
+        "citation": "《中华人民共和国道路交通安全法实施条例》",
+        "tags": [
+          "雨天驾驶"
+        ],
+        "knowledgePointId": "km4-c2-kp23",
+        "knowledgePoint": "雨天驾驶",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0267",
+        "type": "single",
+        "stem": "雨天进入弯道前，最合理的操作是什么？",
+        "options": [
+          "进入弯道后急刹车",
+          "提前减速并平稳转向",
+          "加速保持原轨迹",
+          "猛打方向绕行"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "湿滑路面激烈操作更容易侧滑，应在入弯前完成减速。",
+        "citation": "《中华人民共和国道路交通安全法实施条例》",
+        "tags": [
+          "雨天驾驶"
+        ],
+        "knowledgePointId": "km4-c2-kp23",
+        "knowledgePoint": "雨天驾驶",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0268",
+        "type": "judge",
+        "stem": "暴雨导致雨刮器无法保持清晰视野时，应尽快在安全地点停车等待。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "能见度过低时继续行驶无法可靠识别道路和交通参与者，应停止冒险。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "暴雨能见度"
+        ],
+        "knowledgePointId": "km4-c2-kp24",
+        "knowledgePoint": "暴雨能见度",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0269",
+        "type": "single",
+        "stem": "暴雨中前方视线几乎完全模糊，正确做法是什么？",
+        "options": [
+          "减速并在安全地点停车",
+          "打开远光灯继续高速行驶",
+          "紧跟前车尾灯",
+          "关闭所有灯光"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "视线无法维持时，继续驾驶只能依赖猜测，应选择安全地点停止。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "暴雨能见度"
+        ],
+        "knowledgePointId": "km4-c2-kp24",
+        "knowledgePoint": "暴雨能见度",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0270",
+        "type": "judge",
+        "stem": "雨刮器速度可以改善视野，但不能缩短湿滑路面的制动距离。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "雨刮器只影响视线，轮胎抓地力仍由路面和速度决定，必须主动降速。",
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "tags": [
+          "雨天驾驶"
+        ],
+        "knowledgePointId": "km4-c2-kp23",
+        "knowledgePoint": "雨天驾驶",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0271",
+        "type": "single",
+        "stem": "雨天车辆开始出现轻微水滑时，应怎样操作？",
+        "options": [
+          "急踩制动",
+          "大幅转向",
+          "稳住方向并缓慢收油",
+          "立即拉紧手刹"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "水滑时急刹和急转可能进一步破坏平衡，应平稳降低动力等待抓地恢复。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "水滑现象"
+        ],
+        "knowledgePointId": "km4-c2-kp25",
+        "knowledgePoint": "水滑现象",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0272",
+        "type": "judge",
+        "stem": "雾天应使用远光灯，因为远光照射距离更远。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "远光灯会被雾滴反射形成光幕，反而降低视线，应使用雾灯、近光灯等合适灯光。",
+        "citation": "《中华人民共和国道路交通安全法实施条例》",
+        "tags": [
+          "雾天灯光"
+        ],
+        "knowledgePointId": "km4-c2-kp26",
+        "knowledgePoint": "雾天灯光",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0273",
+        "type": "single",
+        "stem": "雾天行驶时，较合适的灯光组合是什么？",
+        "options": [
+          "仅远光灯",
+          "雾灯和近光灯",
+          "仅车内照明灯",
+          "关闭外部灯光"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "雾灯穿透性较好，近光灯可减少反射干扰，帮助其他车辆识别。",
+        "citation": "《中华人民共和国道路交通安全法实施条例》",
+        "tags": [
+          "雾天灯光"
+        ],
+        "knowledgePointId": "km4-c2-kp26",
+        "knowledgePoint": "雾天灯光",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0274",
+        "type": "judge",
+        "stem": "雾天能见度降低时，应降低车速并增大安全距离。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "能见度下降会缩短发现危险的时间，必须用更低速度换取更多反应空间。",
+        "citation": "《中华人民共和国道路交通安全法实施条例》",
+        "tags": [
+          "雾天驾驶"
+        ],
+        "knowledgePointId": "km4-c2-kp27",
+        "knowledgePoint": "雾天驾驶",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0275",
+        "type": "single",
+        "stem": "雾天与前车距离应怎样调整？",
+        "options": [
+          "适当增大",
+          "缩短到能看清尾灯",
+          "保持不变",
+          "紧追前车路线"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "雾天距离感容易失真，增大间距可降低连环追尾风险。",
+        "citation": "《中华人民共和国道路交通安全法实施条例》",
+        "tags": [
+          "雾天驾驶"
+        ],
+        "knowledgePointId": "km4-c2-kp27",
+        "knowledgePoint": "雾天驾驶",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0276",
+        "type": "judge",
+        "stem": "冰雪路面行车时，应避免急加速、急制动和急转向。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "冰雪附着系数低，突然输入动力或转向力容易导致车轮打滑。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "冰雪路面"
+        ],
+        "knowledgePointId": "km4-c2-kp03",
+        "knowledgePoint": "冰雪路面",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0277",
+        "type": "single",
+        "stem": "冰雪路面需要减速时，较安全的操作是什么？",
+        "options": [
+          "临近障碍再急刹",
+          "连续大角度转向",
+          "提前缓慢制动",
+          "空挡滑行"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "缓慢制动可以让轮胎逐步建立抓地，减少抱死和侧滑。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "冰雪路面"
+        ],
+        "knowledgePointId": "km4-c2-kp03",
+        "knowledgePoint": "冰雪路面",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0278",
+        "type": "judge",
+        "stem": "雪天车辆起步时，轮胎打滑仍应持续深踩加速踏板增加动力。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "深踩油门会加剧空转，应轻柔给油，必要时先清除驱动轮周围积雪。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "雪天起步"
+        ],
+        "knowledgePointId": "km4-c2-kp28",
+        "knowledgePoint": "雪天起步",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0279",
+        "type": "single",
+        "stem": "雪天起步时车轮持续空转，正确做法是什么？",
+        "options": [
+          "持续踩到底",
+          "轻缓给油并降低驱动冲击",
+          "猛打方向",
+          "立即拉手刹"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "轻柔动力有利于轮胎逐渐获得抓地，深踩会让车轮继续打滑。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "雪天起步"
+        ],
+        "knowledgePointId": "km4-c2-kp28",
+        "knowledgePoint": "雪天起步",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0280",
+        "type": "judge",
+        "stem": "遇到强横风时，应握稳方向盘并适当降低车速，防范车辆偏移。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "横风会产生侧向力，车速越高车辆越容易被推向相邻车道。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "强风天气"
+        ],
+        "knowledgePointId": "km4-c2-kp29",
+        "knowledgePoint": "强风天气",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0281",
+        "type": "single",
+        "stem": "从隧道驶出突然遇到强横风，应怎样处理？",
+        "options": [
+          "稳住方向并适当降速",
+          "立即大幅转向",
+          "加速冲出风区",
+          "紧急拉手刹"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "驶出遮挡区域时侧风会突然作用，平稳修正方向可避免过度摆动。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "强风天气"
+        ],
+        "knowledgePointId": "km4-c2-kp29",
+        "knowledgePoint": "强风天气",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0282",
+        "type": "judge",
+        "stem": "大型车辆在横风路段更易受侧风影响，应与其保持足够横向和纵向距离。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "大型车辆受风面积大，行驶轨迹可能突然偏移，跟车和并行都需留足空间。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "横风与大型车辆"
+        ],
+        "knowledgePointId": "km4-c2-kp30",
+        "knowledgePoint": "横风与大型车辆",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0283",
+        "type": "single",
+        "stem": "横风路段超越高栏货车时，应格外注意什么？",
+        "options": [
+          "货车颜色变化",
+          "车载音乐音量",
+          "货车可能受风偏移，需保留横向空间",
+          "轮胎品牌"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "超车过程中侧风可能同时影响两车，应避免长时间并行。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "横风与大型车辆"
+        ],
+        "knowledgePointId": "km4-c2-kp30",
+        "knowledgePoint": "横风与大型车辆",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0284",
+        "type": "judge",
+        "stem": "沙尘天气能见度下降时，应开启合适灯光并降低车速。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "沙尘会降低能见度并影响路面附着，减速和灯光有助于识别与示警。",
+        "citation": "《中华人民共和国道路交通安全法实施条例》",
+        "tags": [
+          "沙尘天气"
+        ],
+        "knowledgePointId": "km4-c2-kp11",
+        "knowledgePoint": "沙尘天气",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0285",
+        "type": "single",
+        "stem": "沙尘天气驾驶车辆时，最主要的组合措施是什么？",
+        "options": [
+          "加速、关灯、跟近",
+          "降速、开灯、增大距离",
+          "停车占用行车道",
+          "仅打开车内灯"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "沙尘天气同时影响视线和路面，需要多项措施共同降低风险。",
+        "citation": "《中华人民共和国道路交通安全法实施条例》",
+        "tags": [
+          "沙尘天气"
+        ],
+        "knowledgePointId": "km4-c2-kp11",
+        "knowledgePoint": "沙尘天气",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0286",
+        "type": "judge",
+        "stem": "山区弯道路段视线受限，应提前减速并注意对向来车。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "山体遮挡使弯道内视线不足，提前减速能保留发现危险后的制动距离。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "山区道路"
+        ],
+        "knowledgePointId": "km4-c2-kp05",
+        "knowledgePoint": "山区道路",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0287",
+        "type": "single",
+        "stem": "山区连续弯道中，驾驶节奏应怎样安排？",
+        "options": [
+          "入弯前减速，弯中稳定，出弯再加速",
+          "入弯中加速，出弯急刹",
+          "始终保持最高车速",
+          "空挡滑行通过"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "这种节奏能让车辆在视线不足时保持稳定并留出修正空间。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "山区道路"
+        ],
+        "knowledgePointId": "km4-c2-kp05",
+        "knowledgePoint": "山区道路",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0288",
+        "type": "judge",
+        "stem": "长下坡时可挂空挡滑行，利用脚制动控制车速。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "空挡滑行会失去发动机制动，长下坡持续使用脚制动还容易热衰减。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "长下坡"
+        ],
+        "knowledgePointId": "km4-c2-kp31",
+        "knowledgePoint": "长下坡",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0289",
+        "type": "single",
+        "stem": "长下坡控制车速的合理方式是什么？",
+        "options": [
+          "空挡滑行",
+          "持续踩住制动不放",
+          "使用低速挡配合间歇制动",
+          "关闭发动机"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "发动机制动能分担制动负荷，降低制动器过热风险。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "长下坡"
+        ],
+        "knowledgePointId": "km4-c2-kp31",
+        "knowledgePoint": "长下坡",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0290",
+        "type": "judge",
+        "stem": "上坡跟车时，应与前车保留足够距离，防止前车后溜或停车。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "上坡车辆起步和溜车风险较高，足够距离能提供避让空间。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "上坡驾驶"
+        ],
+        "knowledgePointId": "km4-c2-kp32",
+        "knowledgePoint": "上坡驾驶",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0291",
+        "type": "single",
+        "stem": "排队上陡坡时，与前车应保持什么距离？",
+        "options": [
+          "紧贴前车保险杠",
+          "比平路更充足的距离",
+          "一个车身宽度",
+          "越近越省油"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "前车可能停车或后溜，充足距离可防止碰撞并便于自身起步。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "上坡驾驶"
+        ],
+        "knowledgePointId": "km4-c2-kp32",
+        "knowledgePoint": "上坡驾驶",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0292",
+        "type": "judge",
+        "stem": "通过窄桥时，应根据桥宽和交通状况减速，必要时停车让行。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "窄桥横向空间有限，抢行容易剐蹭或迫使对向车辆危险避让。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "窄桥通行"
+        ],
+        "knowledgePointId": "km4-c2-kp33",
+        "knowledgePoint": "窄桥通行",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0293",
+        "type": "single",
+        "stem": "窄桥上与对向车辆同时接近，应怎样处理？",
+        "options": [
+          "减速观察并选择安全方式交替通过",
+          "同时加速抢行",
+          "占用桥中央不让",
+          "倒车进入桥面"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "窄桥需要主动协调通行顺序，距离桥口较近且条件较好的一方也应在安全前提下礼让。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "窄桥通行"
+        ],
+        "knowledgePointId": "km4-c2-kp33",
+        "knowledgePoint": "窄桥通行",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0294",
+        "type": "judge",
+        "stem": "进入隧道前应提前开灯、减速并关注隧道内限速和车道信息。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "隧道光线突变且空间封闭，提前适应和获取信息能减少风险。",
+        "citation": "《中华人民共和国道路交通安全法实施条例》",
+        "tags": [
+          "隧道驾驶"
+        ],
+        "knowledgePointId": "km4-c2-kp34",
+        "knowledgePoint": "隧道驾驶",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0295",
+        "type": "single",
+        "stem": "隧道内与前车发生拥堵时，应怎样做？",
+        "options": [
+          "占用应急车道",
+          "在隧道内倒车",
+          "按车道顺序等待并保持距离",
+          "频繁变道抢行"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "隧道空间封闭，事故和火灾后果更大，应保持通道畅通并服从管理。",
+        "citation": "《中华人民共和国道路交通安全法实施条例》",
+        "tags": [
+          "隧道拥堵"
+        ],
+        "knowledgePointId": "km4-c2-kp35",
+        "knowledgePoint": "隧道拥堵",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0296",
+        "type": "judge",
+        "stem": "通过积水路段前，应先判断水深、流速和路面情况，不能盲目驶入。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "未知积水可能掩盖坑洞、井盖或深水区域，盲目进入会造成熄火或被困。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "涉水准备"
+        ],
+        "knowledgePointId": "km4-c2-kp36",
+        "knowledgePoint": "涉水准备",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0297",
+        "type": "single",
+        "stem": "前方积水深度无法判断时，应怎样处理？",
+        "options": [
+          "高速冲过",
+          "停车观察或选择其他路线",
+          "紧跟大型车辆",
+          "关闭发动机后滑入"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "水深不明时应先探明并评估，冲水可能导致进气进水或车辆漂浮。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "涉水准备"
+        ],
+        "knowledgePointId": "km4-c2-kp36",
+        "knowledgePoint": "涉水准备",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0298",
+        "type": "judge",
+        "stem": "车辆涉水时应使用低速挡、平稳给油，避免中途停车和换挡。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "稳定动力和较低车速能减少水浪并降低熄火风险。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "涉水驾驶"
+        ],
+        "knowledgePointId": "km4-c2-kp37",
+        "knowledgePoint": "涉水驾驶",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0299",
+        "type": "single",
+        "stem": "涉水通过时车辆突然熄火，正确做法是什么？",
+        "options": [
+          "不要再次启动，转移人员并求助",
+          "反复点火尝试",
+          "继续深踩油门",
+          "打开车门在车道中央维修"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "水中再次启动可能使水进入发动机并造成更大损坏，应先确保人员安全。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "涉水熄火"
+        ],
+        "knowledgePointId": "km4-c2-kp38",
+        "knowledgePoint": "涉水熄火",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0300",
+        "type": "judge",
+        "stem": "夜间速度应保证在可见距离内能够安全停车。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "夜间发现危险的距离受灯光限制，车速必须与可视距离匹配。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "夜间驾驶"
+        ],
+        "knowledgePointId": "km4-c2-kp39",
+        "knowledgePoint": "夜间驾驶",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0301",
+        "type": "single",
+        "stem": "夜间被对向远光灯晃眼时，应怎样处理？",
+        "options": [
+          "盯住对方灯光",
+          "加速冲过",
+          "减速并将视线移向右侧道路边缘",
+          "同样开启远光灯"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "避免直视强光并降低速度，可以减少眩目后对道路位置的误判。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "夜间眩光"
+        ],
+        "knowledgePointId": "km4-c2-kp40",
+        "knowledgePoint": "夜间眩光",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0302",
+        "type": "judge",
+        "stem": "通过道路施工区域时，应服从临时限速、改道标志和现场人员指挥。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "施工区域通行条件临时变化，临时交通组织用于保护施工和通行安全。",
+        "citation": "《中华人民共和国道路交通安全法实施条例》",
+        "tags": [
+          "施工路段"
+        ],
+        "knowledgePointId": "km4-c2-kp22",
+        "knowledgePoint": "施工路段",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0303",
+        "type": "single",
+        "stem": "施工路段临时标线与原标线冲突时，应以什么为准？",
+        "options": [
+          "原地面旧标线",
+          "临时交通组织",
+          "个人习惯路线",
+          "前车随意选择"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "临时标志标线反映当前施工状态，应按现场交通组织通行。",
+        "citation": "《中华人民共和国道路交通安全法实施条例》",
+        "tags": [
+          "施工路段"
+        ],
+        "knowledgePointId": "km4-c2-kp22",
+        "knowledgePoint": "施工路段",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0304",
+        "type": "judge",
+        "stem": "城市拥堵路段跟车时，应保持耐心，避免频繁变道和占用非机动车道。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "频繁穿插会增加剐蹭并扰乱整体通行，非机动车道也不得随意占用。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "拥堵路段"
+        ],
+        "knowledgePointId": "km4-c2-kp41",
+        "knowledgePoint": "拥堵路段",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0305",
+        "type": "single",
+        "stem": "城市道路排队缓慢通行时，正确做法是什么？",
+        "options": [
+          "按车道排队并保持安全距离",
+          "借非机动车道超车",
+          "连续鸣喇叭",
+          "驶入公交专用道"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "有序排队能减少冲突，占用其他专用道路会带来额外违法和风险。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "拥堵路段"
+        ],
+        "knowledgePointId": "km4-c2-kp41",
+        "knowledgePoint": "拥堵路段",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0306",
+        "type": "judge",
+        "stem": "乡村道路遇牲畜或动物时，应减速甚至停车，不可高速鸣笛冲过。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "动物行动难以预测，高速或突然鸣笛可能使其受惊冲入车道。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "乡村道路"
+        ],
+        "knowledgePointId": "km4-c2-kp20",
+        "knowledgePoint": "乡村道路",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0307",
+        "type": "single",
+        "stem": "乡村道路上牛群正在横穿，应怎样处理？",
+        "options": [
+          "高速穿过空隙",
+          "连续鸣笛驱赶",
+          "减速停车等待其离开",
+          "紧贴牛群通过"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "动物可能突然改变方向，停车等待是最可控的处置。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "乡村道路"
+        ],
+        "knowledgePointId": "km4-c2-kp20",
+        "knowledgePoint": "乡村道路",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0308",
+        "type": "judge",
+        "stem": "农村无信号灯交叉路口视线容易被作物或房屋遮挡，应减速观察。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "视线遮挡会增加横向冲突风险，应将速度降到能够停车观察的程度。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "乡村路口"
+        ],
+        "knowledgePointId": "km4-c2-kp42",
+        "knowledgePoint": "乡村路口",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0309",
+        "type": "single",
+        "stem": "乡村路口两侧有高作物遮挡视线时，应怎样通过？",
+        "options": [
+          "加速快速通过",
+          "减速并做好停车准备",
+          "只看后视镜",
+          "占用对向车道观察"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "视线不足时无法确认横向来车，必须以可停车速度缓慢接近。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "乡村路口"
+        ],
+        "knowledgePointId": "km4-c2-kp42",
+        "knowledgePoint": "乡村路口",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0310",
+        "type": "judge",
+        "stem": "积水可能掩盖井盖缺失或路面塌陷，不能仅凭水面判断安全。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "水面下路面可能已经被破坏，应优先选择已知安全路线或等待确认。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "积水隐患"
+        ],
+        "knowledgePointId": "km4-c2-kp43",
+        "knowledgePoint": "积水隐患",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      }
+    ],
+    "knowledgePoints": [
+      {
+        "id": "km4-c2-kp01",
+        "title": "雨天行车"
+      },
+      {
+        "id": "km4-c2-kp02",
+        "title": "雾天行车"
+      },
+      {
+        "id": "km4-c2-kp03",
+        "title": "冰雪路面"
+      },
+      {
+        "id": "km4-c2-kp04",
+        "title": "涉水行车"
+      },
+      {
+        "id": "km4-c2-kp05",
+        "title": "山区道路"
+      },
+      {
+        "id": "km4-c2-kp06",
+        "title": "弯道驾驶"
+      },
+      {
+        "id": "km4-c2-kp07",
+        "title": "窄桥窄路"
+      },
+      {
+        "id": "km4-c2-kp08",
+        "title": "会车"
+      },
+      {
+        "id": "km4-c2-kp09",
+        "title": "隧道行车"
+      },
+      {
+        "id": "km4-c2-kp10",
+        "title": "大风天气"
+      },
+      {
+        "id": "km4-c2-kp11",
+        "title": "沙尘天气"
+      },
+      {
+        "id": "km4-c2-kp12",
+        "title": "高温天气"
+      },
+      {
+        "id": "km4-c2-kp13",
+        "title": "雷雨天气"
+      },
+      {
+        "id": "km4-c2-kp14",
+        "title": "团雾"
+      },
+      {
+        "id": "km4-c2-kp15",
+        "title": "高速公路"
+      },
+      {
+        "id": "km4-c2-kp16",
+        "title": "恶劣天气"
+      },
+      {
+        "id": "km4-c2-kp17",
+        "title": "夜间行车"
+      },
+      {
+        "id": "km4-c2-kp18",
+        "title": "泥泞路面"
+      },
+      {
+        "id": "km4-c2-kp19",
+        "title": "复杂路面"
+      },
+      {
+        "id": "km4-c2-kp20",
+        "title": "乡村道路"
+      },
+      {
+        "id": "km4-c2-kp21",
+        "title": "铁路道口"
+      },
+      {
+        "id": "km4-c2-kp22",
+        "title": "施工路段"
+      },
+      {
+        "id": "km4-c2-kp23",
+        "title": "雨天驾驶"
+      },
+      {
+        "id": "km4-c2-kp24",
+        "title": "暴雨能见度"
+      },
+      {
+        "id": "km4-c2-kp25",
+        "title": "水滑现象"
+      },
+      {
+        "id": "km4-c2-kp26",
+        "title": "雾天灯光"
+      },
+      {
+        "id": "km4-c2-kp27",
+        "title": "雾天驾驶"
+      },
+      {
+        "id": "km4-c2-kp28",
+        "title": "雪天起步"
+      },
+      {
+        "id": "km4-c2-kp29",
+        "title": "强风天气"
+      },
+      {
+        "id": "km4-c2-kp30",
+        "title": "横风与大型车辆"
+      },
+      {
+        "id": "km4-c2-kp31",
+        "title": "长下坡"
+      },
+      {
+        "id": "km4-c2-kp32",
+        "title": "上坡驾驶"
+      },
+      {
+        "id": "km4-c2-kp33",
+        "title": "窄桥通行"
+      },
+      {
+        "id": "km4-c2-kp34",
+        "title": "隧道驾驶"
+      },
+      {
+        "id": "km4-c2-kp35",
+        "title": "隧道拥堵"
+      },
+      {
+        "id": "km4-c2-kp36",
+        "title": "涉水准备"
+      },
+      {
+        "id": "km4-c2-kp37",
+        "title": "涉水驾驶"
+      },
+      {
+        "id": "km4-c2-kp38",
+        "title": "涉水熄火"
+      },
+      {
+        "id": "km4-c2-kp39",
+        "title": "夜间驾驶"
+      },
+      {
+        "id": "km4-c2-kp40",
+        "title": "夜间眩光"
+      },
+      {
+        "id": "km4-c2-kp41",
+        "title": "拥堵路段"
+      },
+      {
+        "id": "km4-c2-kp42",
+        "title": "乡村路口"
+      },
+      {
+        "id": "km4-c2-kp43",
+        "title": "积水隐患"
+      }
+    ]
+  }
+}

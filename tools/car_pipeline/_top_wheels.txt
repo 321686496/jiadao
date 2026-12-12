@@ -1,0 +1,64 @@
+  /// 俯视轮胎动画层：前轮随方向盘偏转，四条轮胎的胎纹随车速滚动。
+  void _drawTopWheelOverlay(
+      Canvas canvas, Offset center, double scale, SimCarSprites sprites) {
+    final width = sprites.widthMeters * scale;
+    final height = sprites.lengthMeters * scale;
+    final tw = width * .125;
+    final tl = height * .105;
+    final phase = engine.wheelSpin / (math.pi * 2);
+    canvas.save();
+    canvas.translate(center.dx, center.dy);
+    canvas.rotate(engine.heading + math.pi);
+    for (final front in const [true, false]) {
+      for (final side in const [-1.0, 1.0]) {
+        canvas.save();
+        canvas.translate(side * width * .36, (front ? -1 : 1) * height * .30);
+        if (front) canvas.rotate(engine.steer * 1.35);
+        // 轮胎投影与胎面
+        canvas.drawRRect(
+          RRect.fromRectAndRadius(
+            Rect.fromCenter(
+                center: const Offset(1.2, 1.8), width: tw * 1.20, height: tl * 1.14),
+            Radius.circular(tw * .34),
+          ),
+          Paint()..color = Colors.black.withOpacity(.32),
+        );
+        final tire = RRect.fromRectAndRadius(
+          Rect.fromCenter(center: Offset.zero, width: tw, height: tl),
+          Radius.circular(tw * .34),
+        );
+        canvas.drawRRect(tire, Paint()..color = const Color(0xFF10161A));
+        canvas.drawRRect(
+          tire,
+          Paint()
+            ..style = PaintingStyle.stroke
+            ..strokeWidth = 1
+            ..color = Colors.white.withOpacity(.12),
+        );
+        // 滚动胎纹：移动时连续往前扫，静止时保持真实胎面。
+        for (var i = 0; i < 4; i++) {
+          final ty = (((i / 4 + phase) % 1.0) - .5) * tl * .78;
+          canvas.drawLine(
+            Offset(-tw * .38, ty),
+            Offset(tw * .38, ty),
+            Paint()
+              ..color = Colors.white.withOpacity(.10)
+              ..strokeWidth = math.max(1, tw * .075),
+          );
+        }
+        // 转向时让前轮中心线可见，俯视更容易判断回正
+        if (front && engine.steer.abs() > .02) {
+          canvas.drawLine(
+            Offset(0, -tl * .58),
+            Offset(0, tl * .58),
+            Paint()
+              ..color = C.amber.withOpacity(.45)
+              ..strokeWidth = 1.2,
+          );
+        }
+        canvas.restore();
+      }
+    }
+    canvas.restore();
+  }
+

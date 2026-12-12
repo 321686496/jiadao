@@ -1,0 +1,29 @@
+          child: Row(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              const AppIcon(AppIconKind.info, size: 13, color: C.amber),
+              const SizedBox(width: 7),
+              Flexible(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(_scene.instruction,
+                        style: TextStyle(
+                            fontSize: compact ? 10 : 11,
+                            height: 1.4,
+                            color: Colors.white)),
+                    const SizedBox(height: 2),
+                    Text(
+                      _engine.view == SimView.top
+                          ? '拖动画面切换视角 · 俯视用于判断车身与库位'
+                          : '拖动画面环视 · 双击画面或点“回正”复位',
+                      style: TextStyle(
+                          fontSize: compact ? 8 : 8.8,
+                          height: 1.25,
+                          color: Colors.white.withOpacity(.46)),
+                    ),
+                  ],
+                ),
+              ),
+            ],
+          ),

@@ -1,0 +1,2506 @@
+{
+  "subject": 4,
+  "chapter": {
+    "id": "km4-c4",
+    "title": "交通事故处理",
+    "questions": [
+      {
+        "id": "km4-0171",
+        "type": "single",
+        "stem": "发生交通事故后，驾驶人首先应当做什么？",
+        "options": [
+          "立即停车，保护现场，抢救受伤人员并迅速报警",
+          "先与对方协商赔偿",
+          "驾车离开现场",
+          "拍照发到网上"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "法律规定发生交通事故后应立即停车、保护现场；造成人身伤亡的，应立即抢救受伤人员并迅速报警。先协商或离开现场都可能延误救治、破坏证据，离开现场还可能构成肇事逃逸。",
+        "tags": [
+          "事故处置"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条、第七十六条",
+        "knowledgePointId": "km4-c4-kp01",
+        "knowledgePoint": "事故处置",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0172",
+        "type": "judge",
+        "stem": "发生交通事故后，只要车辆损失不严重就可以直接驶离现场。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "除符合快速处理条件的轻微事故外，当事人不得擅自驶离现场。造成人员伤亡或财产损失较大时，驶离会破坏现场证据，还可能被认定为肇事逃逸，承担全部责任并受到处罚。",
+        "tags": [
+          "事故处置"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条、第七十六条",
+        "knowledgePointId": "km4-c4-kp01",
+        "knowledgePoint": "事故处置",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0173",
+        "type": "multiple",
+        "stem": "发生交通事故后，现场处置应当包括哪些内容？",
+        "options": [
+          "立即停车，开启危险报警闪光灯",
+          "抢救受伤人员并拨打急救电话",
+          "保护现场，设置警告标志",
+          "立即移动车辆清理车道"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "事故后应立即停车并开启危险报警闪光灯，抢救伤员、拨打急救电话，同时保护现场并在来车方向设置警告标志。除符合快速处理条件外，不得随意移动车辆，否则会破坏证据影响责任认定。",
+        "tags": [
+          "事故处置"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条、第七十六条",
+        "knowledgePointId": "km4-c4-kp01",
+        "knowledgePoint": "事故处置",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0174",
+        "type": "single",
+        "stem": "发生道路交通事故需要报警时，应拨打的电话号码是多少？",
+        "options": [
+          "122",
+          "120",
+          "119",
+          "114"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "122是道路交通事故报警电话，接警后会指派交警到场处理。120是急救电话，119是火警电话，114是号码查询。事故中有人受伤时应同时拨打120，有起火时拨打119。",
+        "tags": [
+          "报警"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条、第七十六条",
+        "knowledgePointId": "km4-c4-kp02",
+        "knowledgePoint": "报警",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0175",
+        "type": "judge",
+        "stem": "高速公路上发生事故，应在来车方向150米以外设置警告标志。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "高速公路车速高，后车需要足够的距离发现并避让前方障碍。法律规定在高速公路上发生故障或事故时，应在来车方向150米以外设置警告标志并开启危险报警闪光灯，夜间还应开启示廓灯和后位灯。",
+        "tags": [
+          "高速公路",
+          "事故处置"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第七十八条、第八十条",
+        "knowledgePointId": "km4-c4-kp03",
+        "knowledgePoint": "高速公路",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0176",
+        "type": "multiple",
+        "stem": "在高速公路上发生事故后，设置警告标志应注意什么？",
+        "options": [
+          "放置在来车方向150米以外",
+          "夜间应同时开启示廓灯和后位灯",
+          "设置后人员迅速转移到护栏外",
+          "站在行车道内指挥交通"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "警告标志应设置在来车方向150米以外，夜间还要开启示廓灯和后位灯增强警示，设置完成后人员必须迅速转移到护栏外。站在行车道内指挥交通会被高速行驶的车辆撞击，极其危险。",
+        "tags": [
+          "高速公路",
+          "事故处置"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第七十八条、第八十条",
+        "knowledgePointId": "km4-c4-kp03",
+        "knowledgePoint": "高速公路",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0177",
+        "type": "single",
+        "stem": "高速公路发生事故后，车内人员应当转移到哪里？",
+        "options": [
+          "护栏外或其他安全地带",
+          "车辆前方等待",
+          "车内等待交警",
+          "应急车道中央"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "高速公路车流速度快，事故车辆随时可能被追尾。人员应立即撤离到护栏外等安全地带，远离行车道和事故车辆。留在车内、应急车道或车辆前方都可能在二次事故中受到严重伤害。",
+        "tags": [
+          "高速公路"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第七十八条、第八十条",
+        "knowledgePointId": "km4-c4-kp03",
+        "knowledgePoint": "高速公路",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0178",
+        "type": "judge",
+        "stem": "高速公路发生事故后，人员应留在车内等待交警处理。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "事故车辆停在高速公路上极易被后方来车追尾，人员留在车内会受到严重伤害。正确的做法是开启危险报警闪光灯、设置警告标志后，全体人员迅速转移到护栏外安全地带等待救援。",
+        "tags": [
+          "高速公路"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第七十八条、第八十条",
+        "knowledgePointId": "km4-c4-kp03",
+        "knowledgePoint": "高速公路",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0179",
+        "type": "multiple",
+        "stem": "高速公路上发生事故，下列做法正确的有哪些？",
+        "options": [
+          "开启危险报警闪光灯",
+          "将车辆尽量移至应急车道",
+          "在来车方向150米外设置警告标志",
+          "让乘员在车内休息等待"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "高速事故处置应先开启危险报警闪光灯，能移动的车辆尽量移至应急车道，并在150米外设置警告标志。乘员必须撤离到护栏外，在车内休息会因二次追尾造成严重伤亡。",
+        "tags": [
+          "高速公路",
+          "事故处置"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第七十八条、第八十条",
+        "knowledgePointId": "km4-c4-kp03",
+        "knowledgePoint": "高速公路",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0180",
+        "type": "single",
+        "stem": "车辆在道路上发生故障或事故停车时，应开启什么灯光警示后车？",
+        "options": [
+          "危险报警闪光灯",
+          "远光灯",
+          "雾灯",
+          "车内照明灯"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "危险报警闪光灯即双闪，能同时点亮四个转向灯，是车辆非正常停车时最主要的警示信号。夜间还应同时开启示廓灯和后位灯，使后车能及早判断车辆位置和宽度。",
+        "tags": [
+          "事故处置"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条、第七十六条",
+        "knowledgePointId": "km4-c4-kp01",
+        "knowledgePoint": "事故处置",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0181",
+        "type": "single",
+        "stem": "发生仅造成轻微财产损失且基本事实清楚的交通事故，应当怎样处理？",
+        "options": [
+          "先撤离现场再进行协商处理",
+          "在现场长时间争论责任",
+          "阻塞车道等待交警",
+          "驾车离开不再联系"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "对仅造成轻微财产损失、基本事实清楚且车辆能够移动的事故，当事人应先拍照固定证据、撤离现场，再自行协商或申请快速处理，避免造成交通拥堵和二次事故。驾车离开则可能构成逃逸。",
+        "tags": [
+          "快速处理"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条、第七十六条",
+        "knowledgePointId": "km4-c4-kp04",
+        "knowledgePoint": "快速处理",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0182",
+        "type": "judge",
+        "stem": "轻微事故车辆可以移动时，长时间占用车道争论责任是允许的。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "法律要求对符合快速处理条件的轻微事故先撤离现场再协商，长时间占用车道会造成拥堵，还容易引发追尾等二次事故。当事人应拍照取证后迅速撤离至安全地点协商处理。",
+        "tags": [
+          "快速处理"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条、第七十六条",
+        "knowledgePointId": "km4-c4-kp04",
+        "knowledgePoint": "快速处理",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0183",
+        "type": "multiple",
+        "stem": "适用交通事故快速处理，一般应满足哪些条件？",
+        "options": [
+          "仅造成轻微财产损失",
+          "基本事实清楚，当事人对事实无争议",
+          "车辆能够移动",
+          "造成人员重伤且事实不清"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "快速处理适用于仅造成轻微财产损失、事实清楚且车辆能够移动的事故。造成人员伤亡、事实不清或存在酒驾、无证驾驶等情形的，必须保护现场并等待交警处理，不能自行撤离。",
+        "tags": [
+          "快速处理"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条、第七十六条",
+        "knowledgePointId": "km4-c4-kp04",
+        "knowledgePoint": "快速处理",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0184",
+        "type": "single",
+        "stem": "事故后需要移动车辆前，应当先做什么？",
+        "options": [
+          "用拍照或标划的方式固定车辆位置和现场痕迹",
+          "直接移动车辆",
+          "先与对方争论责任",
+          "等保险人员到场后再移动"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "移动车辆前应通过拍照、录像或在轮胎位置标划等方式固定车辆位置、碰撞部位和路面痕迹，作为责任认定和理赔的依据。未经固定即移动车辆会使证据灭失，容易引发责任争议。",
+        "tags": [
+          "现场保护"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条、第七十六条",
+        "knowledgePointId": "km4-c4-kp05",
+        "knowledgePoint": "现场保护",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0185",
+        "type": "judge",
+        "stem": "事故现场车辆移动后，只要口头说明位置即可，不必标记。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "口头说明缺乏客观依据，容易因双方陈述不一致而难以认定责任。应按规范在车辆轮胎位置标划或拍照，清晰记录车辆相对位置、车道线和散落物，再撤离现场，这样才能保障自身合法权益。",
+        "tags": [
+          "现场保护"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条、第七十六条",
+        "knowledgePointId": "km4-c4-kp05",
+        "knowledgePoint": "现场保护",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0186",
+        "type": "multiple",
+        "stem": "保护事故现场时，应当注意哪些事项？",
+        "options": [
+          "不随意移动车辆和散落物",
+          "阻止无关人员进入现场",
+          "记录对方车牌、驾驶证和保险信息",
+          "清扫路面碎片以免影响交通"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "保护现场应保持车辆和散落物原状，阻止无关人员进入，并记录对方车牌、证件和保险信息。清扫碎片会破坏制动拖印等关键痕迹，影响事故原因和责任认定，应待取证后再清理。",
+        "tags": [
+          "现场保护"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条、第七十六条",
+        "knowledgePointId": "km4-c4-kp05",
+        "knowledgePoint": "现场保护",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0187",
+        "type": "single",
+        "stem": "发生事故向保险公司报案时，一般应在多长时间内完成？",
+        "options": [
+          "按保险合同约定的时限，通常为48小时内",
+          "一周内",
+          "一个月内",
+          "没有时间要求"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "保险合同通常约定被保险人应在事故发生后48小时内通知保险人，超期报案可能影响查勘定损和理赔。具体时限以保单条款为准，事故后应尽快报案并保留现场照片等证据材料。",
+        "tags": [
+          "保险理赔"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条、第七十六条",
+        "knowledgePointId": "km4-c4-kp06",
+        "knowledgePoint": "保险理赔",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0188",
+        "type": "judge",
+        "stem": "机动车必须投保机动车交通事故责任强制保险才能上道路行驶。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "交强险是国家强制要求投保的责任保险，未投保交强险的机动车不得上道路行驶。交强险在责任限额内对受害人的人身伤亡和财产损失先行赔付，超出部分再由商业险或责任人承担。",
+        "tags": [
+          "保险理赔"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条、第七十六条",
+        "knowledgePointId": "km4-c4-kp06",
+        "knowledgePoint": "保险理赔",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0189",
+        "type": "multiple",
+        "stem": "交通事故理赔时，通常需要提供哪些材料？",
+        "options": [
+          "事故责任认定书或快速处理协议书",
+          "驾驶证、行驶证和保险单",
+          "现场照片、维修发票等凭证",
+          "与事故无关的私人聊天记录"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "理赔需要事故责任认定书或快速处理协议、驾驶证行驶证和保险单、现场照片及维修发票等能够证明事故和损失的凭证。与事故无关的私人信息不属于理赔材料，也不应随意提供。",
+        "tags": [
+          "保险理赔"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条、第七十六条",
+        "knowledgePointId": "km4-c4-kp06",
+        "knowledgePoint": "保险理赔",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0190",
+        "type": "single",
+        "stem": "交通事故责任认定书由哪个部门出具？",
+        "options": [
+          "公安机关交通管理部门",
+          "保险公司",
+          "汽车维修企业",
+          "人民法院"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "公安机关交通管理部门负责勘查事故现场、调查取证，并根据当事人行为对事故发生的作用及过错程度制作道路交通事故认定书。保险公司和维修企业无权认定责任，法院只在诉讼中审查认定。",
+        "tags": [
+          "责任认定"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条、第七十六条",
+        "knowledgePointId": "km4-c4-kp07",
+        "knowledgePoint": "责任认定",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0191",
+        "type": "single",
+        "stem": "发生交通事故后驾车逃离现场的行为称为什么？",
+        "options": [
+          "肇事逃逸",
+          "紧急避险",
+          "快速处理",
+          "自行协商"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "发生事故后为逃避法律追究而逃离现场即构成肇事逃逸。逃逸会导致责任无法查清，法律规定逃逸方承担全部责任，尚不构成犯罪的将被罚款并可拘留，构成犯罪的依法追究刑事责任。",
+        "tags": [
+          "肇事逃逸"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条、第七十六条",
+        "knowledgePointId": "km4-c4-kp08",
+        "knowledgePoint": "肇事逃逸",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0192",
+        "type": "judge",
+        "stem": "肇事逃逸后主动投案，就可以免除法律责任。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "主动投案可以从轻处罚，但不能免除法律责任。逃逸本身已构成严重违法，造成人员伤亡后逃逸还可能构成交通肇事罪，逃逸致人死亡的处罚更重。投案自首只是量刑时的从轻情节。",
+        "tags": [
+          "肇事逃逸"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条、第七十六条",
+        "knowledgePointId": "km4-c4-kp08",
+        "knowledgePoint": "肇事逃逸",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0193",
+        "type": "multiple",
+        "stem": "交通事故后逃逸会带来哪些后果？",
+        "options": [
+          "逃逸方承担事故全部责任",
+          "可能被处以罚款和行政拘留",
+          "构成犯罪时依法追究刑事责任",
+          "逃逸后事故损失由保险公司全额赔付"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "逃逸会导致责任无法查清，法律推定逃逸方承担全部责任，并可处以罚款、拘留，构成犯罪的追究刑事责任。商业保险通常将逃逸列为免责情形，损失需自行承担，不会获得全额赔付。",
+        "tags": [
+          "肇事逃逸"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条、第七十六条",
+        "knowledgePointId": "km4-c4-kp08",
+        "knowledgePoint": "肇事逃逸",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0194",
+        "type": "single",
+        "stem": "饮酒后驾驶机动车发生交通事故，保险赔付会有什么影响？",
+        "options": [
+          "商业保险通常不予赔付，超出交强险部分由驾驶人自行承担",
+          "保险公司全额赔付",
+          "交强险和商业险都不赔付任何费用",
+          "由对方保险公司承担全部损失"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "饮酒驾驶属于商业保险的免责情形，商业三者险和车损险通常不予赔付。交强险在责任限额内先行赔付后，保险公司有权向醉酒驾驶的致害人追偿，超出部分由驾驶人自行承担。",
+        "tags": [
+          "保险理赔",
+          "酒驾"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条、第七十六条",
+        "knowledgePointId": "km4-c4-kp06",
+        "knowledgePoint": "保险理赔",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0195",
+        "type": "judge",
+        "stem": "发生交通事故后，可以让他人顶替自己作为驾驶人。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "找人顶替属于提供虚假证言、干扰事故调查的违法行为，情节严重的还可能构成包庇罪或保险诈骗。顶替会使真正的违法行为人逃避处罚、影响责任认定，一经查实双方都要承担法律责任。",
+        "tags": [
+          "事故处置"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条、第七十六条",
+        "knowledgePointId": "km4-c4-kp01",
+        "knowledgePoint": "事故处置",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0196",
+        "type": "multiple",
+        "stem": "醉酒驾驶机动车会面临哪些法律后果？",
+        "options": [
+          "吊销机动车驾驶证，五年内不得重新取得",
+          "构成危险驾驶罪，处拘役并处罚金",
+          "发生重大事故构成犯罪的，依法追究刑事责任",
+          "仅作口头警告不予处罚"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "醉酒驾驶会被吊销驾驶证且五年内不得重新取得，同时构成危险驾驶罪，处拘役并处罚金；若发生重大事故构成交通肇事罪，还要追究刑事责任。醉驾属于严重违法，不会仅作口头警告。",
+        "tags": [
+          "酒驾"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条",
+        "knowledgePointId": "km4-c4-kp09",
+        "knowledgePoint": "酒驾",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0197",
+        "type": "single",
+        "stem": "交通事故造成的人身损害赔偿，一般先由谁在责任限额内赔付？",
+        "options": [
+          "承保交强险的保险公司",
+          "受害人家属",
+          "汽车生产厂家",
+          "道路养护单位"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "机动车发生交通事故造成损害，先由承保交强险的保险公司在责任限额范围内予以赔偿；不足部分，由承保商业险的保险公司按合同赔付，仍不足的由侵权人依法承担。",
+        "tags": [
+          "损害赔偿"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条、第七十六条",
+        "knowledgePointId": "km4-c4-kp10",
+        "knowledgePoint": "损害赔偿",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0198",
+        "type": "judge",
+        "stem": "交通事故损害赔偿经调解未达成协议的，当事人可以向人民法院提起民事诉讼。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "调解不是解决赔偿争议的唯一途径，也不是诉讼的前置程序。当事人对调解结果不服或调解未达成协议的，可以依法向人民法院提起民事诉讼，通过判决确定赔偿责任和金额。",
+        "tags": [
+          "损害赔偿"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条、第七十六条",
+        "knowledgePointId": "km4-c4-kp10",
+        "knowledgePoint": "损害赔偿",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0199",
+        "type": "multiple",
+        "stem": "交通事故损害赔偿争议可以通过哪些途径解决？",
+        "options": [
+          "当事人自行协商",
+          "申请公安机关交通管理部门调解",
+          "向人民法院提起民事诉讼",
+          "请无关人员私下强行索要"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "赔偿争议可以通过自行协商、申请交管部门调解或向人民法院起诉解决。私下强行索要可能构成敲诈勒索或寻衅滋事，不仅无法解决问题，还要承担相应法律责任。",
+        "tags": [
+          "损害赔偿"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条、第七十六条",
+        "knowledgePointId": "km4-c4-kp10",
+        "knowledgePoint": "损害赔偿",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0200",
+        "type": "single",
+        "stem": "事故现场有人受伤且伤情严重时，应优先拨打哪个电话？",
+        "options": [
+          "120急救电话",
+          "122交通事故报警电话",
+          "119火警电话",
+          "12345政务服务热线"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "有人重伤时应优先拨打120呼叫急救，争取黄金救治时间，同时可拨打122报警。若现场起火则拨打119。报警和急救可同时进行，但抢救生命最为紧迫，不能因等待交警而延误救治。",
+        "tags": [
+          "急救"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条、第七十六条",
+        "knowledgePointId": "km4-c4-kp11",
+        "knowledgePoint": "急救",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0201",
+        "type": "single",
+        "stem": "对四肢大出血的伤员，现场急救应首先采取什么措施？",
+        "options": [
+          "用干净的敷料直接压迫止血，必要时在伤口近心端使用止血带",
+          "让伤员大量喝水",
+          "立即搬动伤员",
+          "用冷水冲洗伤口"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "大出血会迅速导致失血性休克，现场应优先止血。可用干净敷料直接压迫伤口，四肢大出血且压迫无效时可在伤口近心端使用止血带，并记录时间。让伤员喝水或随意搬动会加重伤情。",
+        "tags": [
+          "急救",
+          "止血"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条",
+        "knowledgePointId": "km4-c4-kp11",
+        "knowledgePoint": "急救",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0202",
+        "type": "judge",
+        "stem": "使用止血带止血时，可以长时间不放松，直到送到医院。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "止血带长时间不放松会导致肢体远端缺血坏死。一般应每隔40至60分钟缓慢放松一次，每次放松1至2分钟，并在明显位置标注上止血带的时间，以便医护人员后续处理。",
+        "tags": [
+          "急救",
+          "止血"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条",
+        "knowledgePointId": "km4-c4-kp11",
+        "knowledgePoint": "急救",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0203",
+        "type": "multiple",
+        "stem": "现场止血可以采用哪些方法？",
+        "options": [
+          "直接压迫伤口止血",
+          "用绷带加压包扎",
+          "在四肢使用止血带",
+          "用泥土敷在伤口上"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "直接压迫、加压包扎和止血带都是常用的现场止血方法，应根据出血部位和程度选择。用泥土或其他不洁物敷伤口会造成感染，还可能引发破伤风，绝不可采用。",
+        "tags": [
+          "急救",
+          "止血"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条",
+        "knowledgePointId": "km4-c4-kp11",
+        "knowledgePoint": "急救",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0204",
+        "type": "single",
+        "stem": "对四肢骨折的伤员，现场急救的正确做法是什么？",
+        "options": [
+          "就地取材用夹板固定骨折部位上下两个关节后再搬运",
+          "立即复位骨折部位",
+          "让伤员自己活动患肢",
+          "直接背起伤员送医"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "骨折现场急救以固定为主，可用木板、树枝等固定骨折部位上下两个关节，减少骨折端活动造成的二次损伤和疼痛，然后再搬运。现场复位容易损伤血管神经，非专业人员不得尝试。",
+        "tags": [
+          "急救",
+          "骨折"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条",
+        "knowledgePointId": "km4-c4-kp11",
+        "knowledgePoint": "急救",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0205",
+        "type": "judge",
+        "stem": "发现伤员骨折后，应在现场立即将骨头复位再送医。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "现场复位需要专业知识和影像检查，盲目复位可能加重骨折移位、损伤血管和神经。正确做法是就地固定骨折部位上下两个关节，减少活动后尽快送医，由医生在检查后进行处理。",
+        "tags": [
+          "急救",
+          "骨折"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条",
+        "knowledgePointId": "km4-c4-kp11",
+        "knowledgePoint": "急救",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0206",
+        "type": "multiple",
+        "stem": "搬运骨折伤员时，应当注意哪些问题？",
+        "options": [
+          "先固定骨折部位再搬运",
+          "脊柱受伤的伤员应保持躯干平直，用硬板整体搬运",
+          "动作平稳，避免牵拉患肢",
+          "采用一人抱起的姿势快速搬运"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "骨折伤员应先固定后搬运，脊柱损伤者必须保持躯干平直并用硬板整体搬运，动作要平稳避免牵拉。一人抱起会使脊柱弯曲或骨折端移动，可能造成瘫痪等严重后果。",
+        "tags": [
+          "急救",
+          "搬运"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条",
+        "knowledgePointId": "km4-c4-kp11",
+        "knowledgePoint": "急救",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0207",
+        "type": "single",
+        "stem": "对心跳呼吸骤停的伤员实施心肺复苏，胸外按压的正确位置是哪里？",
+        "options": [
+          "两乳头连线中点的胸骨处",
+          "左侧胸部心尖位置",
+          "上腹部",
+          "颈部"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "胸外按压应位于胸骨下半部，即两乳头连线中点处，按压深度约5至6厘米，频率每分钟100至120次。按压位置过高会损伤肋骨，过低会伤及肝脏，按压后应让胸廓充分回弹。",
+        "tags": [
+          "急救",
+          "心肺复苏"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条",
+        "knowledgePointId": "km4-c4-kp11",
+        "knowledgePoint": "急救",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0208",
+        "type": "judge",
+        "stem": "实施心肺复苏时，胸外按压的频率应为每分钟100至120次。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "成年人胸外按压频率为每分钟100至120次，深度约5至6厘米，按压与人工呼吸的比例为30比2。按压过慢无法维持有效循环，过快过浅则影响回心血量，均会降低抢救成功率。",
+        "tags": [
+          "急救",
+          "心肺复苏"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条",
+        "knowledgePointId": "km4-c4-kp11",
+        "knowledgePoint": "急救",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0209",
+        "type": "multiple",
+        "stem": "实施心肺复苏时，下列做法正确的有哪些？",
+        "options": [
+          "先判断意识和呼吸，确认无反应后立即呼救并开始按压",
+          "按压部位为两乳头连线中点的胸骨处",
+          "每次按压后让胸廓充分回弹",
+          "按压时用力过猛以致肋骨骨折也无所谓"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "心肺复苏应先判断意识和呼吸，确认无反应后呼救并立即按压，部位取胸骨下半部，每次按压后让胸廓充分回弹。用力过猛造成肋骨骨折会引发血气胸，反而加重伤情，应控制力度。",
+        "tags": [
+          "急救",
+          "心肺复苏"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条",
+        "knowledgePointId": "km4-c4-kp11",
+        "knowledgePoint": "急救",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0210",
+        "type": "single",
+        "stem": "搬运昏迷但仍有呼吸的伤员，应采取什么体位？",
+        "options": [
+          "稳定侧卧位，保持呼吸道通畅",
+          "仰卧位并垫高头部",
+          "俯卧位",
+          "坐位"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "昏迷伤员舌根后坠或呕吐物容易堵塞气道，应置于稳定侧卧位，使口腔分泌物自然流出，保持呼吸道通畅。仰卧垫高头部会使气道更加弯曲，俯卧和坐位也会影响呼吸和观察。",
+        "tags": [
+          "急救",
+          "搬运"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条",
+        "knowledgePointId": "km4-c4-kp11",
+        "knowledgePoint": "急救",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0211",
+        "type": "single",
+        "stem": "对烧伤伤员，现场急救的第一步应当是什么？",
+        "options": [
+          "迅速脱离热源，用流动清水持续冲洗降温",
+          "立即涂抹牙膏或酱油",
+          "挑破水泡",
+          "用棉被紧紧包裹"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "烧伤急救应先脱离热源，用流动清水持续冲洗降温，减轻热力继续向深层组织传导。涂抹牙膏、酱油等会影响医生判断并增加感染风险，挑破水泡同样容易造成创面感染。",
+        "tags": [
+          "急救",
+          "烧伤"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条",
+        "knowledgePointId": "km4-c4-kp11",
+        "knowledgePoint": "急救",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0212",
+        "type": "single",
+        "stem": "伤员出现面色苍白、脉搏细弱、四肢湿冷，可能是发生了什么？",
+        "options": [
+          "失血性休克",
+          "轻度中暑",
+          "低血糖",
+          "肌肉拉伤"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "面色苍白、脉搏细弱、四肢湿冷是失血性休克的典型表现，说明有效循环血量不足。应让伤员平卧、保暖、抬高下肢，尽快止血并拨打120，密切观察意识和呼吸变化。",
+        "tags": [
+          "急救",
+          "休克"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条",
+        "knowledgePointId": "km4-c4-kp11",
+        "knowledgePoint": "急救",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0213",
+        "type": "multiple",
+        "stem": "对休克伤员，现场可以采取哪些措施？",
+        "options": [
+          "让伤员平卧，抬高下肢促进回心血量",
+          "注意保暖，避免受凉",
+          "尽快止血并呼叫急救",
+          "给伤员大量饮水补充体液"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "休克伤员应平卧并抬高下肢以增加回心血量，注意保暖，同时尽快止血并呼叫急救。意识不清的伤员大量饮水容易呛入气道造成窒息，也会干扰后续手术麻醉，应避免喂水。",
+        "tags": [
+          "急救",
+          "休克"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条",
+        "knowledgePointId": "km4-c4-kp11",
+        "knowledgePoint": "急救",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0214",
+        "type": "single",
+        "stem": "将溺水者救上岸后，首先应当做什么？",
+        "options": [
+          "清理口鼻异物，保持呼吸道通畅，判断呼吸和心跳",
+          "立即倒挂控水",
+          "让溺水者站立行走",
+          "喂水补充体液"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "溺水者上岸后应立即清理口鼻中的泥沙和水草，保持呼吸道通畅，判断意识和呼吸。无呼吸心跳时应立即进行心肺复苏。倒挂控水会延误抢救时间，还可能造成呕吐物误吸。",
+        "tags": [
+          "急救",
+          "溺水"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条",
+        "knowledgePointId": "km4-c4-kp11",
+        "knowledgePoint": "急救",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0215",
+        "type": "multiple",
+        "stem": "搬运交通事故伤员时，应当遵循哪些原则？",
+        "options": [
+          "先急救后搬运，先固定后搬运",
+          "怀疑脊柱损伤时使用硬板整体搬运",
+          "搬运过程保持平稳，避免颠簸和牵拉",
+          "为争取时间可由一人抱起快速跑动"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "搬运伤员应遵循先急救、先固定后搬运的原则，脊柱损伤者用硬板整体搬运，过程保持平稳。一人抱起快速跑动会使脊柱扭曲、骨折端移位，可能造成不可逆的神经损伤。",
+        "tags": [
+          "急救",
+          "搬运"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条、第七十六条",
+        "knowledgePointId": "km4-c4-kp11",
+        "knowledgePoint": "急救",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0216",
+        "type": "single",
+        "stem": "对戴摩托车头盔的伤员，应当怎样处理头盔？",
+        "options": [
+          "不要轻易摘下头盔，除非影响呼吸或需要心肺复苏",
+          "立即强行摘下头盔",
+          "用剪刀剪碎头盔",
+          "让伤员自己摘下"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "头盔可能在事故中起到了固定颈椎的作用，盲目摘除会使颈椎失去支撑，加重脊髓损伤。除影响呼吸道通畅或需要进行心肺复苏外，应保留头盔并连同伤员一起由专业人员处理。",
+        "tags": [
+          "急救"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条",
+        "knowledgePointId": "km4-c4-kp11",
+        "knowledgePoint": "急救",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0217",
+        "type": "multiple",
+        "stem": "为防止事故现场发生二次事故，应当采取哪些措施？",
+        "options": [
+          "开启危险报警闪光灯，夜间开启示廓灯和后位灯",
+          "在来车方向按规定距离设置警告标志",
+          "将人员转移到护栏外等安全地带",
+          "在车道内来回走动疏导交通"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "预防二次事故应开启危险报警闪光灯、按规定距离设置警告标志，并把人员转移到安全地带。在车道内来回走动疏导交通会使自己暴露在高速车流中，极易被撞，应由交警实施交通管制。",
+        "tags": [
+          "事故处置"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条、第七十六条",
+        "knowledgePointId": "km4-c4-kp01",
+        "knowledgePoint": "事故处置",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0218",
+        "type": "single",
+        "stem": "事故车辆起火且车内有人员被困时，应当怎样做？",
+        "options": [
+          "立即切断电源，用灭火器控制火势，破窗救人并拨打119",
+          "先拍照取证再救人",
+          "等待火势自行熄灭",
+          "打开油箱盖释放压力"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "车辆起火且有人被困时应以救人为第一要务，立即熄火切断电源，用灭火器压制火势，同时破窗或撬门救人并拨打119。拍照取证必须放在救人之后，打开油箱盖会加剧燃烧甚至爆炸。",
+        "tags": [
+          "急救",
+          "事故处置"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条、第七十六条",
+        "knowledgePointId": "km4-c4-kp11",
+        "knowledgePoint": "急救",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0219",
+        "type": "single",
+        "stem": "事故中儿童受伤且意识清醒，现场处置应当注意什么？",
+        "options": [
+          "先安抚情绪，检查有无出血和骨折，避免随意搬动，尽快送医",
+          "给儿童大量饮水",
+          "让儿童自行走动观察",
+          "立即抱起摇晃"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "儿童受伤后容易惊恐，应先安抚情绪，再检查有无出血、骨折和头部损伤，避免随意搬动加重伤情，同时尽快送医。大量饮水、抱起摇晃或让儿童自行走动都可能掩盖或加重损伤。",
+        "tags": [
+          "急救"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条、第七十六条",
+        "knowledgePointId": "km4-c4-kp11",
+        "knowledgePoint": "急救",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0220",
+        "type": "single",
+        "stem": "拨打120急救电话时，应当说明哪些关键信息？",
+        "options": [
+          "事故地点、伤员人数和伤情、联系电话",
+          "自己的姓名和职业",
+          "事故的责任划分",
+          "车辆的品牌和型号"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "拨打120应准确说明事故地点及明显标志物、伤员人数、主要伤情和联系电话，以便急救人员快速到达并做好准备。责任划分和车辆型号与急救无关，应保持通话畅通并派人到路口引导救护车。",
+        "tags": [
+          "急救",
+          "报警"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条",
+        "knowledgePointId": "km4-c4-kp11",
+        "knowledgePoint": "急救",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0356",
+        "type": "judge",
+        "stem": "发生交通事故后，车辆能够移动时也应立即驶离，不需要停车保护现场。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "事故发生后应先停车、保护现场并依法处理；是否移动要依据伤情、安全和取证条件判断。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "事故停车"
+        ],
+        "knowledgePointId": "km4-c4-kp12",
+        "knowledgePoint": "事故停车",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0357",
+        "type": "single",
+        "stem": "发生交通事故后，驾驶人首先应采取什么措施？",
+        "options": [
+          "加速离开现场",
+          "立即停车并确认人员安全",
+          "继续行驶到目的地",
+          "先联系保险公司再考虑伤者"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "停车是事故处置的起点，随后应立即评估人员伤情和现场危险。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "事故停车"
+        ],
+        "knowledgePointId": "km4-c4-kp12",
+        "knowledgePoint": "事故停车",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0358",
+        "type": "judge",
+        "stem": "事故车辆妨碍交通时，应开启危险报警闪光灯并在来车方向设置警告标志。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "灯光和警告标志能让后方车辆提前发现事故现场，降低二次碰撞风险。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "现场警示"
+        ],
+        "knowledgePointId": "km4-c4-kp13",
+        "knowledgePoint": "现场警示",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0359",
+        "type": "single",
+        "stem": "车辆在普通道路发生事故后，应按什么方向设置警告标志？",
+        "options": [
+          "来车方向",
+          "车辆前进方向",
+          "道路外侧",
+          "人行道上"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "警告标志需要面向后方来车，才能提前提醒车辆减速避让。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "现场警示"
+        ],
+        "knowledgePointId": "km4-c4-kp13",
+        "knowledgePoint": "现场警示",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0360",
+        "type": "judge",
+        "stem": "高速公路上发生事故且车辆不能移动时，人员应尽快撤离到护栏外并报警。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "高速公路车速高，车辆和人员留在车道或应急车道附近风险极大。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "高速事故"
+        ],
+        "knowledgePointId": "km4-c4-kp14",
+        "knowledgePoint": "高速事故",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0361",
+        "type": "single",
+        "stem": "高速公路车辆故障或事故后，人员最安全的等待位置是哪里？",
+        "options": [
+          "事故车后方",
+          "中央分隔带内侧",
+          "护栏外安全区域",
+          "应急车道中央"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "人员撤离到护栏外可远离高速车流，等待救援时仍应保持观察。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "高速事故"
+        ],
+        "knowledgePointId": "km4-c4-kp14",
+        "knowledgePoint": "高速事故",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0362",
+        "type": "judge",
+        "stem": "发生有人受伤的交通事故，应立即拨打急救电话并在安全条件下开展帮助。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "及时呼叫专业急救能为伤者争取救治时间，现场帮助应以不造成二次伤害为前提。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "伤员救助"
+        ],
+        "knowledgePointId": "km4-c4-kp15",
+        "knowledgePoint": "伤员救助",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0363",
+        "type": "single",
+        "stem": "交通事故造成人员受伤时，应优先联系哪个专业部门？",
+        "options": [
+          "汽车美容店",
+          "急救部门",
+          "道路养护单位",
+          "停车场管理员"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "人员伤情需要专业医疗评估，应优先呼叫急救并说明地点和伤情。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "伤员救助"
+        ],
+        "knowledgePointId": "km4-c4-kp15",
+        "knowledgePoint": "伤员救助",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0364",
+        "type": "judge",
+        "stem": "怀疑伤者颈椎或脊柱受伤时，不应随意拖拽，应等待专业救援。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "不当搬动可能加重脊髓损伤，除非现场有火灾等立即危险。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "脊柱保护"
+        ],
+        "knowledgePointId": "km4-c4-kp16",
+        "knowledgePoint": "脊柱保护",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0365",
+        "type": "single",
+        "stem": "伤者意识清醒但诉说颈部疼痛，现场救助应注意什么？",
+        "options": [
+          "避免随意搬动头颈部",
+          "强拉其坐起",
+          "让其独自走动",
+          "反复转动头部检查"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "颈部和脊柱损伤可能被搬动加重，应稳定现场并等待专业救援。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "脊柱保护"
+        ],
+        "knowledgePointId": "km4-c4-kp16",
+        "knowledgePoint": "脊柱保护",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0366",
+        "type": "judge",
+        "stem": "外伤出血时，可使用干净敷料直接压迫伤口帮助止血。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "持续压迫是控制外出血的常用现场措施，同时应尽快呼叫急救。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "止血救助"
+        ],
+        "knowledgePointId": "km4-c4-kp17",
+        "knowledgePoint": "止血救助",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0367",
+        "type": "single",
+        "stem": "伤者手臂伤口持续出血，现场应优先采取什么措施？",
+        "options": [
+          "反复揭开伤口观察",
+          "让伤者剧烈活动",
+          "用干净敷料持续压迫",
+          "向伤口撒泥土"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "直接压迫能减少出血，反复揭开会破坏已形成的血凝块。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "止血救助"
+        ],
+        "knowledgePointId": "km4-c4-kp17",
+        "knowledgePoint": "止血救助",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0368",
+        "type": "judge",
+        "stem": "怀疑骨折时，应尽量保持受伤部位稳定，避免强行复位。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "自行复位可能损伤血管和神经，应固定并等待专业处置。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "骨折保护"
+        ],
+        "knowledgePointId": "km4-c4-kp18",
+        "knowledgePoint": "骨折保护",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0369",
+        "type": "single",
+        "stem": "伤者小腿疑似骨折，现场应怎样处理？",
+        "options": [
+          "用力拉直",
+          "保持原位并适当固定",
+          "让伤者立即行走",
+          "反复按摩"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "固定能减少骨折断端活动，降低进一步损伤风险。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "骨折保护"
+        ],
+        "knowledgePointId": "km4-c4-kp18",
+        "knowledgePoint": "骨折保护",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0370",
+        "type": "judge",
+        "stem": "烧伤部位应立即用大量清洁凉水持续冲洗并寻求医疗帮助。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "及时冷却可减轻热损伤，但严重烧伤仍需专业治疗。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "烧伤处理"
+        ],
+        "knowledgePointId": "km4-c4-kp19",
+        "knowledgePoint": "烧伤处理",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0371",
+        "type": "single",
+        "stem": "皮肤被热源烫伤后，现场首先应怎样做？",
+        "options": [
+          "用清洁凉水持续冷却",
+          "涂抹牙膏",
+          "刺破水泡",
+          "覆盖热毛巾"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "清洁凉水能带走余热，牙膏等家庭物品可能污染伤口并影响治疗。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "烧伤处理"
+        ],
+        "knowledgePointId": "km4-c4-kp19",
+        "knowledgePoint": "烧伤处理",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0372",
+        "type": "judge",
+        "stem": "意识不清的伤者可以强行喂水，以帮助其恢复精神。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "意识不清者吞咽能力可能受损，喂水容易造成窒息，应保持呼吸道通畅并等待急救。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "意识障碍"
+        ],
+        "knowledgePointId": "km4-c4-kp20",
+        "knowledgePoint": "意识障碍",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0373",
+        "type": "single",
+        "stem": "伤者昏迷但仍有呼吸，现场不应做什么？",
+        "options": [
+          "呼叫急救",
+          "观察呼吸",
+          "强行喂水或食物",
+          "保持环境安全"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "昏迷者存在误吸风险，不应经口喂食，应持续观察并等待专业人员。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "意识障碍"
+        ],
+        "knowledgePointId": "km4-c4-kp20",
+        "knowledgePoint": "意识障碍",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0374",
+        "type": "judge",
+        "stem": "救援车辆到达时，社会车辆应主动避让，不得占用急救通道。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "急救和消防车辆需要快速抵达现场，避让和让出通道能够争取救援时间。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "救援通道"
+        ],
+        "knowledgePointId": "km4-c4-kp21",
+        "knowledgePoint": "救援通道",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0375",
+        "type": "single",
+        "stem": "事故现场后方出现救护车，应怎样处理？",
+        "options": [
+          "加速占用其前方",
+          "在确保安全的前提下及时让行",
+          "停在行车道中央",
+          "跟随救护车超速"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "给救护车让出连续通道，同时自身操作仍应确保安全。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "救援通道"
+        ],
+        "knowledgePointId": "km4-c4-kp21",
+        "knowledgePoint": "救援通道",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0376",
+        "type": "judge",
+        "stem": "仅造成轻微财产损失且车辆能够移动的事故，在固定证据后可依法撤离现场。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "轻微事故及时撤离可减少拥堵和二次碰撞，但应先确认伤情并保存必要证据。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "轻微事故"
+        ],
+        "knowledgePointId": "km4-c4-kp22",
+        "knowledgePoint": "轻微事故",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0377",
+        "type": "single",
+        "stem": "轻微碰擦事故车辆能够移动时，撤离现场前应先做什么？",
+        "options": [
+          "拍照固定车辆位置和碰撞部位",
+          "删除行车记录",
+          "擦掉接触痕迹",
+          "直接离开不留信息"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "照片和位置信息有助于后续责任处理，固定证据后再安全撤离。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "轻微事故"
+        ],
+        "knowledgePointId": "km4-c4-kp22",
+        "knowledgePoint": "轻微事故",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0378",
+        "type": "judge",
+        "stem": "事故双方应交换联系方式、车辆和保险信息，方便依法处理后续事项。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "准确信息是保险理赔和责任处理的基础，应如实提供必要资料。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "信息交换"
+        ],
+        "knowledgePointId": "km4-c4-kp23",
+        "knowledgePoint": "信息交换",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0379",
+        "type": "single",
+        "stem": "轻微事故协商处理时，应记录哪些关键信息？",
+        "options": [
+          "只记对方衣服颜色",
+          "只记车型昵称",
+          "时间地点、车辆信息和联系方式",
+          "无需记录"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "完整信息能帮助保险和责任处理，避免事后无法联系。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "信息交换"
+        ],
+        "knowledgePointId": "km4-c4-kp23",
+        "knowledgePoint": "信息交换",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0380",
+        "type": "judge",
+        "stem": "看到肇事车辆逃逸时，应尽量记住车型、颜色和号牌，并立即报警。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "及时记录逃逸车辆特征有助于追查，但不得冒险追赶或强行拦截。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "肇事逃逸"
+        ],
+        "knowledgePointId": "km4-c4-kp08",
+        "knowledgePoint": "肇事逃逸",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0381",
+        "type": "single",
+        "stem": "目击车辆撞人后逃离，现场人员应优先怎样做？",
+        "options": [
+          "驾车高速追赶",
+          "保护伤者并报警，记录逃逸车辆特征",
+          "围堵道路",
+          "只拍短视频不报警"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "救助和报警优先，盲目追赶可能造成新的交通事故。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "肇事逃逸"
+        ],
+        "knowledgePointId": "km4-c4-kp08",
+        "knowledgePoint": "肇事逃逸",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0382",
+        "type": "multiple",
+        "stem": "发生人员伤亡交通事故后，以下哪些行为可能承担更重法律责任？",
+        "options": [
+          "逃离现场",
+          "故意破坏现场证据",
+          "立即报警",
+          "协助救治伤者"
+        ],
+        "answer": [
+          0,
+          1
+        ],
+        "explain": "逃逸和破坏证据会妨碍救助与调查，法律规定了更严重后果。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "法律责任"
+        ],
+        "knowledgePointId": "km4-c4-kp24",
+        "knowledgePoint": "法律责任",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0383",
+        "type": "judge",
+        "stem": "事故车辆起火时，应优先疏散人员并远离车辆，再报警求助。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "火灾和燃油蒸气可能迅速扩散，人员安全应高于抢救财物。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "事故火灾"
+        ],
+        "knowledgePointId": "km4-c4-kp25",
+        "knowledgePoint": "事故火灾",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0384",
+        "type": "single",
+        "stem": "碰撞后发现发动机舱冒烟，人员应怎样处理？",
+        "options": [
+          "打开机盖靠近查看",
+          "迅速撤离到上风或安全位置并报警",
+          "继续坐在车内等待",
+          "用汽油帮助清洁"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "车辆火险可能快速扩大，人员应远离并交给专业救援处理。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "事故火灾"
+        ],
+        "knowledgePointId": "km4-c4-kp25",
+        "knowledgePoint": "事故火灾",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0385",
+        "type": "judge",
+        "stem": "发现燃油泄漏时，应在远离泄漏点的安全位置报警，并禁止烟火。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "燃油蒸气遇火源可能爆燃，远离和消除点火源是关键。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "燃油泄漏"
+        ],
+        "knowledgePointId": "km4-c4-kp26",
+        "knowledgePoint": "燃油泄漏",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0386",
+        "type": "single",
+        "stem": "事故现场闻到强烈汽油味，周围人员应怎样做？",
+        "options": [
+          "远离泄漏车辆并禁止吸烟点火",
+          "点火检查漏油位置",
+          "用手机贴近油迹照明",
+          "继续启动车辆"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "汽油蒸气和火源接触可能引发火灾，应保持距离并求助。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "燃油泄漏"
+        ],
+        "knowledgePointId": "km4-c4-kp26",
+        "knowledgePoint": "燃油泄漏",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0387",
+        "type": "judge",
+        "stem": "隧道内发生事故后，应按现场指示疏散，避免滞留和逆行。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "隧道空间封闭、烟气扩散快，应服从广播和现场指挥有序撤离。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "隧道事故"
+        ],
+        "knowledgePointId": "km4-c4-kp27",
+        "knowledgePoint": "隧道事故",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0388",
+        "type": "single",
+        "stem": "隧道内前方事故并有烟雾时，应怎样做？",
+        "options": [
+          "留在车内继续等待音乐播放完",
+          "逆向高速行驶",
+          "停车熄火并按指示向安全出口撤离",
+          "打开车窗吸烟"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "烟雾和火灾是隧道事故的主要危险，应按疏散指示快速离开。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "隧道事故"
+        ],
+        "knowledgePointId": "km4-c4-kp27",
+        "knowledgePoint": "隧道事故",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0389",
+        "type": "judge",
+        "stem": "桥梁或高架事故现场应防范车辆坠落和救援空间不足风险。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "桥梁边缘和护栏可能受损，人员应远离危险边缘并服从救援指挥。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "桥梁事故"
+        ],
+        "knowledgePointId": "km4-c4-kp28",
+        "knowledgePoint": "桥梁事故",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0390",
+        "type": "single",
+        "stem": "高架桥上事故后车辆无法移动，人员应怎样等待救援？",
+        "options": [
+          "站在车辆后方提醒",
+          "撤至安全位置并保持救援通道畅通",
+          "翻越护栏自行离开",
+          "在车道内围聚"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "高架道路车速高、空间有限，人员应远离车流并让出救援路线。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "桥梁事故"
+        ],
+        "knowledgePointId": "km4-c4-kp28",
+        "knowledgePoint": "桥梁事故",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0391",
+        "type": "judge",
+        "stem": "高速公路上设置三角警告标志时，应放在来车方向并注意自身安全。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "设置人员需要面向来车、快速完成并尽快撤离，避免长时间暴露在车流中。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "高速警示"
+        ],
+        "knowledgePointId": "km4-c4-kp29",
+        "knowledgePoint": "高速警示",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0392",
+        "type": "single",
+        "stem": "高速公路上放置警告标志时，最需要防范什么？",
+        "options": [
+          "后方来车碰撞",
+          "标志颜色变化",
+          "车内温度",
+          "座椅位置"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "设置警告标志时人员暴露在高速车流附近，应观察后方并迅速撤离。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "高速警示"
+        ],
+        "knowledgePointId": "km4-c4-kp29",
+        "knowledgePoint": "高速警示",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0393",
+        "type": "judge",
+        "stem": "危险货物运输车辆发生事故时，应远离泄漏区域并告知报警人员货物信息。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "危险货物可能有毒、易燃或腐蚀，专业救援需要准确货种和泄漏信息。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "危险货物"
+        ],
+        "knowledgePointId": "km4-c4-kp30",
+        "knowledgePoint": "危险货物",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0394",
+        "type": "single",
+        "stem": "危险货物车辆事故后有不明液体泄漏，周围人员应怎样做？",
+        "options": [
+          "靠近闻气味识别",
+          "用手触摸液体",
+          "远离现场并报警说明标志和泄漏情况",
+          "点火测试"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "接触或点火可能造成中毒、灼伤和爆炸，应交给专业部门处理。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "危险货物"
+        ],
+        "knowledgePointId": "km4-c4-kp30",
+        "knowledgePoint": "危险货物",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0395",
+        "type": "judge",
+        "stem": "事故后防止二次事故的重要措施包括设置警示、疏散人员和控制火源。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "二次事故常发生在围观、滞留和警示不足时，应同时管理车辆、人员和环境风险。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "二次事故"
+        ],
+        "knowledgePointId": "km4-c4-kp31",
+        "knowledgePoint": "二次事故",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0396",
+        "type": "single",
+        "stem": "夜间事故现场警示不足，最合理的做法是什么？",
+        "options": [
+          "关闭所有灯光",
+          "开启危险报警灯并按规定设置反光警告标志",
+          "站在车道内挥手",
+          "让乘员围住车辆"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "夜间可见性更低，灯光和反光标志能让后车更早识别现场。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "夜间事故"
+        ],
+        "knowledgePointId": "km4-c4-kp32",
+        "knowledgePoint": "夜间事故",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0397",
+        "type": "judge",
+        "stem": "雾天事故后人员应尽量撤离到护栏外，避免停留在低能见度车道内。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "雾天后方车辆发现距离短，人员留在车道会显著增加二次碰撞风险。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "雾天事故"
+        ],
+        "knowledgePointId": "km4-c4-kp33",
+        "knowledgePoint": "雾天事故",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0398",
+        "type": "single",
+        "stem": "浓雾中发生事故后，人员应怎样等待救援？",
+        "options": [
+          "撤离到护栏外并持续观察来车",
+          "站在车后十米处指挥",
+          "坐在车内关闭警示灯",
+          "在车道内拍照"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "视线不足时更应远离车道，警示装置也不能替代人员避险。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "雾天事故"
+        ],
+        "knowledgePointId": "km4-c4-kp33",
+        "knowledgePoint": "雾天事故",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0399",
+        "type": "judge",
+        "stem": "事故处理时应如实向公安机关陈述情况，不得伪造或隐瞒关键事实。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "真实信息是事故责任认定和保险理赔的基础，隐瞒可能承担更重责任。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "如实陈述"
+        ],
+        "knowledgePointId": "km4-c4-kp34",
+        "knowledgePoint": "如实陈述",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0400",
+        "type": "single",
+        "stem": "接受事故调查时，驾驶人应怎样陈述？",
+        "options": [
+          "夸大或隐瞒关键经过",
+          "删除记录逃避责任",
+          "如实说明时间地点、经过和已知伤情",
+          "只说明对方问题"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "如实陈述有助于查明事实，避免因虚假信息影响后续处理。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "如实陈述"
+        ],
+        "knowledgePointId": "km4-c4-kp34",
+        "knowledgePoint": "如实陈述",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      }
+    ],
+    "knowledgePoints": [
+      {
+        "id": "km4-c4-kp01",
+        "title": "事故处置"
+      },
+      {
+        "id": "km4-c4-kp02",
+        "title": "报警"
+      },
+      {
+        "id": "km4-c4-kp03",
+        "title": "高速公路"
+      },
+      {
+        "id": "km4-c4-kp04",
+        "title": "快速处理"
+      },
+      {
+        "id": "km4-c4-kp05",
+        "title": "现场保护"
+      },
+      {
+        "id": "km4-c4-kp06",
+        "title": "保险理赔"
+      },
+      {
+        "id": "km4-c4-kp07",
+        "title": "责任认定"
+      },
+      {
+        "id": "km4-c4-kp08",
+        "title": "肇事逃逸"
+      },
+      {
+        "id": "km4-c4-kp09",
+        "title": "酒驾"
+      },
+      {
+        "id": "km4-c4-kp10",
+        "title": "损害赔偿"
+      },
+      {
+        "id": "km4-c4-kp11",
+        "title": "急救"
+      },
+      {
+        "id": "km4-c4-kp12",
+        "title": "事故停车"
+      },
+      {
+        "id": "km4-c4-kp13",
+        "title": "现场警示"
+      },
+      {
+        "id": "km4-c4-kp14",
+        "title": "高速事故"
+      },
+      {
+        "id": "km4-c4-kp15",
+        "title": "伤员救助"
+      },
+      {
+        "id": "km4-c4-kp16",
+        "title": "脊柱保护"
+      },
+      {
+        "id": "km4-c4-kp17",
+        "title": "止血救助"
+      },
+      {
+        "id": "km4-c4-kp18",
+        "title": "骨折保护"
+      },
+      {
+        "id": "km4-c4-kp19",
+        "title": "烧伤处理"
+      },
+      {
+        "id": "km4-c4-kp20",
+        "title": "意识障碍"
+      },
+      {
+        "id": "km4-c4-kp21",
+        "title": "救援通道"
+      },
+      {
+        "id": "km4-c4-kp22",
+        "title": "轻微事故"
+      },
+      {
+        "id": "km4-c4-kp23",
+        "title": "信息交换"
+      },
+      {
+        "id": "km4-c4-kp24",
+        "title": "法律责任"
+      },
+      {
+        "id": "km4-c4-kp25",
+        "title": "事故火灾"
+      },
+      {
+        "id": "km4-c4-kp26",
+        "title": "燃油泄漏"
+      },
+      {
+        "id": "km4-c4-kp27",
+        "title": "隧道事故"
+      },
+      {
+        "id": "km4-c4-kp28",
+        "title": "桥梁事故"
+      },
+      {
+        "id": "km4-c4-kp29",
+        "title": "高速警示"
+      },
+      {
+        "id": "km4-c4-kp30",
+        "title": "危险货物"
+      },
+      {
+        "id": "km4-c4-kp31",
+        "title": "二次事故"
+      },
+      {
+        "id": "km4-c4-kp32",
+        "title": "夜间事故"
+      },
+      {
+        "id": "km4-c4-kp33",
+        "title": "雾天事故"
+      },
+      {
+        "id": "km4-c4-kp34",
+        "title": "如实陈述"
+      }
+    ]
+  }
+}

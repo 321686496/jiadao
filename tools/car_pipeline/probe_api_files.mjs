@@ -1,0 +1,15 @@
+const uid = process.argv[2] || '04925f2cea0c4090a58d13d88e3f16d9';
+const r = await fetch(`https://sketchfab.com/i/models/${uid}`, { headers: { accept: 'application/json', referer: `https://sketchfab.com/models/${uid}/embed`, 'user-agent': 'Mozilla/5.0 Chrome/131' } });
+console.log('status', r.status, r.headers.get('content-type'));
+const j = await r.json();
+console.log('top keys', Object.keys(j));
+console.log('name', j.name, '| user', j.user?.displayName, '| license', JSON.stringify(j.license));
+console.log('isDownloadable', j.isDownloadable, '| mayDownloadThisModel', j.mayDownloadThisModel);
+console.log('archivesStatus', JSON.stringify(j.archivesStatus));
+const f = j.files?.[0];
+console.log('files[0] keys', f ? Object.keys(f) : null);
+console.log('osgjsUrl', f?.osgjsUrl);
+console.log('files[0].p sample', JSON.stringify(f?.p?.slice?.(0,2) ?? f?.p).slice(0,800));
+console.log('metadata keys', Object.keys(j.metadata ?? {}));
+console.log('sourceFiles', JSON.stringify(j.metadata?.sourceFiles).slice(0,1200));
+console.log('options', JSON.stringify(j.options).slice(0,1200));

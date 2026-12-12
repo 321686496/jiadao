@@ -1,0 +1,24 @@
+*** Begin Patch
+*** Update File: E:/Project/jiakaobaodian/app/lib/features/simulate/engine.dart
+@@
+   bool _moved = false;
+   bool _crosswalkChecked = false;
+   bool _speedChecked = false;
+   bool _handbrakeWarned = false;
++
++  // ---- 车外视角的观感状态（只影响渲染，不参与考试判定）----
++  double camYaw = 0;
++  double camDist = 5.9;
++  double camHeight = 2.55;
++  double camFovScale = 1;
++  double bodyRoll = 0;
++  double bodyPitch = 0;
++  double bodyBob = 0;
++  double wheelSpin = 0;
++  final List<SkidMark> skids = <SkidMark>[];
++  final List<DustPuff> dust = <DustPuff>[];
++  P3? _skidL;
++  P3? _skidR;
++  double _prevSpeed = 0;
++  bool _visualsReady = false;
+*** End Patch

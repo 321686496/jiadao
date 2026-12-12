@@ -1,0 +1,2 @@
+import sharp from 'sharp';import fs from 'node:fs';
+for(const f of ['app/test/scenes/drive_chase.png','app/test/scenes/drive_top.png']){const m=await sharp(f).metadata();const {data,info}=await sharp(f).raw().toBuffer({resolveWithObject:true});let s=0;for(let i=0;i<data.length;i+=info.channels){for(let c=0;c<3;c++)s+=data[i+c];}console.log(f,m.width,m.height,'mean',(s/(info.width*info.height*3)).toFixed(1),fs.statSync(f).size);}

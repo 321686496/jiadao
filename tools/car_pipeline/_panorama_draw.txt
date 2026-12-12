@@ -1,0 +1,78 @@
+  /// 将等距柱状 360° 环境图按当前相机姿态重投影，转到任何方向都能看到真实驾校环境。
+  void _drawPanorama(Canvas canvas, Size size, SimCamera cam) {
+    final image = sceneArt?.panorama;
+    if (image == null) return;
+    final iw = image.width.toDouble();
+    final ih = image.height.toDouble();
+    if (iw <= 0 || ih <= 0) return;
+
+    const cols = 48;
+    const rows = 20;
+    final positions = Float32List((cols + 1) * (rows + 1) * 2);
+    final texCoords = Float32List((cols + 1) * (rows + 1) * 2);
+    var pi = 0;
+    for (var row = 0; row <= rows; row++) {
+      final sy = size.height * row / rows;
+      for (var col = 0; col <= cols; col++) {
+        final sx = size.width * col / cols;
+        final camX = (sx - cam.center.dx) / cam.focal;
+        final camY = -(sy - cam.center.dy) / cam.focal;
+        const camZ = 1.0;
+        final dy = camY * math.cos(cam.pitch) - camZ * math.sin(cam.pitch);
+        final fz = camY * math.sin(cam.pitch) + camZ * math.cos(cam.pitch);
+        final dx = camX * math.cos(cam.yaw) + fz * math.sin(cam.yaw);
+        final dz = -camX * math.sin(cam.yaw) + fz * math.cos(cam.yaw);
+        final len = math.sqrt(dx * dx + dy * dy + dz * dz);
+        if (len <= 0) continue;
+        final nx = dx / len, ny = dy / len, nz = dz / len;
+        final yaw = math.atan2(nx, nz);
+        final pitch = math.asin(ny.clamp(-1.0, 1.0));
+        var u = .5 + yaw / (2 * math.pi);
+        u = u - u.floorToDouble();
+        final v = (.5 - pitch / math.pi).clamp(0.0, 1.0);
+        positions[pi] = sx;
+        positions[pi + 1] = sy;
+        texCoords[pi] = u * iw;
+        texCoords[pi + 1] = v * ih;
+        pi += 2;
+      }
+    }
+    final indices = <int>[];
+    for (var row = 0; row < rows; row++) {
+      for (var col = 0; col < cols; col++) {
+        final a = row * (cols + 1) + col;
+        final b = a + 1;
+        final c = a + cols + 1;
+        final d = c + 1;
+        indices.addAll([a, c, b, b, c, d]);
+      }
+    }
+    final vertices = ui.Vertices.raw(
+      ui.VertexMode.triangles,
+      positions,
+      textureCoordinates: texCoords,
+      indices: Uint16List.fromList(indices),
+    );
+    final matrix = Float64List.fromList(<double>[
+      1, 0, 0, 0,
+      0, 1, 0, 0,
+      0, 0, 1, 0,
+      0, 0, 0, 1,
+    ]);
+    canvas.drawVertices(
+      vertices,
+      BlendMode.srcOver,
+      Paint()
+        ..filterQuality = FilterQuality.high
+        ..colorFilter = ColorFilter.mode(
+            const Color(0xFAFFFFFF), BlendMode.modulate)
+        ..shader = ui.ImageShader(
+          image,
+          TileMode.repeated,
+          TileMode.clamp,
+          matrix,
+        ),
+    );
+    vertices.dispose();
+  }
+

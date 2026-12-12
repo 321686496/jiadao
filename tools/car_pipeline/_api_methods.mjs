@@ -1,0 +1,10 @@
+import { chromium } from 'playwright-core';
+import path from 'node:path';
+const DIR='E:/Project/jiakaobaodian/tools/car_pipeline';
+const HOST='file:///'+path.join(DIR,'viewer_host.html').replaceAll('\\','/');
+const spoof=()=>{for(const C of [window.WebGLRenderingContext,window.WebGL2RenderingContext]){if(!C)continue;const o=C.prototype.getParameter;C.prototype.getParameter=function(p){if(p===37445)return 'NVIDIA Corporation';if(p===37446)return 'NVIDIA GeForce RTX 4090/PCIe/SSE2';return o.call(this,p);};}};
+const ctx=await chromium.launchPersistentContext('E:/Project/jiakaobaodian/.chrome-render-pw',{headless:false,executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',viewport:{width:800,height:600},args:['--no-first-run','--no-default-browser-check','--ignore-gpu-blocklist','--use-angle=d3d11','--window-position=-2400,-1400','--mute-audio']});
+await ctx.addInitScript(spoof); const page=await ctx.newPage(); await page.goto(HOST,{waitUntil:'domcontentloaded'});
+await page.evaluate(()=>new Promise((res,rej)=>{const c=new Sketchfab(document.getElementById('viewer'));const t=setTimeout(()=>rej(new Error('timeout')),300000);c.init('04925f2cea0c4090a58d13d88e3f16d9',{autostart:1,transparent:1,continuousRender:1,ui_infos:0,ui_controls:0,ui_watermark:0,success(api){window.__api=api;api.addEventListener('viewerready',()=>{clearTimeout(t);res();});api.start();},error(e){clearTimeout(t);rej(new Error(String(e)));}});}));
+const r=await page.evaluate(()=>{const o=window.__api;const all=new Set();let p=o;while(p){for(const k of Object.getOwnPropertyNames(p))all.add(k);p=Object.getPrototypeOf(p);}return {own:Object.keys(o),methods:[...all].filter(k=>typeof o[k]==='function').sort()};});
+console.log(JSON.stringify(r,null,2)); await ctx.close();

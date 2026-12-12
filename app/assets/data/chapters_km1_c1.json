@@ -1,0 +1,2747 @@
+{
+  "subject": 1,
+  "chapter": {
+    "id": "km1-c1",
+    "title": "交通法规与规章",
+    "questions": [
+      {
+        "id": "km1-0001",
+        "type": "single",
+        "stem": "机动车经公安机关交通管理部门登记后，方可上道路行驶。尚未登记需要临时上道路行驶的，应当取得什么？",
+        "options": [
+          "道路运输证",
+          "临时通行牌证",
+          "检验合格标志",
+          "保险标志"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "根据《道路交通安全法》第八条，机动车必须经公安机关交通管理部门登记后方可上道路行驶；尚未登记的机动车需要临时上道路行驶的，应当取得临时通行牌证，并按牌证载明的期限和路线行驶。",
+        "tags": [
+          "登记管理"
+        ],
+        "citation": "《道路交通安全法》第八条",
+        "knowledgePointId": "km1-c1-kp01",
+        "knowledgePoint": "登记管理",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0002",
+        "type": "single",
+        "stem": "驾驶机动车上道路行驶，除悬挂号牌、放置检验合格标志和保险标志外，还应当随车携带什么证件？",
+        "options": [
+          "购车发票",
+          "车辆购置税完税证明",
+          "机动车行驶证",
+          "机动车登记证书"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "《道路交通安全法》第十一条规定，驾驶机动车上道路行驶应当悬挂机动车号牌，放置检验合格标志、保险标志，并随车携带机动车行驶证。登记证书和购车发票属于车辆资料，不需要随车携带。",
+        "tags": [
+          "登记管理"
+        ],
+        "citation": "《道路交通安全法》第十一条",
+        "knowledgePointId": "km1-c1-kp01",
+        "knowledgePoint": "登记管理",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0003",
+        "type": "single",
+        "stem": "未取得机动车驾驶证驾驶机动车的，除处二百元以上二千元以下罚款外，还可以并处什么处罚？",
+        "options": [
+          "吊销行驶证",
+          "扣留机动车号牌",
+          "强制报废车辆",
+          "十五日以下拘留"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "《道路交通安全法》第九十九条规定，未取得机动车驾驶证、机动车驾驶证被吊销或者被暂扣期间驾驶机动车的，处二百元以上二千元以下罚款，可以并处十五日以下拘留。",
+        "tags": [
+          "无证驾驶"
+        ],
+        "citation": "《道路交通安全法》第九十九条",
+        "knowledgePointId": "km1-c1-kp02",
+        "knowledgePoint": "无证驾驶",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0004",
+        "type": "single",
+        "stem": "饮酒后驾驶机动车的，处暂扣机动车驾驶证多长时间？",
+        "options": [
+          "六个月",
+          "十二个月",
+          "一个月",
+          "三个月"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "《道路交通安全法》第九十一条规定，饮酒后驾驶机动车的，处暂扣六个月机动车驾驶证，并处一千元以上二千元以下罚款。若醉酒驾驶，则吊销驾驶证并依法追究刑事责任。",
+        "tags": [
+          "酒后驾驶"
+        ],
+        "citation": "《道路交通安全法》第九十一条",
+        "knowledgePointId": "km1-c1-kp03",
+        "knowledgePoint": "酒后驾驶",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0005",
+        "type": "single",
+        "stem": "醉酒驾驶机动车的，吊销机动车驾驶证后多长时间内不得重新取得？",
+        "options": [
+          "三年",
+          "五年",
+          "十年",
+          "二年"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "醉酒驾驶机动车的，由公安机关交通管理部门约束至酒醒，吊销机动车驾驶证，依法追究刑事责任，并且五年内不得重新取得机动车驾驶证。醉酒驾驶营运机动车的为十年。",
+        "tags": [
+          "酒后驾驶"
+        ],
+        "citation": "《道路交通安全法》第九十一条",
+        "knowledgePointId": "km1-c1-kp03",
+        "knowledgePoint": "酒后驾驶",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0006",
+        "type": "single",
+        "stem": "造成交通事故后逃逸构成犯罪的，多长时间内不得重新取得机动车驾驶证？",
+        "options": [
+          "十年",
+          "二十年",
+          "终生不得重新取得",
+          "五年"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "《道路交通安全法》第一百零一条规定，造成交通事故后逃逸构成犯罪的，依法追究刑事责任，由公安机关交通管理部门吊销机动车驾驶证，且终生不得重新取得机动车驾驶证。",
+        "tags": [
+          "事故处理"
+        ],
+        "citation": "《道路交通安全法》第一百零一条",
+        "knowledgePointId": "km1-c1-kp04",
+        "knowledgePoint": "事故处理",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0007",
+        "type": "single",
+        "stem": "驾驶机动车超过规定时速百分之五十以上的，除罚款外还可以并处什么处罚？",
+        "options": [
+          "扣留机动车",
+          "责令停驶三个月",
+          "强制参加学习",
+          "吊销机动车驾驶证"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "《道路交通安全法》第九十九条规定，机动车行驶超过规定时速百分之五十的，处二百元以上二千元以下罚款，可以并处吊销机动车驾驶证。车速越高，制动距离越长，危险性越大。",
+        "tags": [
+          "超速行驶"
+        ],
+        "citation": "《道路交通安全法》第九十九条",
+        "knowledgePointId": "km1-c1-kp05",
+        "knowledgePoint": "超速行驶",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0008",
+        "type": "single",
+        "stem": "在高速公路上行驶，机动车最低时速不得低于多少？",
+        "options": [
+          "每小时60公里",
+          "每小时70公里",
+          "每小时40公里",
+          "每小时50公里"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "《道路交通安全法实施条例》第七十八条规定，高速公路应当标明车道的行驶速度，最高车速不得超过每小时120公里，最低车速不得低于每小时60公里。",
+        "tags": [
+          "高速公路"
+        ],
+        "citation": "《道路交通安全法实施条例》第七十八条",
+        "knowledgePointId": "km1-c1-kp06",
+        "knowledgePoint": "高速公路",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0009",
+        "type": "single",
+        "stem": "在高速公路上行驶，机动车最高时速不得超过多少？",
+        "options": [
+          "每小时110公里",
+          "每小时120公里",
+          "每小时130公里",
+          "每小时100公里"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "高速公路最高车速不得超过每小时120公里。超过该速度行驶属于超速违法行为，而且轮胎和制动系统负荷急剧增加，发生爆胎、失控的风险显著上升。",
+        "tags": [
+          "高速公路"
+        ],
+        "citation": "《道路交通安全法实施条例》第七十八条",
+        "knowledgePointId": "km1-c1-kp06",
+        "knowledgePoint": "高速公路",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0010",
+        "type": "judge",
+        "stem": "在高速公路上行驶，同方向有三条车道时，最左侧车道的最低时速为每小时100公里。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "同方向有三条以上车道的高速公路，最左侧车道最低时速为每小时110公里，中间车道为每小时90公里。最左侧车道主要供超车使用，车速明显偏低的车辆应在右侧车道行驶。",
+        "tags": [
+          "高速公路"
+        ],
+        "citation": "《道路交通安全法实施条例》第七十八条",
+        "knowledgePointId": "km1-c1-kp06",
+        "knowledgePoint": "高速公路",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0011",
+        "type": "single",
+        "stem": "机动车在高速公路上发生故障，应当在故障车来车方向多远处设置警告标志？",
+        "options": [
+          "200米以外",
+          "50米以外",
+          "100米以外",
+          "150米以外"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "《道路交通安全法》第六十八条规定，机动车在高速公路上发生故障时，应当按照规定开启危险报警闪光灯，并在故障车来车方向一百五十米以外设置警告标志，车上人员迅速转移到安全地带。",
+        "tags": [
+          "故障处置"
+        ],
+        "citation": "《道路交通安全法》第六十八条",
+        "knowledgePointId": "km1-c1-kp07",
+        "knowledgePoint": "故障处置",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0012",
+        "type": "single",
+        "stem": "机动车在普通道路上发生故障难以移动时，警告标志应当设置在来车方向多远处？",
+        "options": [
+          "50米至100米",
+          "150米以外",
+          "10米至20米",
+          "20米至30米"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "在普通道路上发生故障需要停车排除时，应当开启危险报警闪光灯，并在来车方向五十米至一百米处设置警告标志；夜间还应当同时开启示廓灯和后位灯。",
+        "tags": [
+          "故障处置"
+        ],
+        "citation": "《道路交通安全法实施条例》第六十条",
+        "knowledgePointId": "km1-c1-kp07",
+        "knowledgePoint": "故障处置",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0013",
+        "type": "single",
+        "stem": "机动车在高速公路上发生故障停车后，车上人员应当怎么做？",
+        "options": [
+          "站在车后方指挥交通",
+          "迅速转移到右侧路肩或应急车道内并报警",
+          "围在车旁检查故障原因",
+          "留在车内等待救援"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "高速公路车流速度快，故障车极易被追尾。车上人员应迅速转移到右侧路肩或应急车道等安全地带，并及时报警，不得在行车道内停留或检修车辆，以免发生二次事故。",
+        "tags": [
+          "故障处置"
+        ],
+        "citation": "《道路交通安全法》第六十八条",
+        "knowledgePointId": "km1-c1-kp07",
+        "knowledgePoint": "故障处置",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0014",
+        "type": "judge",
+        "stem": "机动车在高速公路上发生故障时，可以安排乘客站在车后指挥其他车辆绕行。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "高速公路禁止行人在车道内活动。故障停车后应立即开启危险报警闪光灯、在来车方向一百五十米以外设置警告标志，人员迅速转移到护栏外等安全地带并及时报警，不得站在车后指挥交通。",
+        "tags": [
+          "故障处置"
+        ],
+        "citation": "《道路交通安全法》第六十八条",
+        "knowledgePointId": "km1-c1-kp07",
+        "knowledgePoint": "故障处置",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0015",
+        "type": "single",
+        "stem": "交叉路口、铁路道口、急弯路等地点及其多少米以内的路段不得停车？",
+        "options": [
+          "100米",
+          "20米",
+          "30米",
+          "50米"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "《道路交通安全法实施条例》第六十三条规定，交叉路口、铁路道口、急弯路、宽度不足四米的窄路、桥梁、陡坡、隧道以及距离上述地点五十米以内的路段，不得停车。",
+        "tags": [
+          "停车规定"
+        ],
+        "citation": "《道路交通安全法实施条例》第六十三条",
+        "knowledgePointId": "km1-c1-kp08",
+        "knowledgePoint": "停车规定",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0016",
+        "type": "single",
+        "stem": "距离公共汽车站、急救站、加油站、消防栓多少米以内的路段，除使用设施的车辆外不得停车？",
+        "options": [
+          "30米",
+          "50米",
+          "10米",
+          "20米"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "公共汽车站、急救站、加油站、消防栓或者消防队门前以及距离上述地点三十米以内的路段，除使用上述设施的车辆外不得停车，以保障公共设施正常使用和应急通道畅通。",
+        "tags": [
+          "停车规定"
+        ],
+        "citation": "《道路交通安全法实施条例》第六十三条",
+        "knowledgePointId": "km1-c1-kp08",
+        "knowledgePoint": "停车规定",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0017",
+        "type": "judge",
+        "stem": "机动车行经人行横道时，只要该处没有交通信号灯控制，就可以不减速通过。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "《道路交通安全法》第四十七条规定，机动车行经人行横道时应当减速行驶；遇行人正在通过人行横道时，应当停车让行。该义务不以是否设置交通信号灯为前提。",
+        "tags": [
+          "让行规则"
+        ],
+        "citation": "《道路交通安全法》第四十七条",
+        "knowledgePointId": "km1-c1-kp09",
+        "knowledgePoint": "让行规则",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0018",
+        "type": "single",
+        "stem": "机动车通过没有交通信号灯控制也没有交警指挥的交叉路口，应当让哪一方来车先行？",
+        "options": [
+          "车身较长的一方",
+          "左方道路的来车",
+          "右方道路的来车",
+          "车速较快的一方"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "在无信号灯、无交警指挥的交叉路口，应当让右方道路的来车先行。右方来车距离驾驶人视线和判断更近，让右方先行可以减少路口内交叉冲突，降低碰撞风险。",
+        "tags": [
+          "让行规则"
+        ],
+        "citation": "《道路交通安全法实施条例》第五十二条",
+        "knowledgePointId": "km1-c1-kp09",
+        "knowledgePoint": "让行规则",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0019",
+        "type": "judge",
+        "stem": "在没有方向指示信号灯的路口，转弯的机动车应当让直行的车辆先行。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "转弯车辆行驶轨迹变化大、速度较低，直行车辆具有优先通行权。因此转弯的机动车应当让直行的车辆和行人先行，这是路口通行的基本让行原则。",
+        "tags": [
+          "让行规则"
+        ],
+        "citation": "《道路交通安全法实施条例》第五十一条",
+        "knowledgePointId": "km1-c1-kp09",
+        "knowledgePoint": "让行规则",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0020",
+        "type": "single",
+        "stem": "相对方向行驶的车辆在路口相遇，右转弯的机动车应当让哪种车辆先行？",
+        "options": [
+          "左转弯车辆",
+          "同方向直行车辆",
+          "后方驶来的车辆",
+          "对向右转弯车辆"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "相对方向行驶的右转弯机动车应当让左转弯车辆先行。右转弯车辆转弯半径小、视野相对较好，让左转弯车辆先通过可以减少路口内的交叉冲突。",
+        "tags": [
+          "让行规则"
+        ],
+        "citation": "《道路交通安全法实施条例》第五十二条",
+        "knowledgePointId": "km1-c1-kp09",
+        "knowledgePoint": "让行规则",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0021",
+        "type": "single",
+        "stem": "准备进入环形路口的机动车，应当让哪一方先行？",
+        "options": [
+          "后方驶来的车辆",
+          "已在路口内行驶的机动车",
+          "准备同时进入路口的机动车",
+          "右侧并行的车辆"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "环形路口的通行原则是先出后进、环内优先。准备进入环形路口的机动车应当让已在路口内行驶的机动车先行，避免在环道内强行插入造成剐蹭或拥堵。",
+        "tags": [
+          "让行规则"
+        ],
+        "citation": "《道路交通安全法实施条例》第五十一条",
+        "knowledgePointId": "km1-c1-kp09",
+        "knowledgePoint": "让行规则",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0022",
+        "type": "judge",
+        "stem": "在狭窄的坡路会车，下坡车应当让上坡车先行。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "上坡起步困难，被迫停车后再起步容易溜车。因此在狭窄坡路会车时，下坡车应让上坡车先行；但下坡车已行至中途而上坡车尚未上坡的，应当由上坡车让下坡车先行。",
+        "tags": [
+          "会车规则"
+        ],
+        "citation": "《道路交通安全法实施条例》第四十八条",
+        "knowledgePointId": "km1-c1-kp10",
+        "knowledgePoint": "会车规则",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0023",
+        "type": "single",
+        "stem": "驾驶机动车超车时，应当从前车的哪一侧超越？",
+        "options": [
+          "右侧",
+          "任意一侧",
+          "车流较少的一侧",
+          "左侧"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "我国实行右侧通行，前车驾驶人对左侧后方的观察习惯更符合预判。因此超车应当从前车左侧超越，并在确认安全、开启左转向灯后驶入左侧车道完成超越。",
+        "tags": [
+          "超车规则"
+        ],
+        "citation": "《道路交通安全法实施条例》第四十七条",
+        "knowledgePointId": "km1-c1-kp11",
+        "knowledgePoint": "超车规则",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0024",
+        "type": "judge",
+        "stem": "前车正在左转弯、掉头或者超车时，后车可以从右侧超越。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "前车正在左转弯、掉头、超车时不得超车，也不得从右侧超车。此时前车行驶轨迹不确定，而右侧往往是非机动车道或路肩，强行超越极易发生碰撞事故。",
+        "tags": [
+          "超车规则"
+        ],
+        "citation": "《道路交通安全法实施条例》第四十七条",
+        "knowledgePointId": "km1-c1-kp11",
+        "knowledgePoint": "超车规则",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0025",
+        "type": "single",
+        "stem": "下列哪个地点禁止机动车掉头？",
+        "options": [
+          "设有掉头标志的路口",
+          "铁路道口",
+          "车流较小的路段",
+          "中心线为虚线的路段"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "铁路道口、人行横道、桥梁、急弯路、陡坡、隧道等路段禁止掉头。这些地点视线受限或路面条件特殊，掉头会长时间横跨车道，极易与列车或其他车辆发生严重碰撞。",
+        "tags": [
+          "掉头规则"
+        ],
+        "citation": "《道路交通安全法实施条例》第四十九条",
+        "knowledgePointId": "km1-c1-kp12",
+        "knowledgePoint": "掉头规则",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0026",
+        "type": "single",
+        "stem": "机动车在高速公路上行驶，下列哪种行为是被禁止的？",
+        "options": [
+          "提前开启转向灯驶离",
+          "以每小时80公里的速度行驶",
+          "在应急车道内行驶",
+          "与前车保持100米距离"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "高速公路应急车道是救援通道，仅供故障车停靠和救援车辆通行。非紧急情况下在应急车道行驶或停车属于严重违法行为，会阻碍救护、消防等车辆快速通行。",
+        "tags": [
+          "高速公路"
+        ],
+        "citation": "《道路交通安全法实施条例》第八十二条",
+        "knowledgePointId": "km1-c1-kp06",
+        "knowledgePoint": "高速公路",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0027",
+        "type": "judge",
+        "stem": "在高速公路上可以在匝道、加速车道或者减速车道上超车。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "匝道、加速车道和减速车道用于车辆汇入或驶离主路，车速变化剧烈且空间狭窄。在这些路段超车会打乱车流，极易与正常汇入的车辆发生碰撞，因此被明确禁止。",
+        "tags": [
+          "高速公路"
+        ],
+        "citation": "《道路交通安全法实施条例》第八十二条",
+        "knowledgePointId": "km1-c1-kp06",
+        "knowledgePoint": "高速公路",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0028",
+        "type": "single",
+        "stem": "连续驾驶机动车超过四小时的，停车休息时间不得少于多少分钟？",
+        "options": [
+          "20分钟",
+          "30分钟",
+          "10分钟",
+          "15分钟"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "连续驾驶超过四小时应当停车休息，休息时间不少于二十分钟。长时间驾驶会使注意力下降、反应迟钝，及时休息可以显著降低因疲劳引发的交通事故。",
+        "tags": [
+          "疲劳驾驶"
+        ],
+        "citation": "《道路交通安全法实施条例》第六十二条",
+        "knowledgePointId": "km1-c1-kp13",
+        "knowledgePoint": "疲劳驾驶",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0029",
+        "type": "judge",
+        "stem": "连续驾驶机动车超过四小时未停车休息的，属于疲劳驾驶违法行为。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "法规明确规定连续驾驶机动车超过四小时应当停车休息，休息时间不少于二十分钟。未按规定休息仍继续驾驶即构成疲劳驾驶，属于交通违法行为，应依法接受处罚。",
+        "tags": [
+          "疲劳驾驶"
+        ],
+        "citation": "《道路交通安全法实施条例》第六十二条",
+        "knowledgePointId": "km1-c1-kp13",
+        "knowledgePoint": "疲劳驾驶",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0030",
+        "type": "single",
+        "stem": "发生交通事故造成人身伤亡的，驾驶人首先应当做什么？",
+        "options": [
+          "拍照后驶离现场",
+          "原地等待保险公司到场",
+          "立即抢救受伤人员并报警",
+          "与对方协商赔偿金额"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "《道路交通安全法》第七十条规定，造成人身伤亡的，驾驶人应当立即抢救受伤人员，并迅速报告执勤交警或者公安机关交通管理部门。抢救生命优先于协商赔偿和保留现场。",
+        "tags": [
+          "事故处理"
+        ],
+        "citation": "《道路交通安全法》第七十条",
+        "knowledgePointId": "km1-c1-kp04",
+        "knowledgePoint": "事故处理",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0031",
+        "type": "single",
+        "stem": "仅造成轻微财产损失且基本事实清楚的交通事故，当事人应当怎么处理？",
+        "options": [
+          "原地等待交警到场",
+          "保持现场直至保险公司拍照",
+          "将车辆推至路中央等待",
+          "先撤离现场再协商处理"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "对仅造成轻微财产损失且基本事实清楚的事故，当事人应当先撤离现场再协商处理，避免长时间占用道路引发拥堵和二次事故；有争议或有人受伤时则须保护现场并报警。",
+        "tags": [
+          "事故处理"
+        ],
+        "citation": "《道路交通安全法》第七十条",
+        "knowledgePointId": "km1-c1-kp04",
+        "knowledgePoint": "事故处理",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0032",
+        "type": "judge",
+        "stem": "发生交通事故后逃逸，尚不构成犯罪的，可以处二百元以上二千元以下罚款。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "《道路交通安全法》第九十九条规定，造成交通事故后逃逸尚不构成犯罪的，处二百元以上二千元以下罚款，可以并处十五日以下拘留，并由公安机关交通管理部门吊销机动车驾驶证。",
+        "tags": [
+          "事故处理"
+        ],
+        "citation": "《道路交通安全法》第九十九条",
+        "knowledgePointId": "km1-c1-kp04",
+        "knowledgePoint": "事故处理",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0033",
+        "type": "single",
+        "stem": "机动车第三者责任强制保险（交强险）的性质是什么？",
+        "options": [
+          "自愿购买的商业保险",
+          "国家强制投保的法定保险",
+          "仅营运车辆需要投保",
+          "由车主自行决定是否投保"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "交强险是国家法律规定的强制保险制度，上道路行驶的机动车必须投保。其目的是保障交通事故受害人能够及时获得基本赔偿，具有法定性和公益性。",
+        "tags": [
+          "保险"
+        ],
+        "citation": "《机动车交通事故责任强制保险条例》",
+        "knowledgePointId": "km1-c1-kp14",
+        "knowledgePoint": "保险",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0034",
+        "type": "single",
+        "stem": "上道路行驶的机动车未按规定投保交强险的，除扣留车辆外还应当如何处罚？",
+        "options": [
+          "仅给予口头警告",
+          "处保险费一倍的罚款",
+          "处保险费两倍的罚款",
+          "处五百元罚款"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "未按规定投保交强险的，公安机关交通管理部门扣留车辆至依照规定投保后，并处依照规定投保最低责任限额应缴纳的保险费的二倍罚款，以督促车主履行法定投保义务。",
+        "tags": [
+          "保险"
+        ],
+        "citation": "《机动车交通事故责任强制保险条例》第三十九条",
+        "knowledgePointId": "km1-c1-kp14",
+        "knowledgePoint": "保险",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0035",
+        "type": "judge",
+        "stem": "机动车只要外观完好，就可以不参加定期安全技术检验继续上道路行驶。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "《道路交通安全法》第十三条规定，登记后上道路行驶的机动车应当依照法律、行政法规规定，根据车辆用途、载客载货数量、使用年限等不同情况定期进行安全技术检验。",
+        "tags": [
+          "车辆检验"
+        ],
+        "citation": "《道路交通安全法》第十三条",
+        "knowledgePointId": "km1-c1-kp15",
+        "knowledgePoint": "车辆检验",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0036",
+        "type": "single",
+        "stem": "校车在道路上停靠上下学生，同方向只有一条机动车道时，后方车辆应当怎么做？",
+        "options": [
+          "停车等待，不得超越",
+          "从左侧借道超越",
+          "从右侧路肩超越",
+          "鸣喇叭催促学生"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "《校车安全管理条例》规定，校车在同方向只有一条机动车道的道路上停靠上下学生时，后方车辆应当停车等待，不得超越，以防学生横穿道路时被后方来车碰撞。",
+        "tags": [
+          "校车让行"
+        ],
+        "citation": "《校车安全管理条例》第三十五条",
+        "knowledgePointId": "km1-c1-kp16",
+        "knowledgePoint": "校车让行",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0037",
+        "type": "judge",
+        "stem": "遇执行紧急任务的警车、消防车、救护车时，其他车辆和行人应当让行。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "《道路交通安全法》第五十三条规定，警车、消防车、救护车、工程救险车执行紧急任务时，其他车辆和行人应当让行。让行可为其争取宝贵时间，不得抢行、穿插或者尾随。",
+        "tags": [
+          "特种车辆"
+        ],
+        "citation": "《道路交通安全法》第五十三条",
+        "knowledgePointId": "km1-c1-kp17",
+        "knowledgePoint": "特种车辆",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0038",
+        "type": "single",
+        "stem": "警车、消防车、救护车非执行紧急任务时，应当如何通行？",
+        "options": [
+          "可以占用应急车道",
+          "仍然享有优先通行权",
+          "不得使用警报器和标志灯具，不享有优先通行权",
+          "可以不受信号灯限制"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "特种车辆的优先通行权以正在执行紧急任务为前提。非执行紧急任务时，不得使用警报器、标志灯具，不享有道路优先通行权，须与普通车辆一样遵守交通信号。",
+        "tags": [
+          "特种车辆"
+        ],
+        "citation": "《道路交通安全法》第五十三条",
+        "knowledgePointId": "km1-c1-kp17",
+        "knowledgePoint": "特种车辆",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0039",
+        "type": "judge",
+        "stem": "驾驶机动车时拨打、接听手持电话属于妨碍安全驾驶的违法行为。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "《道路交通安全法实施条例》第六十二条规定，驾驶机动车不得有拨打接听手持电话、观看电视等妨碍安全驾驶的行为。接打电话会分散注意力，明显延长驾驶人的反应时间。",
+        "tags": [
+          "驾驶行为"
+        ],
+        "citation": "《道路交通安全法实施条例》第六十二条",
+        "knowledgePointId": "km1-c1-kp18",
+        "knowledgePoint": "驾驶行为",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0040",
+        "type": "single",
+        "stem": "服用国家管制的精神药品或者麻醉药品后，能否驾驶机动车？",
+        "options": [
+          "不得驾驶机动车",
+          "可以，须有人陪同",
+          "可以，只要不影响操作",
+          "可以，但须减速慢行"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "《道路交通安全法》第二十二条规定，饮酒、服用国家管制的精神药品或者麻醉药品，或者患有妨碍安全驾驶机动车的疾病，或者过度疲劳影响安全驾驶的，不得驾驶机动车。",
+        "tags": [
+          "驾驶行为"
+        ],
+        "citation": "《道路交通安全法》第二十二条",
+        "knowledgePointId": "km1-c1-kp18",
+        "knowledgePoint": "驾驶行为",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0041",
+        "type": "single",
+        "stem": "驾驶人患有妨碍安全驾驶机动车的疾病时，应当如何处理？",
+        "options": [
+          "只在白天短距离驾驶",
+          "不得驾驶机动车",
+          "减速慢行即可",
+          "由他人坐在副驾驶监督"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "驾驶机动车需要良好的身体条件和反应能力。患有妨碍安全驾驶的疾病时，驾驶人可能突然失去对车辆的控制，因此法律明确规定不得驾驶机动车，应及时就医并暂停驾驶。",
+        "tags": [
+          "驾驶行为"
+        ],
+        "citation": "《道路交通安全法》第二十二条",
+        "knowledgePointId": "km1-c1-kp18",
+        "knowledgePoint": "驾驶行为",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0042",
+        "type": "judge",
+        "stem": "车门、车厢没有关好时，只要低速行驶就不会有危险，可以继续行驶。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "车门、车厢未关好时行车，乘客可能被甩出车外，货物也可能散落引发事故。法规明确要求车门、车厢关好后方可行车，起步前应检查并提醒乘车人系好安全带。",
+        "tags": [
+          "驾驶行为"
+        ],
+        "citation": "《道路交通安全法实施条例》第六十二条",
+        "knowledgePointId": "km1-c1-kp18",
+        "knowledgePoint": "驾驶行为",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0043",
+        "type": "single",
+        "stem": "驾驶机动车下陡坡时，下列做法正确的是？",
+        "options": [
+          "关闭发动机后踩离合滑行",
+          "熄火滑行以节省燃油",
+          "空挡滑行",
+          "挂低速挡并利用发动机制动"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "下陡坡熄火或空挡滑行会失去发动机制动，长时间依靠行车制动容易导致制动器过热失效。应当挂入低速挡，利用发动机制动配合间歇制动控制车速。",
+        "tags": [
+          "安全操作"
+        ],
+        "citation": "《道路交通安全法实施条例》第六十二条",
+        "knowledgePointId": "km1-c1-kp19",
+        "knowledgePoint": "安全操作",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0044",
+        "type": "judge",
+        "stem": "驾驶摩托车上道路行驶时，驾驶人和乘坐人员都应当戴安全头盔。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "《道路交通安全法》第五十一条规定，摩托车驾驶人及乘坐人员应当按规定戴安全头盔。头盔能显著减轻事故中头部受伤的严重程度，是摩托车驾乘人员最重要的防护装备。",
+        "tags": [
+          "安全装备"
+        ],
+        "citation": "《道路交通安全法》第五十一条",
+        "knowledgePointId": "km1-c1-kp20",
+        "knowledgePoint": "安全装备",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0045",
+        "type": "single",
+        "stem": "机动车载物行驶时，下列要求正确的是？",
+        "options": [
+          "可以适当遗洒少量沙石",
+          "不得遗洒、飘散载运物",
+          "只要捆扎牢固就可以超载",
+          "夜间可以不受载物规定限制"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "《道路交通安全法》第四十八条规定，机动车载物应当符合核定的载质量，不得超载，不得遗洒、飘散载运物。散落物会砸伤后车、遮挡视线，甚至引发连环事故。",
+        "tags": [
+          "载物载人"
+        ],
+        "citation": "《道路交通安全法》第四十八条",
+        "knowledgePointId": "km1-c1-kp21",
+        "knowledgePoint": "载物载人",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0046",
+        "type": "single",
+        "stem": "摩托车后座不得乘坐未满多少周岁的未成年人？",
+        "options": [
+          "16周岁",
+          "10周岁",
+          "12周岁",
+          "14周岁"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "《道路交通安全法实施条例》第五十五条规定，摩托车后座不得乘坐未满十二周岁的未成年人，轻便摩托车不得载人。未成年人身高和力量不足，难以在颠簸中保持稳定。",
+        "tags": [
+          "载物载人"
+        ],
+        "citation": "《道路交通安全法实施条例》第五十五条",
+        "knowledgePointId": "km1-c1-kp21",
+        "knowledgePoint": "载物载人",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0047",
+        "type": "judge",
+        "stem": "机动车载人超过核定人数但未超过百分之十的，不属于违法行为。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "机动车载人不得超过核定人数，只要超过核定人数即属于违法行为，不存在百分之十的免责空间。超员会改变车辆重心、延长制动距离，乘客也缺少安全带的保护。",
+        "tags": [
+          "载物载人"
+        ],
+        "citation": "《道路交通安全法》第四十九条",
+        "knowledgePointId": "km1-c1-kp21",
+        "knowledgePoint": "载物载人",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0048",
+        "type": "single",
+        "stem": "机动车行经没有交通信号的道路时，遇行人横过道路，应当怎么做？",
+        "options": [
+          "主动避让",
+          "保持原速直行",
+          "鸣喇叭示意行人快走",
+          "加速从行人前方通过"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "《道路交通安全法》第四十七条规定，机动车行经没有交通信号的道路时，遇行人横过道路，应当避让。行人是道路交通中的弱势群体，主动避让可以有效减少伤亡事故。",
+        "tags": [
+          "让行规则"
+        ],
+        "citation": "《道路交通安全法》第四十七条",
+        "knowledgePointId": "km1-c1-kp09",
+        "knowledgePoint": "让行规则",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0049",
+        "type": "judge",
+        "stem": "学龄前儿童在道路上通行，应当由其监护人、监护人委托的人或者对其负有管理、保护职责的人带领。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "学龄前儿童认知能力和避险能力不足，独自在道路上通行十分危险。法规要求其出行须由监护人、受委托的人或者负有管理保护职责的人带领，避免其突然跑入车道。",
+        "tags": [
+          "行人通行"
+        ],
+        "citation": "《道路交通安全法》第六十四条",
+        "knowledgePointId": "km1-c1-kp22",
+        "knowledgePoint": "行人通行",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0050",
+        "type": "single",
+        "stem": "高速公路发生故障后，警告标志与危险报警闪光灯的主要作用是什么？",
+        "options": [
+          "便于保险公司定损",
+          "表示车辆已被依法扣留",
+          "提醒后车提前发现并减速避让",
+          "装饰车辆外观"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "危险报警闪光灯和警告标志的功能是向后方来车发出远距离警示，使后车提前发现前方障碍并有足够距离减速、变道。设置距离不足是高速公路二次事故的常见原因。",
+        "tags": [
+          "故障处置"
+        ],
+        "citation": "《道路交通安全法》第六十八条",
+        "knowledgePointId": "km1-c1-kp07",
+        "knowledgePoint": "故障处置",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0051",
+        "type": "single",
+        "stem": "在高速公路上行驶，车速超过每小时100公里时，应当与同车道前车保持多少距离以上？",
+        "options": [
+          "150米",
+          "50米",
+          "80米",
+          "100米"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "《道路交通安全法实施条例》第八十条规定，车速超过每小时100公里时，应当与同车道前车保持100米以上距离；车速低于每小时100公里时，距离可以适当缩短，但不得少于50米。",
+        "tags": [
+          "高速公路"
+        ],
+        "citation": "《道路交通安全法实施条例》第八十条",
+        "knowledgePointId": "km1-c1-kp06",
+        "knowledgePoint": "高速公路",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0052",
+        "type": "judge",
+        "stem": "在高速公路上行车，车速低于每小时100公里时，与同车道前车的距离可以少于50米。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "车速低于每小时100公里时，与前车距离虽可适当缩短，但最少不得少于五十米。车距过近时前车紧急制动，后车几乎没有反应和制动空间，极易发生追尾事故。",
+        "tags": [
+          "高速公路"
+        ],
+        "citation": "《道路交通安全法实施条例》第八十条",
+        "knowledgePointId": "km1-c1-kp06",
+        "knowledgePoint": "高速公路",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0053",
+        "type": "single",
+        "stem": "驶离高速公路时，应当如何操作？",
+        "options": [
+          "在应急车道内减速",
+          "提前开启右转向灯并进入减速车道后减速",
+          "在主车道内直接急减速驶出",
+          "驶过出口后倒车返回"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "驶离高速公路应当提前开启右转向灯，进入减速车道后再逐步降低车速。在主车道内急减速会影响后车正常行驶，驶过出口后倒车、逆行则属于严重违法行为。",
+        "tags": [
+          "高速公路"
+        ],
+        "citation": "《道路交通安全法实施条例》第八十二条",
+        "knowledgePointId": "km1-c1-kp06",
+        "knowledgePoint": "高速公路",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0054",
+        "type": "judge",
+        "stem": "在高速公路上错过出口后，可以短距离倒车返回出口。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "高速公路禁止倒车、逆行、穿越中央分隔带掉头。错过出口应当继续行驶至下一出口驶出后再折返，倒车时后车速度极快，往往来不及避让，后果十分严重。",
+        "tags": [
+          "高速公路"
+        ],
+        "citation": "《道路交通安全法实施条例》第八十二条",
+        "knowledgePointId": "km1-c1-kp06",
+        "knowledgePoint": "高速公路",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0055",
+        "type": "single",
+        "stem": "机动车在道路上临时停车，正确的做法是？",
+        "options": [
+          "可以停放在人行横道上",
+          "在路口内随意停放",
+          "在行车道上开启危险报警闪光灯停放",
+          "紧靠道路右侧，不得妨碍其他车辆和行人通行"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "临时停车应当紧靠道路右侧，车身不得逆向或者斜停，并不得妨碍其他车辆和行人通行。在路口、人行横道、网状线区域停车会阻断交通流，属于违法停车。",
+        "tags": [
+          "停车规定"
+        ],
+        "citation": "《道路交通安全法》第五十六条",
+        "knowledgePointId": "km1-c1-kp08",
+        "knowledgePoint": "停车规定",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0056",
+        "type": "judge",
+        "stem": "机动车可以在人行横道、网状线区域内临时停车等候信号灯。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "人行横道和网状线区域禁止停车。路口遇前方拥堵时，应依次排队等候在路口以外，不得进入路口或者停在人行横道、网状线内，以免阻塞行人和横向车流。",
+        "tags": [
+          "停车规定"
+        ],
+        "citation": "《道路交通安全法实施条例》第五十三条",
+        "knowledgePointId": "km1-c1-kp08",
+        "knowledgePoint": "停车规定",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0057",
+        "type": "single",
+        "stem": "驾驶机动车违反道路通行规定，情节轻微且未影响道路通行的，交通警察可以如何处理？",
+        "options": [
+          "吊销机动车行驶证",
+          "指出违法行为，给予口头警告后放行",
+          "一律处十五日拘留",
+          "强制报废机动车"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "对情节轻微、未影响道路通行的违法行为，交通警察可以指出违法行为，给予口头警告后放行。处罚应当与违法行为的情节和危害程度相适应，体现教育与处罚相结合。",
+        "tags": [
+          "处罚规定"
+        ],
+        "citation": "《道路交通安全法》第八十七条",
+        "knowledgePointId": "km1-c1-kp23",
+        "knowledgePoint": "处罚规定",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0058",
+        "type": "single",
+        "stem": "当事人对交通违法行为的行政处罚决定不服的，可以依法采取什么救济途径？",
+        "options": [
+          "私下找关系协调",
+          "拒不缴纳罚款",
+          "申请行政复议或者提起行政诉讼",
+          "拒绝签字即可撤销处罚"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "当事人对公安机关交通管理部门的行政处罚决定不服的，可以依法申请行政复议，或者向人民法院提起行政诉讼。这是法律赋予当事人的救济权利，复议期间处罚决定不停止执行。",
+        "tags": [
+          "处罚规定"
+        ],
+        "citation": "《行政复议法》",
+        "knowledgePointId": "km1-c1-kp23",
+        "knowledgePoint": "处罚规定",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0059",
+        "type": "judge",
+        "stem": "当事人对交通违法处罚决定不服的，可以依法申请行政复议。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "当事人对行政处罚决定不服，可以自收到决定书之日起六十日内申请行政复议，或者依法向人民法院提起行政诉讼。行政复议是维护当事人合法权益的重要途径。",
+        "tags": [
+          "处罚规定"
+        ],
+        "citation": "《行政复议法》",
+        "knowledgePointId": "km1-c1-kp23",
+        "knowledgePoint": "处罚规定",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0060",
+        "type": "single",
+        "stem": "驾驶机动车遇交通警察示意停车接受检查时，驾驶人应当怎么做？",
+        "options": [
+          "减速靠右停车并配合检查",
+          "加速驶离现场",
+          "锁闭车门拒不理会",
+          "只出示身份证件"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "《道路交通安全法》规定，驾驶人应当接受交通警察依法进行的检查。遇示意停车时应当减速靠右停车、开启危险报警闪光灯，出示驾驶证和行驶证并如实回答询问。",
+        "tags": [
+          "执法配合"
+        ],
+        "citation": "《道路交通安全法》第八十七条",
+        "knowledgePointId": "km1-c1-kp24",
+        "knowledgePoint": "执法配合",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0061",
+        "type": "judge",
+        "stem": "交通警察依法示意停车检查时，驾驶人拒不配合并驾车驶离，属于阻碍执行职务的违法行为。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "驾驶人有义务接受交通警察依法进行的检查。拒不配合、强行驶离属于阻碍国家机关工作人员依法执行职务，可以依法给予治安管理处罚，情节严重的还可能构成犯罪。",
+        "tags": [
+          "执法配合"
+        ],
+        "citation": "《治安管理处罚法》",
+        "knowledgePointId": "km1-c1-kp24",
+        "knowledgePoint": "执法配合",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0062",
+        "type": "single",
+        "stem": "在道路上发生交通事故，车辆可以移动但双方对事实有争议时，应当怎么办？",
+        "options": [
+          "强行要求对方当场赔钱",
+          "将对方车辆推离现场",
+          "保护现场并立即报警",
+          "直接撤离现场不再处理"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "对事实及成因有争议的事故，应当保护现场并及时报警，由交通警察勘查后认定责任。擅自撤离或者破坏现场会导致证据灭失，责任难以认定，也可能影响保险理赔。",
+        "tags": [
+          "事故处理"
+        ],
+        "citation": "《道路交通安全法》第七十条",
+        "knowledgePointId": "km1-c1-kp04",
+        "knowledgePoint": "事故处理",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0063",
+        "type": "judge",
+        "stem": "发生交通事故后，为逃避法律责任而离开现场，属于交通肇事逃逸。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "交通事故当事人为逃避法律追究而逃离事故现场，即构成交通肇事逃逸。逃逸使伤者失去及时救治的机会，法律对逃逸行为规定了吊销驾驶证、终生禁驾等严厉后果。",
+        "tags": [
+          "事故处理"
+        ],
+        "citation": "《道路交通安全法》第一百零一条",
+        "knowledgePointId": "km1-c1-kp04",
+        "knowledgePoint": "事故处理",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0064",
+        "type": "single",
+        "stem": "机动车所有权发生转移的，现机动车所有人应当自机动车交付之日起多长时间内申请转移登记？",
+        "options": [
+          "三十日",
+          "六十日",
+          "九十日",
+          "十五日"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "机动车所有权发生转移的，现机动车所有人应当自机动车交付之日起三十日内，向登记地车辆管理所申请转移登记，并交验机动车、提交相关证明和凭证。",
+        "tags": [
+          "登记管理"
+        ],
+        "citation": "《机动车登记规定》",
+        "knowledgePointId": "km1-c1-kp01",
+        "knowledgePoint": "登记管理",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0065",
+        "type": "judge",
+        "stem": "改变机动车车身颜色后，不需要向车辆管理所申请变更登记。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "改变车身颜色、更换发动机或者车身车架等，属于机动车登记事项变更，应当向车辆管理所申请变更登记。擅自改变外观且不办理登记，会影响车辆识别和定期检验。",
+        "tags": [
+          "登记管理"
+        ],
+        "citation": "《机动车登记规定》",
+        "knowledgePointId": "km1-c1-kp01",
+        "knowledgePoint": "登记管理",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0066",
+        "type": "single",
+        "stem": "已达到报废标准的机动车应当如何处理？",
+        "options": [
+          "继续低速行驶",
+          "转卖给他人使用",
+          "及时办理注销登记并交售报废机动车回收企业",
+          "改装后继续使用"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "达到报废标准的机动车不得上道路行驶，应当及时办理注销登记，并交售给报废机动车回收拆解企业。报废车制动、转向等性能严重下降，继续使用极易引发事故。",
+        "tags": [
+          "车辆报废"
+        ],
+        "citation": "《道路交通安全法》第十四条",
+        "knowledgePointId": "km1-c1-kp25",
+        "knowledgePoint": "车辆报废",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0067",
+        "type": "judge",
+        "stem": "驾驶已达到报废标准的机动车上道路行驶属于违法行为。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "《道路交通安全法》第十四条规定，国家实行机动车强制报废制度，达到报废标准的机动车不得上道路行驶。违者车辆将被收缴并强制报废，驾驶人还会被罚款并吊销驾驶证。",
+        "tags": [
+          "车辆报废"
+        ],
+        "citation": "《道路交通安全法》第十四条",
+        "knowledgePointId": "km1-c1-kp25",
+        "knowledgePoint": "车辆报废",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0068",
+        "type": "single",
+        "stem": "机动车在道路上发生故障需要停车排除时，应当首先开启什么灯光？",
+        "options": [
+          "危险报警闪光灯",
+          "远光灯",
+          "前雾灯",
+          "车内照明灯"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "车辆故障停车时应当首先开启危险报警闪光灯，提醒后方来车注意；夜间还应当开启示廓灯和后位灯，并按规定设置警告标志，人员撤离至安全地点。",
+        "tags": [
+          "故障处置"
+        ],
+        "citation": "《道路交通安全法》第五十二条",
+        "knowledgePointId": "km1-c1-kp07",
+        "knowledgePoint": "故障处置",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0069",
+        "type": "judge",
+        "stem": "机动车在夜间通过急弯、坡路时，应当交替使用远近光灯示意。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "夜间通过急弯、坡路、拱桥、人行横道或者没有交通信号灯控制的路口时，应当交替使用远近光灯示意，提醒对向来车和行人，弥补视线盲区带来的风险。",
+        "tags": [
+          "灯光使用"
+        ],
+        "citation": "《道路交通安全法实施条例》第五十九条",
+        "knowledgePointId": "km1-c1-kp26",
+        "knowledgePoint": "灯光使用",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0070",
+        "type": "single",
+        "stem": "夜间会车时，应当在距对向来车多少米以外改用近光灯？",
+        "options": [
+          "50米",
+          "100米",
+          "150米",
+          "200米"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "《道路交通安全法实施条例》第五十八条规定，夜间会车应当在距相对方向来车150米以外改用近光灯。远光灯会使对方驾驶人瞬间眩目，看不清路面情况。",
+        "tags": [
+          "灯光使用"
+        ],
+        "citation": "《道路交通安全法实施条例》第五十八条",
+        "knowledgePointId": "km1-c1-kp26",
+        "knowledgePoint": "灯光使用",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0321",
+        "type": "judge",
+        "stem": "机动车临时行驶车号牌可以长期替代正式号牌使用，只要车辆不办理登记。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "临时行驶车号牌只适用于登记前的临时通行需要，期限届满后必须依法办理正式登记，不能长期替代正式号牌。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "登记管理"
+        ],
+        "knowledgePointId": "km1-c1-kp01",
+        "knowledgePoint": "登记管理",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0322",
+        "type": "single",
+        "stem": "机动车尚未登记但需要临时上道路行驶时，应当取得什么？",
+        "options": [
+          "驾驶员自写的通行证明",
+          "临时通行牌证",
+          "车辆维修发票",
+          "保险公司口头承诺"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "尚未登记的机动车需要临时上路的，应当取得临时通行牌证，并按牌证载明的范围和期限行驶。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "临时通行"
+        ],
+        "knowledgePointId": "km1-c1-kp27",
+        "knowledgePoint": "临时通行",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0323",
+        "type": "judge",
+        "stem": "机动车所有人可以为了个性化，自行制作并使用与正式号牌相似的车辆号牌。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "机动车号牌由依法确定的机构监制，任何个人不得伪造、变造或自行制作。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "号牌管理"
+        ],
+        "knowledgePointId": "km1-c1-kp28",
+        "knowledgePoint": "号牌管理",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0324",
+        "type": "single",
+        "stem": "上道路行驶的机动车必须依法投保的强制保险是什么？",
+        "options": [
+          "机动车交通事故责任强制保险",
+          "车辆损失险",
+          "第三者责任险",
+          "车上人员责任险"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "机动车所有人或管理人应当投保机动车交通事故责任强制保险，这是上道路行驶的法定条件。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "强制保险"
+        ],
+        "knowledgePointId": "km1-c1-kp29",
+        "knowledgePoint": "强制保险",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0325",
+        "type": "judge",
+        "stem": "已经达到国家强制报废标准的机动车，只要还能正常启动，就仍可以短距离上道路行驶。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "达到强制报废标准的机动车不得上道路行驶，应依法办理注销登记和报废处置。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "报废管理"
+        ],
+        "knowledgePointId": "km1-c1-kp30",
+        "knowledgePoint": "报废管理",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0326",
+        "type": "single",
+        "stem": "机动车办理注册登记后，证明车辆所有权和登记信息的重要证件是什么？",
+        "options": [
+          "购车发票复印件",
+          "交强险保单",
+          "机动车登记证书",
+          "驾驶培训结业证"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "机动车登记证书记载车辆权属和登记事项，是办理转移、抵押等登记业务的重要凭证。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "登记管理"
+        ],
+        "knowledgePointId": "km1-c1-kp01",
+        "knowledgePoint": "登记管理",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0327",
+        "type": "judge",
+        "stem": "改变车身颜色不需要任何登记手续，只要不影响车辆使用即可。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "改变车身颜色属于需要申请变更登记的情形，应按规定办理手续，保持登记信息与实际车辆一致。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "变更登记"
+        ],
+        "knowledgePointId": "km1-c1-kp31",
+        "knowledgePoint": "变更登记",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0328",
+        "type": "single",
+        "stem": "机动车更换车身或者车架后，应当依法办理哪类登记？",
+        "options": [
+          "注销登记",
+          "变更登记",
+          "转移登记",
+          "抵押登记"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "更换车身或车架会改变登记车辆的重要识别信息，应当按规定申请变更登记。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "变更登记"
+        ],
+        "knowledgePointId": "km1-c1-kp31",
+        "knowledgePoint": "变更登记",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0329",
+        "type": "judge",
+        "stem": "机动车通过安全技术检验后，其制动、灯光和轮胎等安全装置可以不再保持合格状态。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "检验合格只代表检验时符合要求，驾驶人仍应保持车辆安全技术状况良好，不得驾驶安全设施不全的机动车。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "安全技术检验"
+        ],
+        "knowledgePointId": "km1-c1-kp32",
+        "knowledgePoint": "安全技术检验",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0330",
+        "type": "single",
+        "stem": "机动车上道路行驶前，驾驶人首先应确认车辆的哪项基本条件？",
+        "options": [
+          "安全技术状况符合要求",
+          "车内音乐已设置",
+          "手机导航已开启",
+          "后视镜颜色与车身一致"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "驾驶机动车前应检查制动、转向、轮胎和灯光等安全技术状况，确保车辆适合上路。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "出车前检查"
+        ],
+        "knowledgePointId": "km1-c1-kp33",
+        "knowledgePoint": "出车前检查",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0331",
+        "type": "judge",
+        "stem": "驾驶证被暂扣期间，只要行使路线较短，驾驶人仍可以驾驶机动车。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "驾驶证被暂扣期间不得驾驶机动车，短距离行驶同样属于违法驾驶。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "驾驶资格"
+        ],
+        "knowledgePointId": "km1-c1-kp34",
+        "knowledgePoint": "驾驶资格",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0332",
+        "type": "single",
+        "stem": "机动车所有人将车辆交给他人驾驶前，应确认对方具备什么条件？",
+        "options": [
+          "会使用导航",
+          "熟悉车辆颜色",
+          "依法取得相应驾驶资格",
+          "能独立加油"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "将机动车交给未取得驾驶证、驾驶证被吊销或暂扣的人驾驶属于违法行为。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "驾驶资格"
+        ],
+        "knowledgePointId": "km1-c1-kp34",
+        "knowledgePoint": "驾驶资格",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0333",
+        "type": "judge",
+        "stem": "在道路上学习驾驶，应使用教练车并在教练员随车指导下，按指定路线和时间进行。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "道路驾驶学习必须在符合规定的教练车上进行，并由教练员随车指导，不能私自使用普通车辆练车。",
+        "citation": "《中华人民共和国道路交通安全法实施条例》",
+        "tags": [
+          "学习驾驶"
+        ],
+        "knowledgePointId": "km1-c1-kp35",
+        "knowledgePoint": "学习驾驶",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0334",
+        "type": "single",
+        "stem": "初学驾驶人在道路上进行驾驶训练时，应使用什么车辆？",
+        "options": [
+          "任何私家车",
+          "符合规定的教练车",
+          "未投保的二手车",
+          "临时租赁的货运车辆"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "教练车配有副制动等安全装置，能够满足道路学习驾驶的安全要求。",
+        "citation": "《中华人民共和国道路交通安全法实施条例》",
+        "tags": [
+          "学习驾驶"
+        ],
+        "knowledgePointId": "km1-c1-kp35",
+        "knowledgePoint": "学习驾驶",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0335",
+        "type": "judge",
+        "stem": "任何单位或个人都不得拼装机动车，也不得擅自改变机动车已登记的结构和构造。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "拼装和擅自改变车辆结构会破坏安全性能，法律明确禁止。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "车辆改装"
+        ],
+        "knowledgePointId": "km1-c1-kp36",
+        "knowledgePoint": "车辆改装",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0336",
+        "type": "single",
+        "stem": "发现车辆制动系统被擅自改装后，正确的处理方式是什么？",
+        "options": [
+          "停止上路并恢复合法安全状态",
+          "降低车速继续使用",
+          "只在白天使用",
+          "让乘客帮忙观察"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "擅自改装制动系统会直接影响安全性能，恢复合法状态前不得上道路行驶。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "车辆改装"
+        ],
+        "knowledgePointId": "km1-c1-kp36",
+        "knowledgePoint": "车辆改装",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0337",
+        "type": "judge",
+        "stem": "机动车号牌被泥污遮挡一部分时，只要还能辨认其中一个数字，就可以继续行驶。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "号牌应保持清晰、完整，不得故意遮挡或污损；无法清晰识别时应及时清洁处理。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "号牌管理"
+        ],
+        "knowledgePointId": "km1-c1-kp28",
+        "knowledgePoint": "号牌管理",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0338",
+        "type": "single",
+        "stem": "驾驶机动车上道路行驶时，对车辆号牌的正确要求是什么？",
+        "options": [
+          "可临时贴在挡风玻璃内",
+          "污损后可自行重画",
+          "清晰、完整、不得遮挡",
+          "可加装装饰框遮住边角"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "号牌必须按规定安装并保持清晰完整，任何遮挡和污损都会影响识别和管理。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "号牌管理"
+        ],
+        "knowledgePointId": "km1-c1-kp28",
+        "knowledgePoint": "号牌管理",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0339",
+        "type": "judge",
+        "stem": "交通警察依法示意停车接受检查时，驾驶人应减速并按照指挥停车配合。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "驾驶人应服从交通警察的现场指挥，停车接受合法检查。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "交通管理"
+        ],
+        "knowledgePointId": "km1-c1-kp37",
+        "knowledgePoint": "交通管理",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0340",
+        "type": "single",
+        "stem": "遇交通警察依法示意停车检查时，驾驶人应当怎样做？",
+        "options": [
+          "加速驶离现场",
+          "按规定停车并配合检查",
+          "锁闭车门拒绝沟通",
+          "鸣喇叭要求放行"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "服从交通警察指挥是道路通行秩序的基本要求，拒绝检查还可能承担更重责任。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "交通管理"
+        ],
+        "knowledgePointId": "km1-c1-kp37",
+        "knowledgePoint": "交通管理",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0341",
+        "type": "judge",
+        "stem": "车辆在道路中央发生故障后，可以一直停在原位维修，无需考虑后方交通。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "车辆能够移动时，应移至不妨碍交通的地点；不能移动时要按规定开启警示灯并设置警告标志。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "故障停车"
+        ],
+        "knowledgePointId": "km1-c1-kp38",
+        "knowledgePoint": "故障停车",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0342",
+        "type": "single",
+        "stem": "车辆在道路上发生故障且能够移动时，应优先怎样处理？",
+        "options": [
+          "移至不妨碍交通的地点",
+          "留在车道中央等待",
+          "让乘客站在车后指挥",
+          "立即拆下号牌"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "将故障车移至安全且不妨碍通行的地点，可以减少追尾和二次事故风险。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "故障停车"
+        ],
+        "knowledgePointId": "km1-c1-kp38",
+        "knowledgePoint": "故障停车",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0343",
+        "type": "judge",
+        "stem": "机动车可以在人行道上长期停放，只要没有压到盲道。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "机动车应在规定地点停放，禁止在人行道等妨碍行人通行的地点违法停车。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "停车规定"
+        ],
+        "knowledgePointId": "km1-c1-kp08",
+        "knowledgePoint": "停车规定",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0344",
+        "type": "single",
+        "stem": "驾驶机动车需要临时停车时，应优先选择哪里？",
+        "options": [
+          "人行横道中央",
+          "公交站台内",
+          "允许停车且不妨碍通行的地点",
+          "隧道入口处"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "临时停车必须遵守停车规定，不得妨碍行人、其他车辆和公共交通正常通行。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "停车规定"
+        ],
+        "knowledgePointId": "km1-c1-kp08",
+        "knowledgePoint": "停车规定",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0345",
+        "type": "judge",
+        "stem": "机动车所有权发生转移后，应依法办理转移登记，使登记信息与实际所有人一致。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "所有权转移后，应按规定时限办理转移登记，避免责任和管理信息脱节。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "转移登记"
+        ],
+        "knowledgePointId": "km1-c1-kp39",
+        "knowledgePoint": "转移登记",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0346",
+        "type": "single",
+        "stem": "二手车已经交付但车辆所有人发生变化的，应当办理什么登记？",
+        "options": [
+          "抵押登记",
+          "转移登记",
+          "临时检验登记",
+          "报废登记"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "机动车所有权发生转移的，应办理转移登记，不能只交付车辆而不变更登记。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "转移登记"
+        ],
+        "knowledgePointId": "km1-c1-kp39",
+        "knowledgePoint": "转移登记",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0347",
+        "type": "judge",
+        "stem": "机动车只有在被盗抢时才需要办理注销登记。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "机动车报废、灭失或因其他法定情形不再使用时，也可能需要办理注销登记，并非只有被盗抢一种情形。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "注销登记"
+        ],
+        "knowledgePointId": "km1-c1-kp40",
+        "knowledgePoint": "注销登记",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0348",
+        "type": "single",
+        "stem": "机动车因自然灾害灭失且不再使用时，应依法办理哪项业务？",
+        "options": [
+          "注销登记",
+          "变更车辆颜色登记",
+          "转移登记",
+          "增加准驾车型"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "车辆灭失后已不具备继续登记使用的条件，应依法办理注销登记。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "注销登记"
+        ],
+        "knowledgePointId": "km1-c1-kp40",
+        "knowledgePoint": "注销登记",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0349",
+        "type": "judge",
+        "stem": "机动车被盗抢后，所有人应及时向公安机关报案，并依法办理相关登记业务。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "及时报案既有利于追查车辆，也能避免车辆被他人违法使用后产生管理风险。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "被盗抢处置"
+        ],
+        "knowledgePointId": "km1-c1-kp41",
+        "knowledgePoint": "被盗抢处置",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0350",
+        "type": "single",
+        "stem": "机动车被盗抢后，所有人首先应采取什么措施？",
+        "options": [
+          "自行在网上出售",
+          "更换车辆颜色",
+          "立即向公安机关报案",
+          "继续留存原号牌"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "发现车辆被盗抢应立即报案，并配合公安机关办理后续手续。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "被盗抢处置"
+        ],
+        "knowledgePointId": "km1-c1-kp41",
+        "knowledgePoint": "被盗抢处置",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0351",
+        "type": "judge",
+        "stem": "驾驶证记分达到 12 分后，在未完成学习和考试前仍可以驾驶机动车。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "驾驶证记满 12 分后，驾驶人应按规定参加学习和考试；在驾驶资格未恢复前不得继续驾驶。",
+        "citation": "《道路交通安全违法行为记分管理办法》（公安部令第163号）",
+        "tags": [
+          "记分处理"
+        ],
+        "knowledgePointId": "km1-c1-kp42",
+        "knowledgePoint": "记分处理",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0352",
+        "type": "single",
+        "stem": "驾驶证在一个记分周期内记满 12 分后，驾驶人应如何处理？",
+        "options": [
+          "更换车辆后继续驾驶",
+          "按规定参加学习和考试",
+          "只缴纳罚款即可",
+          "自行擦除记分记录"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "记满 12 分后需要依法参加学习并接受考试，不能通过换车或私下方式规避。",
+        "citation": "《道路交通安全违法行为记分管理办法》（公安部令第163号）",
+        "tags": [
+          "记分处理"
+        ],
+        "knowledgePointId": "km1-c1-kp42",
+        "knowledgePoint": "记分处理",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0353",
+        "type": "judge",
+        "stem": "驾驶人少量饮酒后，只要意识清醒，就可以驾驶机动车短距离回家。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "饮酒后驾驶机动车属于违法行为，“少量饮酒”和“短距离”都不是免责条件。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "酒后驾驶"
+        ],
+        "knowledgePointId": "km1-c1-kp03",
+        "knowledgePoint": "酒后驾驶",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0354",
+        "type": "single",
+        "stem": "驾驶人饮酒后准备回家，正确的交通方式是什么？",
+        "options": [
+          "由未饮酒且具备驾驶资格的人驾驶或使用其他交通方式",
+          "驾驶私家车低速行驶",
+          "让饮酒较少的人驾驶",
+          "打开双闪后继续驾驶"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "饮酒后不得驾驶机动车，应选择代驾或公共交通等安全方式。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "酒后驾驶"
+        ],
+        "knowledgePointId": "km1-c1-kp03",
+        "knowledgePoint": "酒后驾驶",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0355",
+        "type": "judge",
+        "stem": "机动车行驶时，驾驶人和乘车人应按规定使用安全带，车门和车厢应关好。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "关好车门车厢并使用安全带能够降低碰撞时人员被甩出和受伤的风险。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "乘车安全"
+        ],
+        "knowledgePointId": "km1-c1-kp43",
+        "knowledgePoint": "乘车安全",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0356",
+        "type": "single",
+        "stem": "机动车准备起步前，对车门和车厢的正确要求是什么？",
+        "options": [
+          "可保持半开通风",
+          "只关闭驾驶侧车门",
+          "确认已关好并锁止",
+          "载货时可打开后门"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "车门或车厢未关好会影响车辆稳定性，并可能造成人员、货物坠落。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "乘车安全"
+        ],
+        "knowledgePointId": "km1-c1-kp43",
+        "knowledgePoint": "乘车安全",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      }
+    ],
+    "knowledgePoints": [
+      {
+        "id": "km1-c1-kp01",
+        "title": "登记管理"
+      },
+      {
+        "id": "km1-c1-kp02",
+        "title": "无证驾驶"
+      },
+      {
+        "id": "km1-c1-kp03",
+        "title": "酒后驾驶"
+      },
+      {
+        "id": "km1-c1-kp04",
+        "title": "事故处理"
+      },
+      {
+        "id": "km1-c1-kp05",
+        "title": "超速行驶"
+      },
+      {
+        "id": "km1-c1-kp06",
+        "title": "高速公路"
+      },
+      {
+        "id": "km1-c1-kp07",
+        "title": "故障处置"
+      },
+      {
+        "id": "km1-c1-kp08",
+        "title": "停车规定"
+      },
+      {
+        "id": "km1-c1-kp09",
+        "title": "让行规则"
+      },
+      {
+        "id": "km1-c1-kp10",
+        "title": "会车规则"
+      },
+      {
+        "id": "km1-c1-kp11",
+        "title": "超车规则"
+      },
+      {
+        "id": "km1-c1-kp12",
+        "title": "掉头规则"
+      },
+      {
+        "id": "km1-c1-kp13",
+        "title": "疲劳驾驶"
+      },
+      {
+        "id": "km1-c1-kp14",
+        "title": "保险"
+      },
+      {
+        "id": "km1-c1-kp15",
+        "title": "车辆检验"
+      },
+      {
+        "id": "km1-c1-kp16",
+        "title": "校车让行"
+      },
+      {
+        "id": "km1-c1-kp17",
+        "title": "特种车辆"
+      },
+      {
+        "id": "km1-c1-kp18",
+        "title": "驾驶行为"
+      },
+      {
+        "id": "km1-c1-kp19",
+        "title": "安全操作"
+      },
+      {
+        "id": "km1-c1-kp20",
+        "title": "安全装备"
+      },
+      {
+        "id": "km1-c1-kp21",
+        "title": "载物载人"
+      },
+      {
+        "id": "km1-c1-kp22",
+        "title": "行人通行"
+      },
+      {
+        "id": "km1-c1-kp23",
+        "title": "处罚规定"
+      },
+      {
+        "id": "km1-c1-kp24",
+        "title": "执法配合"
+      },
+      {
+        "id": "km1-c1-kp25",
+        "title": "车辆报废"
+      },
+      {
+        "id": "km1-c1-kp26",
+        "title": "灯光使用"
+      },
+      {
+        "id": "km1-c1-kp27",
+        "title": "临时通行"
+      },
+      {
+        "id": "km1-c1-kp28",
+        "title": "号牌管理"
+      },
+      {
+        "id": "km1-c1-kp29",
+        "title": "强制保险"
+      },
+      {
+        "id": "km1-c1-kp30",
+        "title": "报废管理"
+      },
+      {
+        "id": "km1-c1-kp31",
+        "title": "变更登记"
+      },
+      {
+        "id": "km1-c1-kp32",
+        "title": "安全技术检验"
+      },
+      {
+        "id": "km1-c1-kp33",
+        "title": "出车前检查"
+      },
+      {
+        "id": "km1-c1-kp34",
+        "title": "驾驶资格"
+      },
+      {
+        "id": "km1-c1-kp35",
+        "title": "学习驾驶"
+      },
+      {
+        "id": "km1-c1-kp36",
+        "title": "车辆改装"
+      },
+      {
+        "id": "km1-c1-kp37",
+        "title": "交通管理"
+      },
+      {
+        "id": "km1-c1-kp38",
+        "title": "故障停车"
+      },
+      {
+        "id": "km1-c1-kp39",
+        "title": "转移登记"
+      },
+      {
+        "id": "km1-c1-kp40",
+        "title": "注销登记"
+      },
+      {
+        "id": "km1-c1-kp41",
+        "title": "被盗抢处置"
+      },
+      {
+        "id": "km1-c1-kp42",
+        "title": "记分处理"
+      },
+      {
+        "id": "km1-c1-kp43",
+        "title": "乘车安全"
+      }
+    ]
+  }
+}

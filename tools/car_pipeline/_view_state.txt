@@ -1,0 +1,17 @@
+  double viewYawOffset = 0;
+  double viewPitchOffset = 0;
+
+  static const double _viewYawLimit = 1.28;
+  static const double _viewPitchMin = -.16;
+  static const double _viewPitchMax = .22;
+
+  /// 拖动画面环视：车外绕车转，车内向左右观察；双击画面回正。
+  void orbitView(double dx, double dy) {
+    viewYawOffset = (viewYawOffset + dx * .0055).clamp(-_viewYawLimit, _viewYawLimit).toDouble();
+    viewPitchOffset = (viewPitchOffset + dy * .0024).clamp(_viewPitchMin, _viewPitchMax).toDouble();
+  }
+
+  void resetViewLook() {
+    viewYawOffset = 0;
+    viewPitchOffset = 0;
+  }

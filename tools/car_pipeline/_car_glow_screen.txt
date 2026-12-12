@@ -1,0 +1,47 @@
+  void _drawCarGlow(Canvas canvas, Rect rect, SimCarSprites sprites) {
+    final reverse = engine.gear == 'R';
+    final brake = engine.brake > .05;
+    final lightsOn = engine.lights != LightMode.off;
+    final blinkOn = (engine.elapsed * 4) % 2 < 1;
+    final left = (engine.leftSignal || engine.hazard) && blinkOn;
+    final right = (engine.rightSignal || engine.hazard) && blinkOn;
+    if (!reverse && !brake && !left && !right && !lightsOn) return;
+
+    final y = rect.top + rect.height * .895;
+    final centers = [
+      Offset(rect.left + rect.width * .205, y),
+      Offset(rect.left + rect.width * .795, y),
+    ];
+    for (var i = 0; i < centers.length; i++) {
+      Color? glow;
+      var alpha = .9;
+      final signal = i == 0 ? left : right;
+      if (reverse) {
+        glow = const Color(0xFFF4F8FF);
+      } else if (brake) {
+        glow = const Color(0xFFFF3526);
+      } else if (signal) {
+        glow = C.amber;
+      } else if (lightsOn) {
+        glow = const Color(0xFFFF3B2A);
+        alpha = .46;
+      }
+      if (glow == null) continue;
+      final r = (rect.width * .055).clamp(2.0, 20.0).toDouble();
+      final center = centers[i];
+      canvas.drawCircle(
+        center,
+        r * 2.4,
+        Paint()
+          ..color = glow.withOpacity(alpha * .18)
+          ..maskFilter = MaskFilter.blur(BlurStyle.normal, r * 1.1),
+      );
+      canvas.drawCircle(center, r, Paint()..color = glow.withOpacity(alpha));
+      canvas.drawCircle(
+        center + Offset(-r * .15, -r * .20),
+        r * .42,
+        Paint()..color = Colors.white.withOpacity(alpha * .45),
+      );
+    }
+  }
+

@@ -1,0 +1,2667 @@
+{
+  "subject": 1,
+  "chapter": {
+    "id": "km1-c2",
+    "title": "交通信号",
+    "questions": [
+      {
+        "id": "km1-0071",
+        "type": "single",
+        "stem": "道路交通信号包括哪些内容？",
+        "options": [
+          "只有交通信号灯和交通标志",
+          "只有交通标线和交通警察的指挥",
+          "只有交通信号灯和交通警察的指挥",
+          "交通信号灯、交通标志、交通标线和交通警察的指挥"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "《道路交通安全法》第二十五条规定，交通信号包括交通信号灯、交通标志、交通标线和交通警察的指挥。四类信号共同构成完整的通行规则体系，驾驶人应当全面遵守。",
+        "tags": [
+          "信号构成"
+        ],
+        "citation": "《道路交通安全法》第二十五条",
+        "knowledgePointId": "km1-c2-kp01",
+        "knowledgePoint": "信号构成",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0072",
+        "type": "judge",
+        "stem": "交通警察的指挥与交通信号灯的指示不一致时，应当按照交通信号灯通行。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "《道路交通安全法》第三十八条规定，车辆、行人应当按照交通信号通行；遇有交通警察现场指挥时，应当按照交通警察的指挥通行。交警指挥的效力高于信号灯和标志标线。",
+        "tags": [
+          "信号构成"
+        ],
+        "citation": "《道路交通安全法》第三十八条",
+        "knowledgePointId": "km1-c2-kp01",
+        "knowledgePoint": "信号构成",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0073",
+        "type": "single",
+        "stem": "圆形红灯亮时，右转弯的机动车在什么情况下可以通行？",
+        "options": [
+          "鸣喇叭后即可通行",
+          "在不妨碍被放行的车辆和行人通行的情况下可以通行",
+          "必须等到绿灯亮起才能通行",
+          "可以直接快速通过"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "在未设置右转方向指示信号灯的路口，圆形红灯亮时，右转弯车辆在不妨碍被放行的车辆、行人通行的情况下可以通行。右转时应减速观察，主动让行行人和直行车辆。",
+        "tags": [
+          "信号灯"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十八条",
+        "knowledgePointId": "km1-c2-kp02",
+        "knowledgePoint": "信号灯",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0074",
+        "type": "judge",
+        "stem": "黄灯亮时，已经越过停止线的车辆可以继续通行。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "黄灯亮时表示警示，已越过停止线的车辆可以继续通行，尚未越过停止线的车辆应停车等候。这样规定可避免车辆在路口内紧急制动造成追尾，也保证路口及时清空。",
+        "tags": [
+          "信号灯"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十八条",
+        "knowledgePointId": "km1-c2-kp02",
+        "knowledgePoint": "信号灯",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0075",
+        "type": "single",
+        "stem": "黄灯持续闪烁时，车辆和行人应当如何通行？",
+        "options": [
+          "加速抢行通过",
+          "一律停车等待",
+          "鸣喇叭后直接通过",
+          "注意瞭望，确认安全后通过"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "闪光警告信号灯为持续闪烁的黄灯，提示车辆、行人通行时注意瞭望，确认安全后通过。这类信号多设在视线良好但需要提高警惕的路段或路口。",
+        "tags": [
+          "信号灯"
+        ],
+        "citation": "《道路交通安全法实施条例》第四十二条",
+        "knowledgePointId": "km1-c2-kp02",
+        "knowledgePoint": "信号灯",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0076",
+        "type": "judge",
+        "stem": "绿灯亮时，转弯的车辆可以不考虑直行车辆和行人，直接通过路口。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "绿灯亮时准许车辆通行，但转弯的车辆不得妨碍被放行的直行车辆和行人通行。绿灯只是解除了本方向的禁行限制，并不免除转弯车辆的让行义务。",
+        "tags": [
+          "信号灯"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十八条",
+        "knowledgePointId": "km1-c2-kp02",
+        "knowledgePoint": "信号灯",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0077",
+        "type": "single",
+        "stem": "红灯亮时，车辆应当如何处置？",
+        "options": [
+          "停在人行横道上等候",
+          "停在停止线以外等候，禁止通行",
+          "减速后继续通过",
+          "视车流情况决定是否通行"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "红灯亮时禁止车辆通行，车辆应当依次停在停止线以外等候，不得越线、压线或停在人行横道上。红灯是最严格的禁行信号，闯红灯极易引发侧面碰撞。",
+        "tags": [
+          "信号灯"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十八条",
+        "knowledgePointId": "km1-c2-kp02",
+        "knowledgePoint": "信号灯",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0078",
+        "type": "single",
+        "stem": "方向指示信号灯中，红色箭头灯亮起时表示什么？",
+        "options": [
+          "提示车辆减速慢行",
+          "提示该方向车道封闭施工",
+          "禁止车辆按箭头所示方向通行",
+          "准许车辆按箭头所示方向通行"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "方向指示信号灯以箭头指示通行方向，红色箭头灯亮表示禁止车辆按箭头所示方向通行，绿色箭头灯亮表示准许通行。箭头灯只约束箭头所指方向的车流。",
+        "tags": [
+          "信号灯"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十八条",
+        "knowledgePointId": "km1-c2-kp02",
+        "knowledgePoint": "信号灯",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0079",
+        "type": "single",
+        "stem": "车道信号灯绿色箭头灯亮起时，表示什么？",
+        "options": [
+          "本车道禁止车辆通行",
+          "本车道只准车辆掉头",
+          "本车道因施工封闭",
+          "本车道准许车辆按箭头指示方向通行"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "车道信号灯由绿色箭头灯和红色叉形灯组成，绿色箭头灯亮表示本车道准许车辆按箭头指示的方向通行。驾驶人应结合路面标线选择车道，不得跨线变道。",
+        "tags": [
+          "信号灯"
+        ],
+        "citation": "《道路交通安全法实施条例》第四十一条",
+        "knowledgePointId": "km1-c2-kp02",
+        "knowledgePoint": "信号灯",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0080",
+        "type": "single",
+        "stem": "车道信号灯红色叉形灯亮起时，表示什么？",
+        "options": [
+          "禁止本车道车辆通行",
+          "本车道可以正常通行",
+          "本车道只准直行",
+          "本车道只准右转弯"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "车道信号灯由绿色箭头灯和红色叉形灯组成，红色叉形灯亮表示禁止本车道车辆通行。驾驶人发现后应提前开启转向灯，在确保安全的前提下变更到准许通行的车道。",
+        "tags": [
+          "信号灯"
+        ],
+        "citation": "《道路交通安全法实施条例》第四十一条",
+        "knowledgePointId": "km1-c2-kp02",
+        "knowledgePoint": "信号灯",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0081",
+        "type": "judge",
+        "stem": "人行横道信号灯绿灯闪烁时，行人不得进入人行横道，已经进入的应当尽快通过。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "人行横道信号灯绿灯闪烁，是提示行人绿灯即将结束、红灯即将亮起。此时行人不应再进入人行横道，已进入的行人应尽快通过，避免与放行的机动车流发生冲突。",
+        "tags": [
+          "信号灯"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十九条",
+        "knowledgePointId": "km1-c2-kp02",
+        "knowledgePoint": "信号灯",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0082",
+        "type": "single",
+        "stem": "铁路道口的两个红灯交替闪烁时，表示什么？",
+        "options": [
+          "仅禁止行人通行",
+          "表示道口设备故障",
+          "禁止车辆、行人通行",
+          "车辆可以减速通过"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "铁路道口信号灯两个红灯交替闪烁或者一个红灯亮时，表示禁止车辆、行人通行；红灯熄灭后，才表示允许通行。抢越道口可能与列车相撞，后果极其严重。",
+        "tags": [
+          "信号灯"
+        ],
+        "citation": "《道路交通安全法实施条例》第四十三条",
+        "knowledgePointId": "km1-c2-kp02",
+        "knowledgePoint": "信号灯",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0083",
+        "type": "single",
+        "stem": "警告标志的颜色和形状是？",
+        "options": [
+          "白底、红圈、黑图案的圆形",
+          "蓝底、白图案的圆形",
+          "绿底、白字的长方形",
+          "黄底、黑边、黑图案的等边三角形"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "警告标志用于警告车辆、行人注意前方危险地点，其形状为等边三角形，颜色为黄底、黑边、黑图案。黄色醒目，三角形具有较强的视觉警示效果，便于提前发现。",
+        "tags": [
+          "警告标志"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十条",
+        "knowledgePointId": "km1-c2-kp03",
+        "knowledgePoint": "警告标志",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0084",
+        "type": "single",
+        "stem": "禁令标志的底色和边框颜色通常是什么？",
+        "options": [
+          "白底、红圈、红杠",
+          "黄底、黑边",
+          "蓝底、白图案",
+          "绿底、白字"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "禁令标志用于禁止或限制车辆、行人的交通行为，通常为白底、红圈、红杠、黑图案，图案压杠。红色醒目，能够促使驾驶人迅速识别并遵守禁止性规定。",
+        "tags": [
+          "禁令标志"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十条",
+        "knowledgePointId": "km1-c2-kp04",
+        "knowledgePoint": "禁令标志",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0085",
+        "type": "single",
+        "stem": "指示标志的颜色和形状一般是？",
+        "options": [
+          "棕底、白图案，长方形",
+          "蓝底、白图案，圆形或长方形",
+          "黄底、黑图案，等边三角形",
+          "白底、红圈，圆形"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "指示标志用于指示车辆、行人按规定方向和地点行驶，一般为蓝底、白图案，形状有圆形、长方形和正方形。蓝色表示指示和引导，与禁令标志的红色形成明显区分。",
+        "tags": [
+          "指示标志"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十条",
+        "knowledgePointId": "km1-c2-kp05",
+        "knowledgePoint": "指示标志",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0086",
+        "type": "judge",
+        "stem": "高速公路的指路标志为绿底白字。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "指路标志用于传递方向、地点、距离等信息。一般道路的指路标志为蓝底白字，高速公路的指路标志为绿底白字，以便驾驶人在高速行驶中快速辨认出口和目的地信息。",
+        "tags": [
+          "指路标志"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十条",
+        "knowledgePointId": "km1-c2-kp06",
+        "knowledgePoint": "指路标志",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0087",
+        "type": "single",
+        "stem": "旅游区标志的颜色一般为？",
+        "options": [
+          "蓝底、白图案",
+          "黄底、黑图案",
+          "绿底、白图案",
+          "棕底、白图案"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "旅游区标志用于提供旅游景点的方向、距离等信息，一般为棕底、白色图案。棕色在道路交通标志中专门用于旅游信息，便于游客识别并合理规划行车路线。",
+        "tags": [
+          "指路标志"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十条",
+        "knowledgePointId": "km1-c2-kp06",
+        "knowledgePoint": "指路标志",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0088",
+        "type": "judge",
+        "stem": "停车让行标志为八角形，红底白字。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "停车让行标志为八角形，红底白字，表示车辆必须在停止线以外停车瞭望，确认安全后才准许通行。八角形和红色使其在各类标志中最易辨认，常用于视线不良的路口。",
+        "tags": [
+          "禁令标志"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十条",
+        "knowledgePointId": "km1-c2-kp04",
+        "knowledgePoint": "禁令标志",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0089",
+        "type": "single",
+        "stem": "减速让行标志的形状是？",
+        "options": [
+          "正方形",
+          "倒等边三角形",
+          "八角形",
+          "圆形"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "减速让行标志为倒等边三角形，白底红边，表示车辆应减速让行，必要时停车。它要求驾驶人观察干道车流，让优先通行的一方先行，避免支路车辆贸然进入干道。",
+        "tags": [
+          "禁令标志"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十条",
+        "knowledgePointId": "km1-c2-kp04",
+        "knowledgePoint": "禁令标志",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0090",
+        "type": "single",
+        "stem": "禁止驶入标志的图案特征是什么？",
+        "options": [
+          "蓝色圆圈内有一个白色箭头",
+          "黄色三角形内有一个行人",
+          "红色圆圈内有一条白色横杠",
+          "红色圆圈内有一个白色叉形"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "禁止驶入标志为红色圆圈内一条白色横杠，俗称禁入标志，设置在禁止车辆驶入的路段入口。它表示禁止一切车辆驶入，常用于单行路的出口或封闭道路的入口。",
+        "tags": [
+          "禁令标志"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十条",
+        "knowledgePointId": "km1-c2-kp04",
+        "knowledgePoint": "禁令标志",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0091",
+        "type": "single",
+        "stem": "禁止通行标志的含义是什么？",
+        "options": [
+          "只禁止机动车通行",
+          "只禁止行人通行",
+          "禁止车辆停放",
+          "禁止一切车辆和行人通行"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "禁止通行标志为白底红圈、中间无图案，表示禁止一切车辆和行人通行。它与禁止驶入标志不同，后者只禁止车辆驶入，并允许车辆由该路段驶出。",
+        "tags": [
+          "禁令标志"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十条",
+        "knowledgePointId": "km1-c2-kp04",
+        "knowledgePoint": "禁令标志",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0092",
+        "type": "single",
+        "stem": "禁止超车标志表示什么？",
+        "options": [
+          "从标志设置处起至解除标志处止，禁止车辆超车",
+          "仅禁止大型车辆超车",
+          "仅禁止夜间超车",
+          "禁止车辆变更车道"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "禁止超车标志表示从该标志设置处起至解除禁止超车标志处止，禁止车辆超车。此类路段通常视线不良或对向车流密集，超车时容易驶入对向车道发生正面碰撞。",
+        "tags": [
+          "禁令标志"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十条",
+        "knowledgePointId": "km1-c2-kp04",
+        "knowledgePoint": "禁令标志",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0093",
+        "type": "judge",
+        "stem": "限制速度标志为蓝底白字的圆形标志。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "限制速度标志属于禁令标志，为白底、红圈、黑色数字，表示该路段最高车速不得超过标志所示的数值。蓝底白图案的是指示标志，两者的约束性质完全不同。",
+        "tags": [
+          "禁令标志"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十条",
+        "knowledgePointId": "km1-c2-kp04",
+        "knowledgePoint": "禁令标志",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0094",
+        "type": "single",
+        "stem": "解除限制速度标志的作用是什么？",
+        "options": [
+          "表示全路段禁止超速",
+          "表示该路段禁止停车",
+          "表示限速路段到此结束，恢复常规速度规定",
+          "表示前方开始限速"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "解除限制速度标志为白底、黑圈、黑色数字并带斜杠，表示前方限速路段结束，车辆可按该道路的一般规定行驶。看到该标志后仍须遵守道路整体的限速要求。",
+        "tags": [
+          "禁令标志"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十条",
+        "knowledgePointId": "km1-c2-kp04",
+        "knowledgePoint": "禁令标志",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0095",
+        "type": "judge",
+        "stem": "禁止鸣喇叭标志设置在需要禁止车辆鸣喇叭的地点，如医院、学校附近。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "禁止鸣喇叭标志用于需要保持安静的区域，如医院、学校、居民区附近，表示该路段禁止车辆鸣喇叭。驾驶人在这些区域应通过减速、观察来预防危险，而不是依赖鸣喇叭。",
+        "tags": [
+          "禁令标志"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十条",
+        "knowledgePointId": "km1-c2-kp04",
+        "knowledgePoint": "禁令标志",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0096",
+        "type": "single",
+        "stem": "注意行人标志属于哪一类标志？",
+        "options": [
+          "警告标志",
+          "禁令标志",
+          "指示标志",
+          "指路标志"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "注意行人标志为黄底黑边三角形，图案为行人，属于警告标志，用于提醒驾驶人前方路段行人较多，应减速慢行、注意观察。它多设在学校、商业街和村镇路段之前。",
+        "tags": [
+          "警告标志"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十条",
+        "knowledgePointId": "km1-c2-kp03",
+        "knowledgePoint": "警告标志",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0097",
+        "type": "judge",
+        "stem": "连续弯路标志属于禁令标志。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "连续弯路标志为黄底黑边三角形，图案为连续弯曲线条，属于警告标志，用于提醒驾驶人前方有连续弯道，应降低车速、靠右行驶，不得超车。禁令标志则为白底红圈。",
+        "tags": [
+          "警告标志"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十条",
+        "knowledgePointId": "km1-c2-kp03",
+        "knowledgePoint": "警告标志",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0098",
+        "type": "single",
+        "stem": "易滑标志提醒驾驶人注意什么？",
+        "options": [
+          "前方有连续下坡",
+          "前方道路即将变窄",
+          "前方路面湿滑，应减速慢行并避免急制动",
+          "前方路面正在施工"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "易滑标志为黄底黑边三角形，图案为打滑的车辆，表示前方路面摩擦系数低，雨雪天气尤其危险。通过时应降低车速、平稳转向，避免急加速、急制动和急打方向。",
+        "tags": [
+          "警告标志"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十条",
+        "knowledgePointId": "km1-c2-kp03",
+        "knowledgePoint": "警告标志",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0099",
+        "type": "judge",
+        "stem": "看到隧道标志后，驾驶人应提前开启前照灯并适当降低车速。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "隧道内光线骤暗，人眼需要适应时间。驶入隧道前应开启前照灯、降低车速、保持安全车距，并摘下墨镜，避免因明暗交替出现短暂视觉盲区而发生追尾。",
+        "tags": [
+          "警告标志"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十条",
+        "knowledgePointId": "km1-c2-kp03",
+        "knowledgePoint": "警告标志",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0100",
+        "type": "single",
+        "stem": "无人看守铁路道口标志提示驾驶人应当怎么做？",
+        "options": [
+          "减速或停车瞭望，确认安全后通过",
+          "加速快速通过道口",
+          "鸣喇叭后直接通过",
+          "跟随前车紧贴通过"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "无人看守铁路道口没有栏杆和值守人员，标志提示驾驶人应减速或停车瞭望，确认两侧均无列车驶来后再通过。通过时应一次跨越，不得在道口内停车或换挡。",
+        "tags": [
+          "警告标志"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十条",
+        "knowledgePointId": "km1-c2-kp03",
+        "knowledgePoint": "警告标志",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0101",
+        "type": "single",
+        "stem": "注意儿童标志通常设置在什么地点之前？",
+        "options": [
+          "大型货运站场",
+          "小学、幼儿园、少年宫等儿童经常出入的地点",
+          "高速公路服务区",
+          "长隧道入口"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "注意儿童标志属于警告标志，设在学校、幼儿园、少年宫等儿童集中活动地点之前，提醒驾驶人提前减速。儿童行为突发性强，驾驶人应随时准备停车避让。",
+        "tags": [
+          "警告标志"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十条",
+        "knowledgePointId": "km1-c2-kp03",
+        "knowledgePoint": "警告标志",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0102",
+        "type": "single",
+        "stem": "环岛行驶标志属于哪一类交通标志？",
+        "options": [
+          "禁令标志",
+          "旅游区标志",
+          "指示标志",
+          "警告标志"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "环岛行驶标志为蓝底白色环状箭头图案，属于指示标志，表示车辆应按箭头指示的方向绕行环岛。进入环岛前应减速，让已在环岛内的车辆先行。",
+        "tags": [
+          "指示标志"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十条",
+        "knowledgePointId": "km1-c2-kp05",
+        "knowledgePoint": "指示标志",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0103",
+        "type": "judge",
+        "stem": "单行路标志表示该道路只准车辆单向行驶。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "单行路标志为蓝底白色箭头，属于指示标志，表示该道路只准车辆按箭头方向单向行驶。逆向驶入单行路属于严重违法行为，极易与正常行驶车辆发生正面碰撞。",
+        "tags": [
+          "指示标志"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十条",
+        "knowledgePointId": "km1-c2-kp05",
+        "knowledgePoint": "指示标志",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0104",
+        "type": "single",
+        "stem": "蓝底白色向上箭头的圆形标志表示什么？",
+        "options": [
+          "只准车辆直行",
+          "禁止车辆直行",
+          "前方道路变窄",
+          "前方为单行路"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "直行标志为蓝底白色向上箭头，属于指示标志，表示该路口只准车辆直行，不得左转或右转。驾驶人应提前选择车道，避免在路口临时变道造成拥堵和剐蹭。",
+        "tags": [
+          "指示标志"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十条",
+        "knowledgePointId": "km1-c2-kp05",
+        "knowledgePoint": "指示标志",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0105",
+        "type": "single",
+        "stem": "靠右侧道路行驶标志的含义是什么？",
+        "options": [
+          "前方道路变窄",
+          "只准车辆靠道路右侧行驶",
+          "只准车辆靠道路左侧行驶",
+          "禁止车辆通行"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "靠右侧道路行驶标志为蓝底白色箭头指向右下方，属于指示标志，常设在中央分隔带端部或障碍物前，提示车辆从右侧绕行，防止车辆误入对向车道。",
+        "tags": [
+          "指示标志"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十条",
+        "knowledgePointId": "km1-c2-kp05",
+        "knowledgePoint": "指示标志",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0106",
+        "type": "single",
+        "stem": "机动车车道标志的含义是什么？",
+        "options": [
+          "表示该车道为应急车道",
+          "表示该车道只供非机动车行驶",
+          "表示该车道只供机动车行驶",
+          "表示该车道禁止机动车行驶"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "机动车车道标志为蓝底白色机动车图案，表示该车道只供机动车行驶。非机动车和行人不得进入机动车车道，机动车也不得随意驶入非机动车道造成混行。",
+        "tags": [
+          "指示标志"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十条",
+        "knowledgePointId": "km1-c2-kp05",
+        "knowledgePoint": "指示标志",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0107",
+        "type": "judge",
+        "stem": "非机动车车道标志表示该车道仅供非机动车行驶。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "非机动车车道标志为蓝底白色自行车图案，表示该车道仅供非机动车行驶。机动车不得占用非机动车道行驶或停车，否则会迫使非机动车进入机动车道，增加事故风险。",
+        "tags": [
+          "指示标志"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十条",
+        "knowledgePointId": "km1-c2-kp05",
+        "knowledgePoint": "指示标志",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0108",
+        "type": "single",
+        "stem": "人行横道标志的作用是什么？",
+        "options": [
+          "指示前方设有人行横道，车辆应减速让行",
+          "禁止行人横过道路",
+          "表示前方禁止停车",
+          "表示前方为步行街"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "人行横道标志为蓝底白色三角形内有行人图案，属于指示标志，提示前方设有人行横道。车辆通过时应减速，遇行人正在通过必须停车让行。",
+        "tags": [
+          "指示标志"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十条",
+        "knowledgePointId": "km1-c2-kp05",
+        "knowledgePoint": "指示标志",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0109",
+        "type": "judge",
+        "stem": "道路上的白色虚线，在确保安全的前提下可以跨越变换车道。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "白色虚线用于分隔同向车道，属于可跨越标线。车辆变更车道时可以在确认安全后跨越白色虚线，但应提前开启转向灯，不得连续变更多条车道或影响其他车辆正常行驶。",
+        "tags": [
+          "标线"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十条",
+        "knowledgePointId": "km1-c2-kp07",
+        "knowledgePoint": "标线",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0110",
+        "type": "single",
+        "stem": "道路上的白色实线表示什么？",
+        "options": [
+          "仅夜间禁止跨越",
+          "表示前方道路施工",
+          "禁止车辆跨越",
+          "可以随意跨越"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "白色实线用于分隔同向车道或作为路缘线，属于禁止跨越标线。车辆不得压线行驶或跨越变道，否则容易与相邻车道车辆发生剐蹭，压实线变道也属于违法行为。",
+        "tags": [
+          "标线"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十条",
+        "knowledgePointId": "km1-c2-kp07",
+        "knowledgePoint": "标线",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0111",
+        "type": "judge",
+        "stem": "在保证安全的前提下，黄色虚线允许车辆越线超车或者转弯。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "黄色虚线用于分隔对向车道，属于可跨越标线。在确认对向无来车、视线良好且不影响其他车辆通行的情况下，可以越线超车或者转弯、掉头，但不得长时间占用对向车道。",
+        "tags": [
+          "标线"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十条",
+        "knowledgePointId": "km1-c2-kp07",
+        "knowledgePoint": "标线",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0112",
+        "type": "single",
+        "stem": "道路中心的黄色双实线表示什么？",
+        "options": [
+          "禁止车辆跨越或压线行驶",
+          "允许车辆临时越线超车",
+          "仅禁止大型车辆跨越",
+          "表示道路正在施工"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "黄色双实线用于分隔对向车道，表示严格禁止车辆跨越或者压线行驶，任何情况下都不得越线超车、转弯或掉头。双实线多设在视距不良、事故多发的路段。",
+        "tags": [
+          "标线"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十条",
+        "knowledgePointId": "km1-c2-kp07",
+        "knowledgePoint": "标线",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0113",
+        "type": "judge",
+        "stem": "黄色虚实线中，实线一侧禁止车辆越线，虚线一侧准许车辆越线。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "黄色虚实线中，实线一侧禁止车辆越线超车或转弯，虚线一侧的车辆在确保安全的情况下可以越线。驾驶人应根据本车所处一侧判断是否可以越线，不得凭习惯判断。",
+        "tags": [
+          "标线"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十条",
+        "knowledgePointId": "km1-c2-kp07",
+        "knowledgePoint": "标线",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0114",
+        "type": "single",
+        "stem": "路面上白色菱形标记的作用是什么？",
+        "options": [
+          "表示前方道路变窄",
+          "表示前方设有减速带",
+          "提示前方设有人行横道",
+          "表示前方禁止停车"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "白色菱形标记是人行横道预告标线，设于人行横道前一定距离，提示驾驶人前方即将到达人行横道，应提前减速并注意观察行人，为停车让行留出足够距离。",
+        "tags": [
+          "标线"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十条",
+        "knowledgePointId": "km1-c2-kp07",
+        "knowledgePoint": "标线",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0115",
+        "type": "judge",
+        "stem": "车辆可以在导流线区域内临时停车等候。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "导流线由白色V形或斜线组成，用于指示车辆按规定的路线行驶，不得压线或者越线行驶，更不得在导流线区域内停车。在导流线内停车会干扰正常车流并造成危险。",
+        "tags": [
+          "标线"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十条",
+        "knowledgePointId": "km1-c2-kp07",
+        "knowledgePoint": "标线",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0116",
+        "type": "single",
+        "stem": "路口内黄色网状线区域的含义是什么？",
+        "options": [
+          "禁止以任何原因停车",
+          "可以临时停车上下客",
+          "可以等候信号灯",
+          "可以停放非机动车"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "黄色网状线表示禁止以任何原因停车。设置网状线是为了保证路口或重要出入口的畅通，即使前方拥堵，车辆也应在网状线以外等候，不得驶入线内停车。",
+        "tags": [
+          "标线"
+        ],
+        "citation": "《道路交通安全法实施条例》第五十三条",
+        "knowledgePointId": "km1-c2-kp07",
+        "knowledgePoint": "标线",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0117",
+        "type": "single",
+        "stem": "路口前白色停止线的作用是什么？",
+        "options": [
+          "表示公交车的停靠位置",
+          "表示车辆等候放行信号时的停车位置",
+          "表示人行横道的边界",
+          "表示车辆可以掉头的区域"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "停止线为白色横向实线，设在路口前的车道内，表示车辆等候放行信号时的停车位置。红灯亮时车辆应停在停止线以外，越线停车会侵占人行横道并妨碍行人通行。",
+        "tags": [
+          "标线"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十条",
+        "knowledgePointId": "km1-c2-kp07",
+        "knowledgePoint": "标线",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0118",
+        "type": "single",
+        "stem": "道路边缘的黄色实线表示什么？",
+        "options": [
+          "仅禁止货车停放",
+          "表示该处为公交专用道",
+          "禁止车辆长时或临时停车",
+          "允许车辆随意停放"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "路缘石或道路边缘的黄色实线表示禁止车辆长时或临时停车。黄色虚线路缘则表示禁止长时停车，但允许临时停车上下人员或装卸货物，驾驶人应注意区分。",
+        "tags": [
+          "标线"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十条",
+        "knowledgePointId": "km1-c2-kp07",
+        "knowledgePoint": "标线",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0119",
+        "type": "judge",
+        "stem": "路缘石上的黄色虚线表示禁止长时停车，但允许临时停车。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "路缘石黄色虚线表示禁止长时间停车，可以临时停车上下人员或者装卸货物，但驾驶人不得离开车辆，且不得妨碍其他车辆和行人通行；黄色实线则表示禁止任何停车。",
+        "tags": [
+          "标线"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十条",
+        "knowledgePointId": "km1-c2-kp07",
+        "knowledgePoint": "标线",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0120",
+        "type": "single",
+        "stem": "交叉路口中心圈的主要作用是什么？",
+        "options": [
+          "引导车辆按规定的路线转弯，不得压线行驶",
+          "供车辆临时停车等候",
+          "供行人穿越路口停留",
+          "划分机动车与非机动车道"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "中心圈设在交叉路口中心，用于引导左转弯车辆沿圈外侧通过，车辆不得压线或者越线行驶。按中心圈行驶可以使转弯轨迹规范，减少路口内车辆交叉冲突。",
+        "tags": [
+          "标线"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十条",
+        "knowledgePointId": "km1-c2-kp07",
+        "knowledgePoint": "标线",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0121",
+        "type": "single",
+        "stem": "路面上的白色斑马线属于什么标线？",
+        "options": [
+          "减速标线",
+          "人行横道标线",
+          "停车位标线",
+          "导向车道标线"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "白色斑马线是人行横道标线，用于指示行人横过道路的专用区域。机动车行经人行横道应减速行驶，遇行人正在通过时必须停车让行，不得在人行横道内停车。",
+        "tags": [
+          "标线"
+        ],
+        "citation": "《道路交通安全法》第四十七条",
+        "knowledgePointId": "km1-c2-kp07",
+        "knowledgePoint": "标线",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0122",
+        "type": "single",
+        "stem": "路面上白色横向或纵向的减速标线的作用是什么？",
+        "options": [
+          "提示前方道路施工",
+          "表示该处可以掉头",
+          "提示驾驶人减速慢行",
+          "表示该处禁止停车"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "减速标线通过密集的白色线条给驾驶人形成视觉和振动提示，使其产生车速偏快的错觉，从而主动降低车速。减速标线多设在弯道、隧道口、收费站和事故多发路段前。",
+        "tags": [
+          "标线"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十条",
+        "knowledgePointId": "km1-c2-kp07",
+        "knowledgePoint": "标线",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0123",
+        "type": "judge",
+        "stem": "车距确认线用于帮助驾驶人确认与前车的距离。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "车距确认线由路面上的横向标线和距离数字组成，配合车距确认标志使用，帮助驾驶人判断与前车的实际距离是否满足安全要求，在高速公路上尤为常见。",
+        "tags": [
+          "标线"
+        ],
+        "citation": "《道路交通安全法实施条例》第八十条",
+        "knowledgePointId": "km1-c2-kp07",
+        "knowledgePoint": "标线",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0124",
+        "type": "single",
+        "stem": "交通警察左臂向前上方直伸、手掌向前，这是什么信号？",
+        "options": [
+          "停止信号",
+          "直行信号",
+          "左转弯信号",
+          "减速慢行信号"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "停止信号的动作是左臂向前上方直伸，手掌向前，表示不准前方车辆通行。驾驶人看到该手势应立即减速，在停止线以外停车等候，不得抢行通过。",
+        "tags": [
+          "交警手势"
+        ],
+        "citation": "《道路交通安全法》第三十八条",
+        "knowledgePointId": "km1-c2-kp08",
+        "knowledgePoint": "交警手势",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0125",
+        "type": "judge",
+        "stem": "交通警察右臂向左水平摆动，表示变道信号。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "变道信号的动作是右臂向左水平摆动，表示要求车辆腾出指定的车道，减速慢行。该手势常用于前方发生事故或需要为特种车辆让出通道时的现场疏导。",
+        "tags": [
+          "交警手势"
+        ],
+        "citation": "《道路交通安全法》第三十八条",
+        "knowledgePointId": "km1-c2-kp08",
+        "knowledgePoint": "交警手势",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0126",
+        "type": "single",
+        "stem": "交通警察右臂向前方平伸、手掌向下并上下摆动，这是什么信号？",
+        "options": [
+          "变道信号",
+          "靠边停车信号",
+          "减速慢行信号",
+          "停止信号"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "减速慢行信号的动作是右臂向前方平伸，手掌向下，上下摆动，表示要求车辆减速慢行。驾驶人看到后应主动降低车速，注意观察前方路况和行人动态。",
+        "tags": [
+          "交警手势"
+        ],
+        "citation": "《道路交通安全法》第三十八条",
+        "knowledgePointId": "km1-c2-kp08",
+        "knowledgePoint": "交警手势",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0127",
+        "type": "judge",
+        "stem": "交通警察左臂向左下方平伸、手掌向下并上下摆动，表示左转弯待转信号。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "左转弯待转信号的动作是左臂向左下方平伸，手掌向下，上下摆动，表示准许左方左转弯的车辆进入路口，沿左转弯行驶方向靠近路口中心等候转弯，不得直接转弯。",
+        "tags": [
+          "交警手势"
+        ],
+        "citation": "《道路交通安全法》第三十八条",
+        "knowledgePointId": "km1-c2-kp08",
+        "knowledgePoint": "交警手势",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0128",
+        "type": "single",
+        "stem": "交通警察右臂向前下方平伸、手掌向左并向左下方摆动，这是什么信号？",
+        "options": [
+          "示意车辆靠边停车信号",
+          "直行信号",
+          "右转弯信号",
+          "减速慢行信号"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "示意车辆靠边停车信号的动作是右臂向前下方平伸，手掌向左，向左下方摆动，表示要求车辆靠边停车接受检查。驾驶人应减速靠右停车并配合检查。",
+        "tags": [
+          "交警手势"
+        ],
+        "citation": "《道路交通安全法》第三十八条",
+        "knowledgePointId": "km1-c2-kp08",
+        "knowledgePoint": "交警手势",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0129",
+        "type": "judge",
+        "stem": "交通警察现场指挥的手势与交通信号灯指示不一致时，应当按照交通警察的指挥通行。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "《道路交通安全法》第三十八条规定，遇有交通警察现场指挥时，应当按照交通警察的指挥通行。交警根据现场实际情况指挥，其效力高于固定的信号灯和标志标线。",
+        "tags": [
+          "交警手势"
+        ],
+        "citation": "《道路交通安全法》第三十八条",
+        "knowledgePointId": "km1-c2-kp08",
+        "knowledgePoint": "交警手势",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0130",
+        "type": "single",
+        "stem": "道路交通信号灯由哪几种颜色的灯组成？",
+        "options": [
+          "红、蓝、绿三种",
+          "黄、白、蓝三种",
+          "红、黄、绿三种",
+          "红、白、绿三种"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "道路交通信号灯由红灯、绿灯、黄灯组成。红灯表示禁止通行，绿灯表示准许通行，黄灯表示警示。三色信号通过明确的时间分配，实现路口车流的有序交替通行。",
+        "tags": [
+          "信号灯"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十八条",
+        "knowledgePointId": "km1-c2-kp02",
+        "knowledgePoint": "信号灯",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0131",
+        "type": "judge",
+        "stem": "交通信号灯的红灯表示警示，车辆应减速通过。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "红灯表示禁止通行，车辆必须停在停止线以外等候。表示警示的是黄灯，绿灯才表示准许通行。把红灯当作警示信号会导致闯红灯，极易与横向放行车辆相撞。",
+        "tags": [
+          "信号灯"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十八条",
+        "knowledgePointId": "km1-c2-kp02",
+        "knowledgePoint": "信号灯",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0132",
+        "type": "single",
+        "stem": "闪光警告信号灯是什么样子的？",
+        "options": [
+          "持续闪烁的黄灯",
+          "持续闪烁的红灯",
+          "持续闪烁的绿灯",
+          "红绿交替闪烁的灯"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "闪光警告信号灯为持续闪烁的黄灯，提示车辆、行人通行时注意瞭望，确认安全后通过。它不分配通行权，只提醒驾驶人提高警惕，常见于夜间车流较小的路口。",
+        "tags": [
+          "信号灯"
+        ],
+        "citation": "《道路交通安全法实施条例》第四十二条",
+        "knowledgePointId": "km1-c2-kp02",
+        "knowledgePoint": "信号灯",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0133",
+        "type": "single",
+        "stem": "黄灯亮起时，尚未越过停止线的车辆应当怎么做？",
+        "options": [
+          "鸣喇叭示意后通过",
+          "停在停止线以内等候",
+          "加速抢在红灯前通过",
+          "越过停止线后停车"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "黄灯亮时，尚未越过停止线的车辆应当停在停止线以内等候，不得加速抢行。抢黄灯往往演变为闯红灯，且此时横向车流即将放行，碰撞风险极高。",
+        "tags": [
+          "信号灯"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十八条",
+        "knowledgePointId": "km1-c2-kp02",
+        "knowledgePoint": "信号灯",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0134",
+        "type": "judge",
+        "stem": "绿色箭头灯亮时，准许车辆按箭头所示方向通行。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "方向指示信号灯以箭头指明通行方向，绿色箭头灯亮表示准许车辆按箭头所示方向通行。驾驶人应提前选择对应车道，避免在路口临时变道造成冲突。",
+        "tags": [
+          "信号灯"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十八条",
+        "knowledgePointId": "km1-c2-kp02",
+        "knowledgePoint": "信号灯",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0135",
+        "type": "single",
+        "stem": "圆形红灯亮时右转弯车辆可以通行，其前提条件是什么？",
+        "options": [
+          "必须等待执勤交警同意",
+          "必须鸣喇叭提示行人",
+          "必须紧贴道路左侧转弯",
+          "不得妨碍被放行的车辆和行人通行"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "圆形红灯亮时右转弯车辆可以通行，但必须以不妨碍被放行的车辆和行人通行为前提。右转前应减速、观察右后方非机动车和行人，必要时停车等待，确认安全后再通过。",
+        "tags": [
+          "信号灯"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十八条",
+        "knowledgePointId": "km1-c2-kp02",
+        "knowledgePoint": "信号灯",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0136",
+        "type": "judge",
+        "stem": "人行横道信号灯红灯亮时，行人可以横过道路。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "人行横道信号灯红灯亮时禁止行人进入人行横道，行人应在人行道或等候区等待。此时机动车方向已经放行，行人强行横穿极易被起步车辆碰撞，也十分危险。",
+        "tags": [
+          "信号灯"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十九条",
+        "knowledgePointId": "km1-c2-kp02",
+        "knowledgePoint": "信号灯",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0137",
+        "type": "single",
+        "stem": "交通标志中的主标志主要包括哪些类别？",
+        "options": [
+          "指示标志和指路标志两类",
+          "警告标志、禁令标志、指示标志、指路标志、旅游区标志和道路施工安全标志",
+          "警告标志和禁令标志两类",
+          "信号灯和标线两类"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "主标志分为警告标志、禁令标志、指示标志、指路标志、旅游区标志和道路施工安全标志六类，分别承担警示危险、禁止限制、指示引导、方向距离、旅游信息和施工提示等功能。",
+        "tags": [
+          "标志分类"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十条",
+        "knowledgePointId": "km1-c2-kp09",
+        "knowledgePoint": "标志分类",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0138",
+        "type": "single",
+        "stem": "交通标志中辅助标志的作用是什么？",
+        "options": [
+          "替代主标志单独设置",
+          "表示道路施工的具体范围",
+          "对主标志作时间、车辆种类、区域或距离等补充说明",
+          "单独指示车辆行驶方向"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "辅助标志为长方形，白底黑字黑边框，用于对主标志作时间、车辆种类、区域或距离等补充说明，不能单独设立使用，可使主标志的适用条件更加明确。",
+        "tags": [
+          "标志分类"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十条",
+        "knowledgePointId": "km1-c2-kp09",
+        "knowledgePoint": "标志分类",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0139",
+        "type": "single",
+        "stem": "限制速度标志上标有数字60，表示什么？",
+        "options": [
+          "该路段最低时速不得低于60公里",
+          "该路段建议时速为60公里",
+          "该路段仅限60座以下客车通行",
+          "该路段最高时速不得超过60公里"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "禁令标志中的限制速度标志，数字表示该路段的最高允许车速。标有60即最高时速不得超过每小时60公里，超过即为超速违法行为，应接受相应处罚。",
+        "tags": [
+          "禁令标志"
+        ],
+        "citation": "《道路交通安全法》第四十二条",
+        "knowledgePointId": "km1-c2-kp04",
+        "knowledgePoint": "禁令标志",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0140",
+        "type": "judge",
+        "stem": "道路上的白色实线可以临时跨越用于超车。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "白色实线属于禁止跨越标线，不得压线或者跨越，任何情况下都不能借其超车。需要超车时应在虚线区段、确认安全后从前车左侧超越，压线行驶属于违法行为。",
+        "tags": [
+          "标线"
+        ],
+        "citation": "《道路交通安全法实施条例》第三十条",
+        "knowledgePointId": "km1-c2-kp07",
+        "knowledgePoint": "标线",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0357",
+        "type": "judge",
+        "stem": "警告标志通常采用黄底、黑边、黑图案的三角形，用于提示前方危险。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "警告标志以黄色和黑色为主，三角形轮廓用于提醒驾驶人注意前方道路危险。",
+        "citation": "GB 5768—2022《道路交通标志和标线》",
+        "tags": [
+          "警告标志"
+        ],
+        "knowledgePointId": "km1-c2-kp03",
+        "knowledgePoint": "警告标志",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0358",
+        "type": "single",
+        "stem": "表示前方道路存在危险的交通标志通常是哪一类？",
+        "options": [
+          "禁令标志",
+          "警告标志",
+          "指示标志",
+          "旅游区标志"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "警告标志用于警告车辆和行人注意危险地点，常见外形是黄底黑边黑图案的三角形。",
+        "citation": "GB 5768—2022《道路交通标志和标线》",
+        "tags": [
+          "警告标志"
+        ],
+        "knowledgePointId": "km1-c2-kp03",
+        "knowledgePoint": "警告标志",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0359",
+        "type": "judge",
+        "stem": "禁令标志可采用红色圆圈或斜杠图案，用于禁止或限制交通行为。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "禁令标志用于禁止或限制某种交通行为，红色圆形和斜杠是常见表达方式。",
+        "citation": "GB 5768—2022《道路交通标志和标线》",
+        "tags": [
+          "禁令标志"
+        ],
+        "knowledgePointId": "km1-c2-kp04",
+        "knowledgePoint": "禁令标志",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0360",
+        "type": "single",
+        "stem": "“禁止驶入”标志的主要作用是什么？",
+        "options": [
+          "禁止车辆驶入该道路或区域",
+          "提示前方施工",
+          "指示停车场方向",
+          "允许车辆临时停放"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "禁止驶入属于禁令标志，车辆不得违反标志进入相应道路或区域。",
+        "citation": "GB 5768—2022《道路交通标志和标线》",
+        "tags": [
+          "禁令标志"
+        ],
+        "knowledgePointId": "km1-c2-kp04",
+        "knowledgePoint": "禁令标志",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0361",
+        "type": "judge",
+        "stem": "蓝底白色图案的圆形标志通常用于指示必须遵守的通行方式或方向。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "指示标志以蓝底白图案为主，用于指示车辆、行人按规定方向或方式通行。",
+        "citation": "GB 5768—2022《道路交通标志和标线》",
+        "tags": [
+          "指示标志"
+        ],
+        "knowledgePointId": "km1-c2-kp05",
+        "knowledgePoint": "指示标志",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0362",
+        "type": "single",
+        "stem": "蓝底白色箭头用于指示行驶方向的标志属于哪类？",
+        "options": [
+          "警告标志",
+          "禁令标志",
+          "指示标志",
+          "辅助标志"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "指示标志用于指示行进方向、车道和通行方式，常见为蓝底白色图案。",
+        "citation": "GB 5768—2022《道路交通标志和标线》",
+        "tags": [
+          "指示标志"
+        ],
+        "knowledgePointId": "km1-c2-kp05",
+        "knowledgePoint": "指示标志",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0363",
+        "type": "judge",
+        "stem": "绿底白字的矩形标志一般用于指路，提示道路方向、地点或距离。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "指路标志通常使用绿色、蓝色等底色，配合白色文字和符号提示道路信息。",
+        "citation": "GB 5768—2022《道路交通标志和标线》",
+        "tags": [
+          "指路标志"
+        ],
+        "knowledgePointId": "km1-c2-kp06",
+        "knowledgePoint": "指路标志",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0364",
+        "type": "single",
+        "stem": "道路上方显示前往某地和距离的矩形标志属于哪类？",
+        "options": [
+          "警告标志",
+          "指路标志",
+          "禁令标志",
+          "施工标志"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "指路标志传递目的地、道路名称、方向和距离信息，帮助驾驶人选择路线。",
+        "citation": "GB 5768—2022《道路交通标志和标线》",
+        "tags": [
+          "指路标志"
+        ],
+        "knowledgePointId": "km1-c2-kp06",
+        "knowledgePoint": "指路标志",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0365",
+        "type": "judge",
+        "stem": "白色实线分隔同向车道时，车辆可以随时越线变道。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "白色实线用于禁止或限制车辆跨越，变道前必须确认标线含义和车道条件，不能随意越线。",
+        "citation": "GB 5768—2022《道路交通标志和标线》",
+        "tags": [
+          "禁止跨越"
+        ],
+        "knowledgePointId": "km1-c2-kp10",
+        "knowledgePoint": "禁止跨越",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0366",
+        "type": "single",
+        "stem": "路口前的白色停止线表示什么？",
+        "options": [
+          "车辆等候信号时应停在停止线以内",
+          "可以随意穿越的装饰线",
+          "专用停车位边界",
+          "非机动车行驶方向线"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "停止线用于明确车辆遇停止信号时的停车位置，越过停止线可能影响交叉方向通行。",
+        "citation": "GB 5768—2022《道路交通标志和标线》",
+        "tags": [
+          "停止线"
+        ],
+        "knowledgePointId": "km1-c2-kp11",
+        "knowledgePoint": "停止线",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0367",
+        "type": "judge",
+        "stem": "白色虚线通常允许在确保安全且不妨碍其他车辆时跨越变道。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "白色虚线一般用于分隔同向车道，车辆可在安全条件下跨越，但仍需提前示意并观察。",
+        "citation": "GB 5768—2022《道路交通标志和标线》",
+        "tags": [
+          "车道分界"
+        ],
+        "knowledgePointId": "km1-c2-kp12",
+        "knowledgePoint": "车道分界",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0368",
+        "type": "single",
+        "stem": "同向车道之间的白色虚线通常表示什么？",
+        "options": [
+          "任何情况下禁止压线",
+          "只允许行人通过",
+          "在安全条件下允许跨越变道",
+          "只允许公交车使用"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "白色虚线为可跨越的车道分界线，跨越前仍需观察和开启转向灯。",
+        "citation": "GB 5768—2022《道路交通标志和标线》",
+        "tags": [
+          "车道分界"
+        ],
+        "knowledgePointId": "km1-c2-kp12",
+        "knowledgePoint": "车道分界",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0369",
+        "type": "judge",
+        "stem": "双黄实线用于分隔对向交通时，车辆可以借道超越前车。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "双黄实线通常禁止车辆跨越对向车道，不能借道超车。",
+        "citation": "GB 5768—2022《道路交通标志和标线》",
+        "tags": [
+          "中心线"
+        ],
+        "knowledgePointId": "km1-c2-kp13",
+        "knowledgePoint": "中心线",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0370",
+        "type": "single",
+        "stem": "道路中央双黄实线的主要含义是什么？",
+        "options": [
+          "允许随时掉头",
+          "禁止车辆跨越对向车道",
+          "表示道路施工边界",
+          "表示路边停车区域"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "双黄实线用于分隔对向交通，跨越会与对向车辆产生严重冲突。",
+        "citation": "GB 5768—2022《道路交通标志和标线》",
+        "tags": [
+          "中心线"
+        ],
+        "knowledgePointId": "km1-c2-kp13",
+        "knowledgePoint": "中心线",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0371",
+        "type": "judge",
+        "stem": "人行横道线是行人优先通行的区域，机动车通过时应减速并依法让行。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "人行横道用于行人横过道路，机动车接近时应减速观察，遇行人通过应停车让行。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "人行横道"
+        ],
+        "knowledgePointId": "km1-c2-kp14",
+        "knowledgePoint": "人行横道",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0372",
+        "type": "single",
+        "stem": "驾驶人接近没有信号灯的人行横道时，应采取什么措施？",
+        "options": [
+          "减速观察并依法让行",
+          "加速抢在行人前通过",
+          "连续鸣喇叭驱赶行人",
+          "紧贴前车通过"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "无信号灯人行横道仍有行人优先要求，驾驶人应预判行人动向并保持安全车速。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "人行横道"
+        ],
+        "knowledgePointId": "km1-c2-kp14",
+        "knowledgePoint": "人行横道",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0373",
+        "type": "judge",
+        "stem": "黄色网状线区域可以临时停车，只要驾驶人不离开车辆。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "黄色网状线表示禁止停车，驾驶人是否离开车辆不影响该区域的禁停属性。",
+        "citation": "GB 5768—2022《道路交通标志和标线》",
+        "tags": [
+          "网状线"
+        ],
+        "knowledgePointId": "km1-c2-kp15",
+        "knowledgePoint": "网状线",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0374",
+        "type": "single",
+        "stem": "路面黄色网状线区域通常表示什么？",
+        "options": [
+          "允许临时装卸货物",
+          "专用出租车停车位",
+          "禁止车辆停车等候",
+          "非机动车停放区"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "黄色网状线需要保持畅通，车辆不得在区域内停车，以免阻塞出入口或交叉交通。",
+        "citation": "GB 5768—2022《道路交通标志和标线》",
+        "tags": [
+          "网状线"
+        ],
+        "knowledgePointId": "km1-c2-kp15",
+        "knowledgePoint": "网状线",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0375",
+        "type": "judge",
+        "stem": "限速标志标明的最高车速是所有天气和道路条件下都必须保持的车速。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "限速值是最高允许速度，驾驶人还应根据能见度、路面和交通状况降低车速，确保安全。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "限速"
+        ],
+        "knowledgePointId": "km1-c2-kp16",
+        "knowledgePoint": "限速",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0376",
+        "type": "single",
+        "stem": "道路限速标志标明的数值表示什么？",
+        "options": [
+          "建议必须达到的最低速度",
+          "该路段允许的最高行驶速度",
+          "车辆平均速度",
+          "车辆保养参考速度"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "限速标志规定最高车速，驾驶人不得超速，并应根据实际情况选择更低安全速度。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "限速"
+        ],
+        "knowledgePointId": "km1-c2-kp16",
+        "knowledgePoint": "限速",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0377",
+        "type": "judge",
+        "stem": "闪光黄色信号灯表示车辆应减速观察，确认安全后通过。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "闪光黄色信号用于提示注意，车辆应减速并观察交叉方向和行人情况后安全通过。",
+        "citation": "《中华人民共和国道路交通安全法实施条例》",
+        "tags": [
+          "信号灯"
+        ],
+        "knowledgePointId": "km1-c2-kp02",
+        "knowledgePoint": "信号灯",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0378",
+        "type": "single",
+        "stem": "道路交叉口遇持续闪烁的黄灯时，应怎样通行？",
+        "options": [
+          "减速观察，确认安全后通过",
+          "直接加速通过",
+          "必须原地等待绿灯",
+          "连续鸣喇叭通过"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "闪光黄灯不属于停驶信号，但要求驾驶人降低速度并确认安全后通行。",
+        "citation": "《中华人民共和国道路交通安全法实施条例》",
+        "tags": [
+          "信号灯"
+        ],
+        "knowledgePointId": "km1-c2-kp02",
+        "knowledgePoint": "信号灯",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0379",
+        "type": "judge",
+        "stem": "交通信号灯显示红灯时，车辆可以在没有行人时直接通过停止线。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "红灯表示禁止通行，车辆应停在停止线以内等待，是否有行人不能改变红灯的禁令。",
+        "citation": "《中华人民共和国道路交通安全法实施条例》",
+        "tags": [
+          "信号灯"
+        ],
+        "knowledgePointId": "km1-c2-kp02",
+        "knowledgePoint": "信号灯",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0380",
+        "type": "single",
+        "stem": "交通信号灯显示红灯时，车辆应停在哪里等候？",
+        "options": [
+          "人行横道上",
+          "路口中央",
+          "停止线以内",
+          "对向车道内"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "红灯应在停止线以内停车，不得越过停止线或占用人行横道。",
+        "citation": "《中华人民共和国道路交通安全法实施条例》",
+        "tags": [
+          "信号灯"
+        ],
+        "knowledgePointId": "km1-c2-kp02",
+        "knowledgePoint": "信号灯",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0381",
+        "type": "judge",
+        "stem": "绿色箭头灯亮起时，车辆只能按照箭头指示的方向通行。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "方向指示信号灯按箭头明确通行方向，车辆应服从箭头指示，不得驶向其他方向。",
+        "citation": "《中华人民共和国道路交通安全法实施条例》",
+        "tags": [
+          "方向信号"
+        ],
+        "knowledgePointId": "km1-c2-kp17",
+        "knowledgePoint": "方向信号",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0382",
+        "type": "single",
+        "stem": "绿色左转箭头灯亮起时，车辆可以怎样通行？",
+        "options": [
+          "任意方向通行",
+          "按左转方向通行",
+          "只能掉头",
+          "只能直行"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "绿色箭头灯只放行箭头所指方向，驾驶人仍需避让被放行方向内的行人和其他车辆。",
+        "citation": "《中华人民共和国道路交通安全法实施条例》",
+        "tags": [
+          "方向信号"
+        ],
+        "knowledgePointId": "km1-c2-kp17",
+        "knowledgePoint": "方向信号",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0383",
+        "type": "judge",
+        "stem": "交通警察现场指挥手势与信号灯不一致时，应服从交通警察的指挥。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "交通警察现场指挥优先于交通信号，驾驶人应按照手势调整通行行为。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "交通指挥"
+        ],
+        "knowledgePointId": "km1-c2-kp18",
+        "knowledgePoint": "交通指挥",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0384",
+        "type": "single",
+        "stem": "交通警察手势与固定信号灯显示不一致时，驾驶人应服从什么？",
+        "options": [
+          "交通警察的现场指挥",
+          "固定信号灯",
+          "前车的选择",
+          "个人习惯"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "现场交通警察掌握道路实时状况，其指挥具有优先效力。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "交通指挥"
+        ],
+        "knowledgePointId": "km1-c2-kp18",
+        "knowledgePoint": "交通指挥",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0385",
+        "type": "judge",
+        "stem": "车道信号灯显示红色叉形灯时，表示该车道允许车辆继续驶入。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "红色叉形灯通常表示该车道禁止通行，车辆应选择其他允许通行的车道。",
+        "citation": "《中华人民共和国道路交通安全法实施条例》",
+        "tags": [
+          "车道信号"
+        ],
+        "knowledgePointId": "km1-c2-kp19",
+        "knowledgePoint": "车道信号",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0386",
+        "type": "single",
+        "stem": "车道上方显示绿色向下箭头通常表示什么？",
+        "options": [
+          "该车道禁止通行",
+          "该车道仅供停车",
+          "该车道允许通行",
+          "前方道路封闭"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "绿色箭头表示车道开放，红色叉形表示车道关闭，驾驶人应提前观察并选择车道。",
+        "citation": "《中华人民共和国道路交通安全法实施条例》",
+        "tags": [
+          "车道信号"
+        ],
+        "knowledgePointId": "km1-c2-kp19",
+        "knowledgePoint": "车道信号",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0387",
+        "type": "judge",
+        "stem": "遇到倒三角形“减速让行”标志时，驾驶人可以直接驶入交叉道路，无需观察优先车辆。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "减速让行标志要求驾驶人降低车速，观察并让优先通行的车辆和行人先行。",
+        "citation": "GB 5768—2022《道路交通标志和标线》",
+        "tags": [
+          "让行标志"
+        ],
+        "knowledgePointId": "km1-c2-kp20",
+        "knowledgePoint": "让行标志",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0388",
+        "type": "single",
+        "stem": "倒三角形“减速让行”标志要求驾驶人做什么？",
+        "options": [
+          "加速抢行",
+          "减速并让优先车辆先行",
+          "停车后立即掉头",
+          "保持原速通过"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "减速让行强调先减速、再观察、后让行，不能把标志当成优先通行提示。",
+        "citation": "GB 5768—2022《道路交通标志和标线》",
+        "tags": [
+          "让行标志"
+        ],
+        "knowledgePointId": "km1-c2-kp20",
+        "knowledgePoint": "让行标志",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0389",
+        "type": "judge",
+        "stem": "道路标线与交通标志不一致时，应优先遵守交通警察的现场指挥和实际情况。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "通常情况下标线与标志共同构成交通信号；如现场有交通警察指挥，应优先服从现场指挥。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "信号冲突"
+        ],
+        "knowledgePointId": "km1-c2-kp21",
+        "knowledgePoint": "信号冲突",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0390",
+        "type": "single",
+        "stem": "道路标线表达的含义与现场交通警察手势不一致时，应优先服从什么？",
+        "options": [
+          "交通警察的现场指挥",
+          "地面标线",
+          "路边广告",
+          "邻车行为"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "交通警察现场指挥用于处理实时交通状况，具有直接约束力。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "信号冲突"
+        ],
+        "knowledgePointId": "km1-c2-kp21",
+        "knowledgePoint": "信号冲突",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0391",
+        "type": "judge",
+        "stem": "铁路道口红灯亮起或栏杆关闭时，车辆必须停在停止线外等待。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "铁路道口信号表示列车即将通过，越过停止线可能造成严重后果。",
+        "citation": "《中华人民共和国道路交通安全法实施条例》",
+        "tags": [
+          "铁路道口"
+        ],
+        "knowledgePointId": "km1-c2-kp22",
+        "knowledgePoint": "铁路道口",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0392",
+        "type": "single",
+        "stem": "道路入口处蓝底白色箭头显示车辆只能按一个方向行驶，表示什么？",
+        "options": [
+          "允许双向通行",
+          "禁止机动车通行",
+          "单行路或规定通行方向",
+          "道路正在施工"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "单行路和方向指示标志用于规定车辆通行方向，驾驶人不得逆向驶入。",
+        "citation": "GB 5768—2022《道路交通标志和标线》",
+        "tags": [
+          "通行方向"
+        ],
+        "knowledgePointId": "km1-c2-kp23",
+        "knowledgePoint": "通行方向",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      }
+    ],
+    "knowledgePoints": [
+      {
+        "id": "km1-c2-kp01",
+        "title": "信号构成"
+      },
+      {
+        "id": "km1-c2-kp02",
+        "title": "信号灯"
+      },
+      {
+        "id": "km1-c2-kp03",
+        "title": "警告标志"
+      },
+      {
+        "id": "km1-c2-kp04",
+        "title": "禁令标志"
+      },
+      {
+        "id": "km1-c2-kp05",
+        "title": "指示标志"
+      },
+      {
+        "id": "km1-c2-kp06",
+        "title": "指路标志"
+      },
+      {
+        "id": "km1-c2-kp07",
+        "title": "标线"
+      },
+      {
+        "id": "km1-c2-kp08",
+        "title": "交警手势"
+      },
+      {
+        "id": "km1-c2-kp09",
+        "title": "标志分类"
+      },
+      {
+        "id": "km1-c2-kp10",
+        "title": "禁止跨越"
+      },
+      {
+        "id": "km1-c2-kp11",
+        "title": "停止线"
+      },
+      {
+        "id": "km1-c2-kp12",
+        "title": "车道分界"
+      },
+      {
+        "id": "km1-c2-kp13",
+        "title": "中心线"
+      },
+      {
+        "id": "km1-c2-kp14",
+        "title": "人行横道"
+      },
+      {
+        "id": "km1-c2-kp15",
+        "title": "网状线"
+      },
+      {
+        "id": "km1-c2-kp16",
+        "title": "限速"
+      },
+      {
+        "id": "km1-c2-kp17",
+        "title": "方向信号"
+      },
+      {
+        "id": "km1-c2-kp18",
+        "title": "交通指挥"
+      },
+      {
+        "id": "km1-c2-kp19",
+        "title": "车道信号"
+      },
+      {
+        "id": "km1-c2-kp20",
+        "title": "让行标志"
+      },
+      {
+        "id": "km1-c2-kp21",
+        "title": "信号冲突"
+      },
+      {
+        "id": "km1-c2-kp22",
+        "title": "铁路道口"
+      },
+      {
+        "id": "km1-c2-kp23",
+        "title": "通行方向"
+      }
+    ]
+  }
+}

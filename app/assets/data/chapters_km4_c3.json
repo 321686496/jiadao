@@ -1,0 +1,2507 @@
+{
+  "subject": 4,
+  "chapter": {
+    "id": "km4-c3",
+    "title": "紧急情况避险",
+    "questions": [
+      {
+        "id": "km4-0121",
+        "type": "single",
+        "stem": "高速行驶中前轮突然爆胎，正确的处置方法是什么？",
+        "options": [
+          "双手紧握方向盘控制方向，松抬加速踏板缓慢减速，平稳驶向路肩",
+          "立即猛踩制动踏板",
+          "急打方向驶向路肩",
+          "立即拉紧驻车制动"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "前轮爆胎后车辆会向爆胎一侧急剧跑偏，猛踩制动或急打方向都会使车辆失控甚至翻车。应双手紧握方向盘保持直线，松抬加速踏板让车速自然下降，待车速降低后轻踩制动，平稳靠边停车。",
+        "tags": [
+          "爆胎"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第七十八条、第八十条",
+        "knowledgePointId": "km4-c3-kp01",
+        "knowledgePoint": "爆胎",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0122",
+        "type": "judge",
+        "stem": "行驶中轮胎爆裂时，应立即紧急制动使车辆尽快停下。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "爆胎时车辆已经失去部分附着力，紧急制动会使左右轮制动力严重不均，导致车辆甩尾、旋转甚至翻车。正确做法是握稳方向、松抬加速踏板缓慢减速，车速降低后再轻踩制动靠边停车。",
+        "tags": [
+          "爆胎"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km4-c3-kp01",
+        "knowledgePoint": "爆胎",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0123",
+        "type": "multiple",
+        "stem": "车辆爆胎后，下列处置措施正确的有哪些？",
+        "options": [
+          "双手紧握方向盘，尽量保持直线行驶",
+          "松抬加速踏板，缓慢降低车速",
+          "开启危险报警闪光灯，靠边停车后在来车方向设置警告标志",
+          "急踩制动并猛打方向靠边"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "爆胎处置的核心是稳住方向、缓慢减速、安全靠边，并在车后设置警告标志防止二次事故。急踩制动和猛打方向都会破坏车辆平衡，是爆胎后失控翻车最常见的原因。",
+        "tags": [
+          "爆胎"
+        ],
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "knowledgePointId": "km4-c3-kp01",
+        "knowledgePoint": "爆胎",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0124",
+        "type": "single",
+        "stem": "行驶中发现制动踏板变软、制动距离明显变长，应当怎样做？",
+        "options": [
+          "立即减速靠边停车检查，不可继续高速行驶",
+          "继续行驶观察是否恢复",
+          "加速试验制动效果",
+          "反复猛踩制动排除故障"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "制动踏板变软通常是制动液泄漏或制动系统进入空气的表现，制动效能会进一步下降甚至完全失效。应立即降低车速、靠边停车检查，在故障排除前不得继续行驶，更不能通过加速来试验制动。",
+        "tags": [
+          "制动失灵"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km4-c3-kp02",
+        "knowledgePoint": "制动失灵",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0125",
+        "type": "judge",
+        "stem": "行车制动失效时，可以猛拉驻车制动器使车辆迅速停住。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "猛拉驻车制动会使后轮瞬间抱死，车辆极易发生甩尾、横滑甚至翻车。应逐级减挡利用发动机制动降低车速，同时缓慢、间断地拉驻车制动，必要时利用路边障碍物摩擦减速。",
+        "tags": [
+          "制动失灵"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km4-c3-kp02",
+        "knowledgePoint": "制动失灵",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0126",
+        "type": "multiple",
+        "stem": "行车制动突然失效时，可以采取哪些措施？",
+        "options": [
+          "逐级减挡，利用发动机制动降低车速",
+          "缓慢间断地使用驻车制动",
+          "寻找路边安全地带或利用护栏摩擦减速",
+          "关闭发动机并拔下钥匙"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "制动失效时应通过减挡利用发动机制动、缓慢使用驻车制动、借助路边障碍物摩擦等方式逐步降低车速。行驶中关闭发动机并拔钥匙会使转向助力和制动助力消失、方向盘锁死，极其危险。",
+        "tags": [
+          "制动失灵"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km4-c3-kp02",
+        "knowledgePoint": "制动失灵",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0127",
+        "type": "single",
+        "stem": "高速行驶中转向突然失控，正确的做法是什么？",
+        "options": [
+          "松抬加速踏板，平稳减速，握稳方向盘尽量保持直线",
+          "立即紧急制动",
+          "猛打方向盘试图修正",
+          "加速冲出危险区域"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "转向失控时猛打方向或紧急制动都会使车辆瞬间失去平衡而侧滑。应立即松抬加速踏板让车速平稳下降，双手握稳方向盘尽量保持直线行驶，同时开启危险报警闪光灯，缓慢靠边停车。",
+        "tags": [
+          "转向失控"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第七十八条、第八十条",
+        "knowledgePointId": "km4-c3-kp03",
+        "knowledgePoint": "转向失控",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0128",
+        "type": "judge",
+        "stem": "转向失控时，应迅速反复大幅度转动方向盘试图恢复转向。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "转向系统失效后反复大幅度转动方向盘不仅无法恢复转向，还会使驾驶人失去对车辆姿态的判断。应握稳方向盘保持直线，通过松抬加速踏板平稳减速，在车速降低后谨慎靠边停车。",
+        "tags": [
+          "转向失控"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km4-c3-kp03",
+        "knowledgePoint": "转向失控",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0129",
+        "type": "multiple",
+        "stem": "转向失控时，下列做法正确的有哪些？",
+        "options": [
+          "松抬加速踏板，让车速平稳下降",
+          "开启危险报警闪光灯警示其他车辆",
+          "握稳方向盘，尽量保持直线行驶",
+          "立即紧急制动并猛打方向"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "转向失控后要保持车辆直线行驶，通过松抬加速踏板平稳减速，并用危险报警闪光灯提醒周围车辆。紧急制动和猛打方向会使车辆失去平衡，在高速状态下极易造成翻车。",
+        "tags": [
+          "转向失控"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km4-c3-kp03",
+        "knowledgePoint": "转向失控",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0130",
+        "type": "single",
+        "stem": "行驶中发动机突然熄火，应当怎样处置？",
+        "options": [
+          "握稳方向盘，开启危险报警闪光灯，利用惯性靠边停车",
+          "立即再次启动发动机",
+          "猛踩制动立即停车",
+          "立即拉紧驻车制动"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "发动机熄火后转向助力和制动助力可能减弱，方向盘和制动踏板会变沉。应握稳方向盘控制方向，开启危险报警闪光灯，利用车辆惯性把车滑行到路边安全位置，再踩下制动停车。",
+        "tags": [
+          "发动机熄火"
+        ],
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "knowledgePointId": "km4-c3-kp04",
+        "knowledgePoint": "发动机熄火",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0131",
+        "type": "single",
+        "stem": "车辆在湿滑路面发生侧滑时，正确的处置方法是什么？",
+        "options": [
+          "松抬加速踏板，向侧滑方向适度转动方向盘修正",
+          "立即踩死制动踏板",
+          "向侧滑相反方向猛打方向盘",
+          "加大油门摆脱侧滑"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "侧滑时车轮已失去附着，踩死制动或反向猛打方向会加剧失控。应松抬加速踏板，使驱动轮恢复附着，并向车尾滑动的方向适度转动方向盘，让车身与行驶方向重新一致，再缓慢回正。",
+        "tags": [
+          "侧滑"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c3-kp05",
+        "knowledgePoint": "侧滑",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0132",
+        "type": "judge",
+        "stem": "车辆发生侧滑时，应当向侧滑的相反方向转动方向盘。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "侧滑时向相反方向打方向会使车辆进一步旋转，形成甩尾甚至原地打转。正确做法是向车尾滑动的方向，也就是侧滑方向转动方向盘，使前轮指向车辆实际行进方向，待恢复抓地后再回正。",
+        "tags": [
+          "侧滑"
+        ],
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "knowledgePointId": "km4-c3-kp05",
+        "knowledgePoint": "侧滑",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0133",
+        "type": "multiple",
+        "stem": "车辆发生侧滑后，下列处置措施正确的有哪些？",
+        "options": [
+          "松抬加速踏板，不要继续加油",
+          "向侧滑方向适度转动方向盘",
+          "车身回正后缓慢回打方向",
+          "立即紧急制动使车辆停下"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "侧滑处置的关键是减小驱动力、顺着侧滑方向修正、恢复后再缓慢回正。紧急制动会使车轮抱死，彻底失去侧向附着力，导致车辆旋转失控，是侧滑后最忌讳的动作。",
+        "tags": [
+          "侧滑"
+        ],
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "knowledgePointId": "km4-c3-kp05",
+        "knowledgePoint": "侧滑",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0134",
+        "type": "single",
+        "stem": "后轮发生侧滑时，方向盘应当向哪个方向转动？",
+        "options": [
+          "向车尾滑动的方向",
+          "向车头偏移的方向",
+          "保持方向盘不动",
+          "先左后右来回摆动"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "后轮侧滑时车尾向一侧甩出，前轮需要指向车辆实际前进的方向才能恢复稳定，因此方向盘应向车尾滑动的方向转动。修正时幅度要适度，车身回正后及时回打方向，避免修正过度。",
+        "tags": [
+          "侧滑"
+        ],
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "knowledgePointId": "km4-c3-kp05",
+        "knowledgePoint": "侧滑",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0135",
+        "type": "judge",
+        "stem": "冰雪路面车辆发生侧滑时，向侧滑方向转动方向盘是正确的处置方法。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "无论何种路面，侧滑时都应向车尾滑动的方向适度转向，使前轮指向车辆实际行进方向。冰雪路面附着力低，修正动作更要轻柔、幅度更小，同时松抬加速踏板，避免驱动力再次引发打滑。",
+        "tags": [
+          "侧滑",
+          "冰雪路面"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km4-c3-kp05",
+        "knowledgePoint": "侧滑",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0136",
+        "type": "multiple",
+        "stem": "车辆出现甩尾时，下列做法正确的有哪些？",
+        "options": [
+          "松抬加速踏板，减小驱动力",
+          "向甩尾方向适度修正方向",
+          "避免急踩制动",
+          "加大油门让车尾甩回"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "甩尾本质是后轮失去侧向附着，减小驱动力有助于恢复抓地，向甩尾方向修正可让车身重新对齐，急踩制动则会使情况恶化。加大油门只会让后轮继续打滑，甩尾更加严重。",
+        "tags": [
+          "侧滑"
+        ],
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "knowledgePointId": "km4-c3-kp05",
+        "knowledgePoint": "侧滑",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0137",
+        "type": "single",
+        "stem": "车辆不慎驶入水中，车内人员应当怎样做？",
+        "options": [
+          "保持镇定，解开安全带，在水未淹没车窗前迅速开窗或破窗逃生",
+          "等车完全沉底后再想办法",
+          "立即用力推开车门",
+          "在车内等待救援"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "车辆入水后会逐渐下沉，车门因水压很难推开。应保持镇定，迅速解开安全带，在车窗尚未被水淹没时打开车窗或使用安全锤击碎侧窗玻璃逃生，越早离开车辆生还机会越大。",
+        "tags": [
+          "落水自救"
+        ],
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "knowledgePointId": "km4-c3-kp06",
+        "knowledgePoint": "落水自救",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0138",
+        "type": "judge",
+        "stem": "车辆落水后应立即用力推开车门逃生。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "车辆入水后车外水压远大于车内，车门被水压紧紧顶住，很难推开。应优先打开或击碎侧窗玻璃逃生，若车门已能推开说明水压接近平衡，此时也应迅速离开，不可在车内等待。",
+        "tags": [
+          "落水自救"
+        ],
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "knowledgePointId": "km4-c3-kp06",
+        "knowledgePoint": "落水自救",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0139",
+        "type": "multiple",
+        "stem": "车辆落水后，下列自救方法正确的有哪些？",
+        "options": [
+          "在车窗被淹没前迅速打开车窗逃生",
+          "使用安全锤击碎侧窗玻璃",
+          "逃生时先解开安全带",
+          "等车辆完全沉底后再尝试开门"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "落水自救的关键是争取时间，应在水淹没车窗前开窗或用安全锤击碎侧窗，并先解开安全带以免被束缚。车辆完全沉底后水压更大、视线更差、氧气更少，逃生难度大幅增加。",
+        "tags": [
+          "落水自救"
+        ],
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "knowledgePointId": "km4-c3-kp06",
+        "knowledgePoint": "落水自救",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0140",
+        "type": "single",
+        "stem": "车辆发生翻车事故时，车内人员应当怎样保护自己？",
+        "options": [
+          "双手抱头，身体尽量贴近座椅，避免被抛出车外",
+          "立即解开安全带跳车",
+          "把头伸出车窗观察",
+          "用力撑住车顶"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "翻车过程中最大危险是被抛出车外或头部撞击车体。应系紧安全带，双手抱头，身体尽量贴近座椅靠背，减少身体在车内的摆动。行驶中解开安全带或把头伸出窗外都会造成严重伤害。",
+        "tags": [
+          "翻车"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条、第七十六条",
+        "knowledgePointId": "km4-c3-kp07",
+        "knowledgePoint": "翻车",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0141",
+        "type": "single",
+        "stem": "行驶中发现发动机舱冒烟起火，正确的做法是什么？",
+        "options": [
+          "立即靠边停车、熄火、疏散人员，用灭火器从缝隙处喷射",
+          "继续行驶到维修店",
+          "立即完全打开引擎盖查看",
+          "用水浇发动机舱"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "车辆自燃应第一时间靠边停车、关闭发动机并疏散车内人员。打开引擎盖会涌入大量空气使火势迅速扩大，应只开一条缝隙用灭火器向内喷射。燃油和电气起火不能用水扑救。",
+        "tags": [
+          "车辆自燃"
+        ],
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "knowledgePointId": "km4-c3-kp08",
+        "knowledgePoint": "车辆自燃",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0142",
+        "type": "judge",
+        "stem": "发动机舱起火时，应立即完全打开引擎盖以便灭火。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "完全打开引擎盖会让大量空气涌入，火势瞬间扩大并可能烧伤人员。正确做法是先关闭发动机和电源，从引擎盖缝隙或格栅处用灭火器向火源根部喷射，同时疏散人员并报警。",
+        "tags": [
+          "车辆自燃"
+        ],
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "knowledgePointId": "km4-c3-kp08",
+        "knowledgePoint": "车辆自燃",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0143",
+        "type": "multiple",
+        "stem": "车辆发生自燃时，下列处置措施正确的有哪些？",
+        "options": [
+          "立即靠边停车并关闭发动机、切断电源",
+          "迅速疏散车内人员到安全地带",
+          "用灭火器对准火焰根部喷射",
+          "继续行驶寻找水源灭火"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "自燃处置要先停车熄火断电、疏散人员，再用灭火器对准火焰根部喷射，并拨打报警电话。继续行驶会使火势在气流助燃下迅速蔓延，还可能引燃油箱造成爆炸。",
+        "tags": [
+          "车辆自燃"
+        ],
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "knowledgePointId": "km4-c3-kp08",
+        "knowledgePoint": "车辆自燃",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0144",
+        "type": "single",
+        "stem": "使用车载灭火器扑救初期火灾时，喷射方向应当对准哪里？",
+        "options": [
+          "火焰根部",
+          "火焰顶部",
+          "火焰中部",
+          "火场上方的烟雾"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "火焰根部是燃烧物的着火点，也是可燃物与氧气反应最剧烈的区域，对准根部喷射才能有效隔绝氧气、切断燃烧。喷向火焰上部或烟雾只会浪费灭火剂，火势很快复燃。",
+        "tags": [
+          "车辆自燃",
+          "灭火器"
+        ],
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "knowledgePointId": "km4-c3-kp08",
+        "knowledgePoint": "车辆自燃",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0145",
+        "type": "judge",
+        "stem": "使用灭火器灭火时，应对准火焰的最上端喷射。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "灭火的有效部位是火焰根部而不是火苗顶部。对准根部喷射才能覆盖燃烧物表面、隔绝氧气并降低温度。对准上部只能暂时压制火苗，灭火剂耗尽后极易复燃。",
+        "tags": [
+          "灭火器"
+        ],
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "knowledgePointId": "km4-c3-kp09",
+        "knowledgePoint": "灭火器",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0146",
+        "type": "multiple",
+        "stem": "碰撞事故已经不可避免时，下列保护措施正确的有哪些？",
+        "options": [
+          "双手紧握方向盘，两臂夹紧身体",
+          "尽量保持身体后靠，头部贴近头枕",
+          "提醒乘员抓稳扶好",
+          "松开方向盘跳车逃生"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "碰撞瞬间应保持身体稳定，双手握紧方向盘、两臂夹紧，头部贴近头枕以减轻颈椎损伤，并提醒乘员抓稳。行驶中跳车会造成更严重的摔伤和碾压，绝不可取。",
+        "tags": [
+          "碰撞防护"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条、第七十六条",
+        "knowledgePointId": "km4-c3-kp10",
+        "knowledgePoint": "碰撞防护",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0147",
+        "type": "single",
+        "stem": "车辆正面碰撞不可避免时，驾驶人应当怎样做？",
+        "options": [
+          "握紧方向盘，身体后靠贴紧座椅，避免头部前冲",
+          "低头伏在方向盘上",
+          "侧身躲避",
+          "松开安全带跳车"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "正面碰撞时身体会因惯性猛烈前冲，应握紧方向盘、身体后靠贴紧座椅靠背，让安全带和座椅吸收冲击能量，头部贴近头枕减少颈部甩动。低头伏在方向盘上会使头部直接撞击转向柱。",
+        "tags": [
+          "碰撞防护"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条、第七十六条",
+        "knowledgePointId": "km4-c3-kp10",
+        "knowledgePoint": "碰撞防护",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0148",
+        "type": "judge",
+        "stem": "碰撞不可避免时，驾驶人应双手紧握方向盘、两臂夹紧身体以保持稳定。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "紧握方向盘并夹紧双臂可以限制身体在碰撞瞬间的摆动，避免胸部撞击转向柱、头部撞击前风窗。配合安全带的约束作用和头枕的支撑，能显著降低伤害程度，是标准防护姿势。",
+        "tags": [
+          "碰撞防护"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条、第七十六条",
+        "knowledgePointId": "km4-c3-kp10",
+        "knowledgePoint": "碰撞防护",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0149",
+        "type": "multiple",
+        "stem": "为减轻碰撞伤害，车内人员可以采取哪些措施？",
+        "options": [
+          "系好安全带并调整头枕高度",
+          "碰撞前双手抱头保护头部",
+          "提醒乘员坐稳并抓牢扶手",
+          "碰撞前解开安全带以便逃生"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "安全带和头枕是减轻碰撞伤害的关键装置，双手抱头可保护头部，提醒乘员抓牢能减少车内二次碰撞。碰撞前解开安全带会使人被抛出车外，是极其危险的做法。",
+        "tags": [
+          "碰撞防护"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第七十条、第七十六条",
+        "knowledgePointId": "km4-c3-kp10",
+        "knowledgePoint": "碰撞防护",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0150",
+        "type": "single",
+        "stem": "行驶中加速踏板被脚垫卡住导致车速无法降低，应当怎样处置？",
+        "options": [
+          "挂入空挡切断动力，踩下制动踏板减速，靠边停车",
+          "持续踩踏加速踏板尝试松开",
+          "立即拉紧驻车制动",
+          "打开车门跳车"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "加速踏板卡滞时，应迅速挂入空挡切断动力传递，同时踩下制动踏板减速并靠边停车。挂空挡后发动机转速可能升高但车速会下降，切勿反复踩踏踏板或直接跳车，那样反而会失去控制。",
+        "tags": [
+          "突发故障"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第五十二条",
+        "knowledgePointId": "km4-c3-kp11",
+        "knowledgePoint": "突发故障",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0151",
+        "type": "single",
+        "stem": "在高速公路上高速行驶时轮胎突然爆裂，最重要的处置要点是什么？",
+        "options": [
+          "稳住方向，缓慢减速，避免紧急制动",
+          "立即紧急制动",
+          "急打方向靠向路肩",
+          "加速通过"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "高速爆胎时车辆会出现强烈跑偏和抖动，稳住方向是第一位，随后通过松抬加速踏板缓慢减速。紧急制动会使车辆横滑甚至翻车，急打方向则可能撞向护栏或相邻车道车辆。",
+        "tags": [
+          "爆胎",
+          "高速公路"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第七十八条、第八十条",
+        "knowledgePointId": "km4-c3-kp01",
+        "knowledgePoint": "爆胎",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0152",
+        "type": "judge",
+        "stem": "高速公路上爆胎后，应立即在行车道内停车更换轮胎。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "在行车道内停车换胎极其危险，后车高速驶来难以避让。爆胎后应握稳方向缓慢减速，将车停到应急车道或路肩，开启危险报警闪光灯，在来车方向150米外设置警告标志，人员撤到护栏外。",
+        "tags": [
+          "爆胎",
+          "高速公路"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第七十八条、第八十条",
+        "knowledgePointId": "km4-c3-kp01",
+        "knowledgePoint": "爆胎",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0153",
+        "type": "multiple",
+        "stem": "高速公路上车辆突发故障，下列处置措施正确的有哪些？",
+        "options": [
+          "尽量将车停到应急车道",
+          "开启危险报警闪光灯",
+          "在来车方向150米以外设置警告标志",
+          "让乘员留在车内等待救援"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "高速故障停车应尽量靠应急车道，开启危险报警闪光灯并在车后150米外设置警告标志。乘员必须迅速转移到护栏外安全地带，留在车内一旦被后车追尾会造成严重伤亡。",
+        "tags": [
+          "高速公路"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第七十八条、第八十条",
+        "knowledgePointId": "km4-c3-kp12",
+        "knowledgePoint": "高速公路",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0154",
+        "type": "single",
+        "stem": "行驶中车辆持续向左跑偏，需要不断向右修正方向，可能的原因是什么？",
+        "options": [
+          "左右轮胎气压不一致或制动拖滞、四轮定位失准",
+          "发动机功率下降",
+          "空调制冷不足",
+          "刮水器老化"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "车辆持续跑偏通常与左右轮胎气压不均、单侧制动拖滞或四轮定位参数失准有关，这些都会使两侧行驶阻力不同。应及时到维修站检查，长期跑偏会加剧轮胎磨损并影响操控安全。",
+        "tags": [
+          "突发故障"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第五十二条",
+        "knowledgePointId": "km4-c3-kp11",
+        "knowledgePoint": "突发故障",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0155",
+        "type": "judge",
+        "stem": "行驶中发现车辆跑偏，可以继续长距离行驶，等方便时再检查。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "跑偏说明轮胎、制动或悬架系统存在异常，继续行驶会加剧轮胎偏磨，还可能在制动或高速时突然失稳。应尽快在安全地点停车检查，确认原因并排除故障后再继续行驶。",
+        "tags": [
+          "突发故障"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第五十二条",
+        "knowledgePointId": "km4-c3-kp11",
+        "knowledgePoint": "突发故障",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0156",
+        "type": "multiple",
+        "stem": "车辆出现下列哪些异常时，应立即停车检查？",
+        "options": [
+          "制动踏板明显变软或行程变长",
+          "方向盘突然变得异常沉重或抖动剧烈",
+          "轮胎发出有节奏的异响",
+          "车内音响音质变差"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "制动踏板异常、转向沉重抖动、轮胎有节奏异响都直接关系到行车安全，可能是制动系统泄漏、转向助力失效或轮毂轴承损坏，必须立即停车检查。音响音质与行车安全无关。",
+        "tags": [
+          "突发故障"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第五十二条",
+        "knowledgePointId": "km4-c3-kp11",
+        "knowledgePoint": "突发故障",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0157",
+        "type": "single",
+        "stem": "在坡道上停车后车辆出现后溜，应当怎样处置？",
+        "options": [
+          "立即踩下制动踏板，拉紧驻车制动，必要时利用路边障碍物",
+          "猛打方向躲避",
+          "打开车门跳车",
+          "加速冲上坡道"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "坡道溜车时应迅速踩下制动踏板并拉紧驻车制动，若仍无法停住，可缓慢转向利用路肩或护栏摩擦减速。跳车会造成摔伤并被车辆碾压，加速冲坡则可能撞击前方车辆或行人。",
+        "tags": [
+          "溜车"
+        ],
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "knowledgePointId": "km4-c3-kp13",
+        "knowledgePoint": "溜车",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0158",
+        "type": "judge",
+        "stem": "坡道溜车时，应猛拉驻车制动器使车辆立即停住。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "猛拉驻车制动会使后轮瞬间抱死，车辆在坡道上发生横向滑移甚至甩尾。应踩下制动踏板并平缓拉紧驻车制动，逐步降低车速。若制动失效，可利用路边障碍物或护栏摩擦消耗动能。",
+        "tags": [
+          "溜车"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km4-c3-kp13",
+        "knowledgePoint": "溜车",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0159",
+        "type": "multiple",
+        "stem": "坡道溜车时，可以采取哪些措施？",
+        "options": [
+          "迅速踩下制动踏板",
+          "平缓拉紧驻车制动",
+          "必要时利用路边障碍物摩擦减速",
+          "立即打开车门跳车"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "溜车处置以尽快恢复制动力为目标，踩下制动踏板、平缓拉紧驻车制动、必要时借助路边障碍物摩擦减速都是有效手段。跳车会使人失去保护，被溜动的车辆碾压，后果极为严重。",
+        "tags": [
+          "溜车"
+        ],
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "knowledgePointId": "km4-c3-kp13",
+        "knowledgePoint": "溜车",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0160",
+        "type": "single",
+        "stem": "行驶中听到车轮处有金属摩擦声，同时方向发抖，应当怎样做？",
+        "options": [
+          "立即减速，选择安全地点停车检查",
+          "加速行驶使异响消失",
+          "继续行驶到目的地",
+          "反复踩制动试探"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "车轮处的金属摩擦声和方向抖动可能是轮毂轴承损坏、制动片磨尽或车轮螺栓松动，继续行驶可能导致车轮脱落。应立即减速并在安全地点停车检查，必要时联系救援拖车。",
+        "tags": [
+          "突发故障"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第五十二条",
+        "knowledgePointId": "km4-c3-kp11",
+        "knowledgePoint": "突发故障",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0161",
+        "type": "single",
+        "stem": "行驶中前方突然出现障碍物，应当怎样处置？",
+        "options": [
+          "保持镇定，先减速，在确认安全的前提下转向避让",
+          "立即猛打方向躲避",
+          "闭眼踩死制动",
+          "加速从障碍物旁冲过"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "突然出现障碍物时，猛打方向容易导致车辆失控或与相邻车道车辆碰撞。应首先踩制动减速，降低撞击能量，在确认侧后方安全的前提下再适度转向避让，优先保证车辆和人员安全。",
+        "tags": [
+          "紧急避险"
+        ],
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "knowledgePointId": "km4-c3-kp14",
+        "knowledgePoint": "紧急避险",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0162",
+        "type": "single",
+        "stem": "行车中行人突然从路侧横穿，正确的做法是什么？",
+        "options": [
+          "立即减速，必要时停车让行，不鸣喇叭催促",
+          "急打方向绕过行人",
+          "加速抢在行人前通过",
+          "紧贴行人身后通过"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "行人突然横穿时行为难以预测，可能出现折返或停顿。应立即减速并做好停车准备，必要时停车让行。急打方向会波及其他车道，加速抢行和贴身通过都可能直接撞击行人。",
+        "tags": [
+          "紧急避险"
+        ],
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "knowledgePointId": "km4-c3-kp14",
+        "knowledgePoint": "紧急避险",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0163",
+        "type": "multiple",
+        "stem": "遇到突发险情时，驾驶人应遵循哪些基本原则？",
+        "options": [
+          "先控制方向，再控制车速",
+          "先保证人身安全，再考虑车辆和财物",
+          "保持冷静，迅速判断，果断处置",
+          "优先保护车辆避免受损"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "突发险情处置的基本原则是先稳住方向、再减速，先保人身安全、再顾及车辆财物，并保持冷静果断操作。把保护车辆放在首位会延误避险时机，可能导致更严重的人员伤亡。",
+        "tags": [
+          "紧急避险"
+        ],
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "knowledgePointId": "km4-c3-kp14",
+        "knowledgePoint": "紧急避险",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0164",
+        "type": "single",
+        "stem": "行车中突然有牲畜窜入车道，应当怎样做？",
+        "options": [
+          "减速慢行，必要时停车避让，不鸣喇叭惊吓牲畜",
+          "加速从其前方通过",
+          "持续鸣喇叭驱赶",
+          "紧贴牲畜通过"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "牲畜受惊后行动方向无法预测，鸣喇叭会使其更加惊慌乱窜。应减速慢行并做好停车准备，与牲畜保持距离，待其离开车道后再缓慢通过，切不可加速抢行或贴近通过。",
+        "tags": [
+          "紧急避险"
+        ],
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "knowledgePointId": "km4-c3-kp14",
+        "knowledgePoint": "紧急避险",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0165",
+        "type": "multiple",
+        "stem": "前方车辆货物突然散落到路面，应当怎样做？",
+        "options": [
+          "提前减速，观察散落物分布后再决定行驶路线",
+          "开启危险报警闪光灯提醒后车",
+          "与散落物保持距离，避免碾压尖锐物体",
+          "加速从散落物中穿过"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "货物散落会形成不规则障碍，尖锐物还可能刺破轮胎。应提前减速、开启危险报警闪光灯提醒后车，并观察散落物分布选择安全路线绕行。加速穿行极易撞击或碾压散落物造成失控。",
+        "tags": [
+          "紧急避险"
+        ],
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "knowledgePointId": "km4-c3-kp14",
+        "knowledgePoint": "紧急避险",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0166",
+        "type": "single",
+        "stem": "夜间会车时对方持续使用远光灯造成眩目，应当怎样做？",
+        "options": [
+          "减速靠右行驶，视线右移看路面右侧边缘，必要时停车",
+          "也打开远光灯对射",
+          "闭眼短暂通过",
+          "加速尽快完成会车"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "被远光灯眩目后短时间内几乎看不清路面，应减速靠右行驶，把视线移向右侧路缘以避开强光，必要时停车等待对方通过。用远光灯对射会使双方都看不见，加速会车更是危险。",
+        "tags": [
+          "夜间行车"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十八条、第五十八条",
+        "knowledgePointId": "km4-c3-kp15",
+        "knowledgePoint": "夜间行车",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0167",
+        "type": "multiple",
+        "stem": "高速公路上遇前方发生事故，下列做法正确的有哪些？",
+        "options": [
+          "提前减速，开启危险报警闪光灯",
+          "注意观察后方来车，防止被追尾",
+          "不要占用应急车道，为救援车辆让路",
+          "停在事故现场附近下车围观"
+        ],
+        "answer": [
+          0,
+          1,
+          2
+        ],
+        "explain": "遇前方事故应提前减速并开启危险报警闪光灯，观察后方车流避免被追尾，同时保持应急车道畅通供救援使用。在事故现场附近停车围观极易引发二次事故并阻碍救援。",
+        "tags": [
+          "高速公路",
+          "紧急避险"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第七十八条、第八十条",
+        "knowledgePointId": "km4-c3-kp12",
+        "knowledgePoint": "高速公路",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0168",
+        "type": "single",
+        "stem": "发现与前车距离迅速缩短、可能追尾时，最有效的措施是什么？",
+        "options": [
+          "立即踩下制动踏板减速，同时观察后方避免被追尾",
+          "急打方向变道",
+          "鸣喇叭提醒前车",
+          "松开方向盘"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "追尾风险出现时应第一时间制动减速，缩短的制动距离越短越好，同时通过后视镜观察后方，防止后车同时追尾。急打方向可能导致与相邻车道车辆碰撞或自身失控，鸣喇叭并不能缩短距离。",
+        "tags": [
+          "紧急避险"
+        ],
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "knowledgePointId": "km4-c3-kp14",
+        "knowledgePoint": "紧急避险",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0169",
+        "type": "single",
+        "stem": "车辆失控冲向路肩时，应当怎样处置？",
+        "options": [
+          "握稳方向盘，缓慢修正方向，避免急打方向造成翻车",
+          "猛打方向回到车道",
+          "紧急制动并拉驻车制动",
+          "加速冲过路肩"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "车辆冲向路肩时路面附着力差异大，猛打方向或紧急制动都会使车辆侧滑翻车。应握稳方向盘，缓慢小幅度修正，让车辆平稳回到车道，同时松抬加速踏板逐步降低车速。",
+        "tags": [
+          "紧急避险"
+        ],
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "knowledgePointId": "km4-c3-kp14",
+        "knowledgePoint": "紧急避险",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0170",
+        "type": "single",
+        "stem": "山区道路遇落石或塌方，应当怎样做？",
+        "options": [
+          "立即减速，必要时停车，观察山体情况后快速通过或掉头撤离",
+          "鸣喇叭提醒山体避免落石",
+          "停在山体正下方观察",
+          "加速从落石区冲过"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "落石和塌方往往伴随山体不稳定，停在山体下方极其危险。应立即减速观察，若前方已无法通行应及时掉头撤离；通过时保持警惕并快速驶离，切勿在危险区域停留。",
+        "tags": [
+          "山区道路",
+          "紧急避险"
+        ],
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "knowledgePointId": "km4-c3-kp16",
+        "knowledgePoint": "山区道路",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0311",
+        "type": "judge",
+        "stem": "高速行驶中前轮爆胎时，应立即猛踩制动并大幅转向路边。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "爆胎后车辆会突然跑偏，猛刹和急转容易导致失控，应握稳方向并平稳减速。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "前轮爆胎"
+        ],
+        "knowledgePointId": "km4-c3-kp17",
+        "knowledgePoint": "前轮爆胎",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0312",
+        "type": "single",
+        "stem": "高速行驶中前轮突然爆胎，第一步应做什么？",
+        "options": [
+          "立即拉紧手刹",
+          "双手握稳方向盘保持方向稳定",
+          "猛打方向驶向路边",
+          "闭眼等待车辆停下"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "前轮爆胎会明显影响转向，先保持方向稳定才能避免车辆冲出车道。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "前轮爆胎"
+        ],
+        "knowledgePointId": "km4-c3-kp17",
+        "knowledgePoint": "前轮爆胎",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0313",
+        "type": "judge",
+        "stem": "轮胎爆裂后应通过稳定方向、逐渐收油和轻柔制动降低车速。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "平缓减少动力和速度可避免重心突变，让驾驶人更容易控制车辆。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "爆胎处置"
+        ],
+        "knowledgePointId": "km4-c3-kp18",
+        "knowledgePoint": "爆胎处置",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0314",
+        "type": "single",
+        "stem": "车辆爆胎后准备停车时，应怎样使用制动？",
+        "options": [
+          "轻缓间歇制动",
+          "立即踩到底",
+          "只拉手刹",
+          "连续急打方向"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "轻柔制动可以避免车辆在失去部分轮胎支撑时发生旋转和侧翻。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "爆胎处置"
+        ],
+        "knowledgePointId": "km4-c3-kp18",
+        "knowledgePoint": "爆胎处置",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0315",
+        "type": "judge",
+        "stem": "发现制动踏板突然失去制动力时，应连续踩踏制动踏板并逐级减挡。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "多次制动可能建立残余压力，配合降挡利用发动机制动可逐渐降低车速。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "制动失效"
+        ],
+        "knowledgePointId": "km4-c3-kp19",
+        "knowledgePoint": "制动失效",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0316",
+        "type": "single",
+        "stem": "下坡途中制动突然失效，较合理的组合措施是什么？",
+        "options": [
+          "立即熄火并挂空挡",
+          "高速冲向避险车道入口前才减速",
+          "抢入低速挡并合理使用驻车制动",
+          "打开车门跳车"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "发动机制动、逐步驻车制动和寻找避险车道可共同降低速度。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "制动失效"
+        ],
+        "knowledgePointId": "km4-c3-kp19",
+        "knowledgePoint": "制动失效",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0317",
+        "type": "judge",
+        "stem": "车辆制动失效时，可以一次性猛拉紧驻车制动，让后轮立即抱死。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "突然锁死车轮会造成侧滑，应逐步施加驻车制动并配合降挡和方向控制。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "制动失效"
+        ],
+        "knowledgePointId": "km4-c3-kp19",
+        "knowledgePoint": "制动失效",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0318",
+        "type": "single",
+        "stem": "制动失效时，方向控制的首要目标是什么？",
+        "options": [
+          "立即冲向对向车道",
+          "保持车辆稳定并寻找安全减速空间",
+          "关掉发动机转向",
+          "撞击任意障碍物"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "先控制方向和选择安全通道，才能减少撞击速度和次生事故。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "制动失效"
+        ],
+        "knowledgePointId": "km4-c3-kp19",
+        "knowledgePoint": "制动失效",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0319",
+        "type": "judge",
+        "stem": "转向系统突然失效时，应降低车速并尽量保持直线，寻找安全地点停车。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "转向能力下降时，速度越低越容易控制车辆并减少冲出道路的风险。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "转向失效"
+        ],
+        "knowledgePointId": "km4-c3-kp20",
+        "knowledgePoint": "转向失效",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0320",
+        "type": "single",
+        "stem": "行驶中转向突然变得很重且车辆难以修正，应怎样处理？",
+        "options": [
+          "缓慢减速并安全停车",
+          "继续加速",
+          "猛拉手刹",
+          "反复大幅转向"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "转向系统异常时应降低负荷，避免高速下继续强行操控。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "转向失效"
+        ],
+        "knowledgePointId": "km4-c3-kp20",
+        "knowledgePoint": "转向失效",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0321",
+        "type": "multiple",
+        "stem": "前方突然出现障碍物且两侧都有车辆时，优先采取哪些措施？",
+        "options": [
+          "握稳方向",
+          "平稳制动",
+          "立即大幅转向",
+          "猛拉驻车制动"
+        ],
+        "answer": [
+          0,
+          1
+        ],
+        "explain": "保持方向稳定并制动可以减小碰撞速度，邻车道有车时急转会制造新的碰撞。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "紧急避障"
+        ],
+        "knowledgePointId": "km4-c3-kp21",
+        "knowledgePoint": "紧急避障",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0322",
+        "type": "judge",
+        "stem": "动物突然闯入道路时，应先减速并避免高速急转冲入相邻车道。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "降低碰撞速度通常比盲目急转更能控制后果，尤其相邻车道可能有其他车辆。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "动物避让"
+        ],
+        "knowledgePointId": "km4-c3-kp22",
+        "knowledgePoint": "动物避让",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0323",
+        "type": "single",
+        "stem": "夜间有动物突然进入车道，优先处置是什么？",
+        "options": [
+          "制动减速并保持车辆稳定",
+          "连续远光照射并加速",
+          "立即驶入对向车道",
+          "关闭灯光"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "制动能直接降低碰撞能量，连续远光和关闭灯光都不能替代减速。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "动物避让"
+        ],
+        "knowledgePointId": "km4-c3-kp22",
+        "knowledgePoint": "动物避让",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0324",
+        "type": "judge",
+        "stem": "车辆发生甩尾时，应保持制动踏板踩到底并持续大幅反打方向。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "猛烈制动和过度反打会加剧失稳，通常应平稳收油并适度修正方向。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "侧滑处置"
+        ],
+        "knowledgePointId": "km4-c3-kp23",
+        "knowledgePoint": "侧滑处置",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0325",
+        "type": "single",
+        "stem": "后轮出现侧滑时，合理的原则是什么？",
+        "options": [
+          "向相反方向猛打",
+          "立即拉手刹",
+          "向车尾滑出方向适度修正方向",
+          "加速扩大侧滑"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "适度向车尾滑出方向修正有助于车辆恢复稳定，操作应柔和。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "侧滑处置"
+        ],
+        "knowledgePointId": "km4-c3-kp23",
+        "knowledgePoint": "侧滑处置",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0326",
+        "type": "judge",
+        "stem": "前轮发生侧滑时，应大幅增加转向角并继续加速。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "前轮失去抓地时继续加剧转向和动力会使车辆无法响应，应缓和输入等待抓地恢复。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "侧滑处置"
+        ],
+        "knowledgePointId": "km4-c3-kp23",
+        "knowledgePoint": "侧滑处置",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0327",
+        "type": "single",
+        "stem": "前轮侧滑导致转向响应变差时，应怎样做？",
+        "options": [
+          "继续加速",
+          "逐渐收油并减小转向输入",
+          "立刻猛踩制动",
+          "拉紧手刹"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "减小动力和转向负荷，让前轮重新获得抓地，才能恢复方向控制。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "侧滑处置"
+        ],
+        "knowledgePointId": "km4-c3-kp23",
+        "knowledgePoint": "侧滑处置",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0328",
+        "type": "judge",
+        "stem": "发生水滑时，应迅速收油并保持方向稳定，待轮胎重新接触路面。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "水膜使轮胎失去抓地，平稳操作能缩短失稳时间并减少旋转风险。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "水滑处置"
+        ],
+        "knowledgePointId": "km4-c3-kp24",
+        "knowledgePoint": "水滑处置",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0329",
+        "type": "single",
+        "stem": "车辆高速通过积水后方向发飘，最应避免什么？",
+        "options": [
+          "急加速和急转向",
+          "松开加速踏板",
+          "稳住方向盘",
+          "逐渐降低速度"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "水滑状态下突然输入动力或转向会进一步突破抓地极限。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "水滑处置"
+        ],
+        "knowledgePointId": "km4-c3-kp24",
+        "knowledgePoint": "水滑处置",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0330",
+        "type": "judge",
+        "stem": "加速踏板卡住时，应关闭发动机前先寻找安全停车条件，并持续控制方向。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "关闭发动机可能影响转向助力和制动助力，应先稳定车辆并选择安全位置停车。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "加速踏板故障"
+        ],
+        "knowledgePointId": "km4-c3-kp25",
+        "knowledgePoint": "加速踏板故障",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0331",
+        "type": "single",
+        "stem": "加速踏板突然无法回位时，较安全的处置是什么？",
+        "options": [
+          "继续高速行驶观察",
+          "立即拉紧手刹",
+          "踩制动并挂入空挡或逐级降挡，寻找安全处停车",
+          "把脚放在踏板上方"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "切断动力并制动可降低车速，拉动手刹过猛可能导致后轮锁死。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "加速踏板故障"
+        ],
+        "knowledgePointId": "km4-c3-kp25",
+        "knowledgePoint": "加速踏板故障",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0332",
+        "type": "judge",
+        "stem": "连续下坡后制动器出现焦味和制动力下降，应寻找安全地点停车冷却。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "持续制动会造成热衰减，继续行驶可能导致制动力严重不足。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "制动热衰减"
+        ],
+        "knowledgePointId": "km4-c3-kp26",
+        "knowledgePoint": "制动热衰减",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0333",
+        "type": "single",
+        "stem": "长下坡后制动效果明显下降，应怎样处理？",
+        "options": [
+          "加速利用风冷",
+          "降低车速并安全停车冷却",
+          "继续重踩制动",
+          "用水立即浇制动盘"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "制动器过热时应停止继续施加高负荷，立即浇水还可能导致部件变形。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "制动热衰减"
+        ],
+        "knowledgePointId": "km4-c3-kp26",
+        "knowledgePoint": "制动热衰减",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0334",
+        "type": "judge",
+        "stem": "发动机在车辆行驶中熄火，应保持方向稳定并利用剩余制动逐步停车。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "熄火后动力和助力可能下降，应立即控制方向和速度，避免继续进入复杂路段。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "发动机熄火"
+        ],
+        "knowledgePointId": "km4-c3-kp04",
+        "knowledgePoint": "发动机熄火",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0335",
+        "type": "single",
+        "stem": "行驶中发动机突然熄火，应怎样做？",
+        "options": [
+          "稳住方向并逐步驶向安全地点停车",
+          "立即锁死方向",
+          "反复大幅转向",
+          "继续长时间滑行到目的地"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "保持方向并减速停车能避免失去动力后继续驶入危险区域。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "发动机熄火"
+        ],
+        "knowledgePointId": "km4-c3-kp04",
+        "knowledgePoint": "发动机熄火",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0336",
+        "type": "judge",
+        "stem": "发动机舱起火时，应完全打开机盖后大量泼水，以便立即散热。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "完全打开机盖会让大量空气进入并加剧燃烧，应先停车熄火、疏散人员并用灭火器从缝隙处理。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "车辆起火"
+        ],
+        "knowledgePointId": "km4-c3-kp27",
+        "knowledgePoint": "车辆起火",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0337",
+        "type": "single",
+        "stem": "发现发动机舱冒烟并闻到焦味，应怎样做？",
+        "options": [
+          "继续行驶寻找维修店",
+          "完全打开机盖观察",
+          "停车熄火、疏散人员并报警求援",
+          "浇汽油灭火"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "车辆火灾可能迅速扩大，优先保障人员安全并切断电源和燃油供给。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "车辆起火"
+        ],
+        "knowledgePointId": "km4-c3-kp27",
+        "knowledgePoint": "车辆起火",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0338",
+        "type": "judge",
+        "stem": "发现燃油泄漏时，应立即远离火源并禁止启动车辆。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "燃油蒸气和明火接触可能发生爆燃，必须消除点火源并求助专业人员。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "燃油泄漏"
+        ],
+        "knowledgePointId": "km4-c3-kp28",
+        "knowledgePoint": "燃油泄漏",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0339",
+        "type": "single",
+        "stem": "车辆底部持续漏油且周围有焦味，应怎样处理？",
+        "options": [
+          "再次点火检查",
+          "停车熄火、远离车辆并报警",
+          "吸烟等待救援",
+          "继续行驶到加油站"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "燃油泄漏与热源可能形成爆燃风险，人员应先撤离到安全区域。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "燃油泄漏"
+        ],
+        "knowledgePointId": "km4-c3-kp28",
+        "knowledgePoint": "燃油泄漏",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0340",
+        "type": "judge",
+        "stem": "车辆落水后应保持冷静，尽快解开安全带并寻找可逃生出口。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "保持冷静和安全带解除是逃生前提，水压和视线变化会压缩操作时间。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "车辆落水"
+        ],
+        "knowledgePointId": "km4-c3-kp29",
+        "knowledgePoint": "车辆落水",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0341",
+        "type": "single",
+        "stem": "车辆落水后车门因水压难以打开，应优先考虑什么？",
+        "options": [
+          "破窗或等待合适时机从可开启通道逃生",
+          "留在车内等待水退",
+          "继续启动发动机",
+          "打开所有车窗后立刻返回"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "水压会阻止车门开启，应优先寻找车窗或破窗工具等可行出口。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "车辆落水"
+        ],
+        "knowledgePointId": "km4-c3-kp29",
+        "knowledgePoint": "车辆落水",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0342",
+        "type": "judge",
+        "stem": "车辆发生侧翻时，未系安全带更容易造成人员被抛出和二次伤害。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "安全带能在翻滚中限制人体运动，降低被抛出车外的风险。",
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "tags": [
+          "翻车防护"
+        ],
+        "knowledgePointId": "km4-c3-kp30",
+        "knowledgePoint": "翻车防护",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0343",
+        "type": "single",
+        "stem": "车辆侧翻停稳后，车内人员首先应怎样做？",
+        "options": [
+          "立即解开安全带回滚",
+          "点燃照明物找手机",
+          "确认自身和他人伤情并稳定身体再撤离",
+          "晃动车辆"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "先判断伤情和周围风险，避免撤离过程中再次受伤。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "翻车防护"
+        ],
+        "knowledgePointId": "km4-c3-kp30",
+        "knowledgePoint": "翻车防护",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0344",
+        "type": "judge",
+        "stem": "安全气囊弹出后，乘员仍可能受到擦伤或冲击，应接受必要检查。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "气囊高速展开可能造成面部和胸部冲击，碰撞后的伤情需要专业评估。",
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "tags": [
+          "安全气囊"
+        ],
+        "knowledgePointId": "km4-c3-kp31",
+        "knowledgePoint": "安全气囊",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0345",
+        "type": "single",
+        "stem": "碰撞后安全气囊已展开，驾驶人下一步应关注什么？",
+        "options": [
+          "立即重新启动高速离开",
+          "车辆起火、漏油和人员伤情",
+          "拆除所有气囊",
+          "继续驾驶到目的地"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "碰撞后可能存在燃油泄漏、电路故障和隐藏伤情，应先确认安全。",
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "tags": [
+          "安全气囊"
+        ],
+        "knowledgePointId": "km4-c3-kp31",
+        "knowledgePoint": "安全气囊",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0346",
+        "type": "judge",
+        "stem": "发生故障停车后应立即开启危险报警闪光灯，提醒后方车辆注意。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "危险报警闪光灯能提高故障车辆的可见性，但还应按规定设置警告标志。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "故障警示"
+        ],
+        "knowledgePointId": "km4-c3-kp32",
+        "knowledgePoint": "故障警示",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0347",
+        "type": "single",
+        "stem": "车辆在普通道路故障停车后，除开启危险报警闪光灯外还应做什么？",
+        "options": [
+          "按规定设置警告标志",
+          "关闭全部灯光",
+          "让乘员站在车后",
+          "拆除号牌"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "警告标志能把警示范围提前，给后方驾驶人更多反应时间。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "故障警示"
+        ],
+        "knowledgePointId": "km4-c3-kp32",
+        "knowledgePoint": "故障警示",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0348",
+        "type": "judge",
+        "stem": "车辆无法移动时，人员应尽量撤离到护栏外等安全区域，避免留在行车道内。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "车辆停在行车道会增加二次碰撞风险，人员应尽快离开车流。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "人员撤离"
+        ],
+        "knowledgePointId": "km4-c3-kp33",
+        "knowledgePoint": "人员撤离",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0349",
+        "type": "single",
+        "stem": "高速公路上车辆故障且停在应急车道，人员应站在哪里？",
+        "options": [
+          "车辆后方车道内",
+          "车头前方车道内",
+          "护栏外安全区域",
+          "中央分隔带边缘"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "人员留在车边容易被失控车辆撞击，应撤至护栏外并保持观察。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "人员撤离"
+        ],
+        "knowledgePointId": "km4-c3-kp33",
+        "knowledgePoint": "人员撤离",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0350",
+        "type": "multiple",
+        "stem": "车辆突发故障时，以下哪些属于优先安全动作？",
+        "options": [
+          "控制方向",
+          "降低车速",
+          "站在车道内招手",
+          "立即强行掉头"
+        ],
+        "answer": [
+          0,
+          1
+        ],
+        "explain": "先控制方向和速度，避免造成新的交通冲突，再选择安全地点停车。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "突发故障原则"
+        ],
+        "knowledgePointId": "km4-c3-kp34",
+        "knowledgePoint": "突发故障原则",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0351",
+        "type": "judge",
+        "stem": "轮胎突然漏气但仍能保持方向时，应平稳减速并寻找安全地点更换或救援。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "继续高速行驶会损伤轮胎和轮毂，也可能引发更严重的失稳。",
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "tags": [
+          "轮胎漏气"
+        ],
+        "knowledgePointId": "km4-c3-kp35",
+        "knowledgePoint": "轮胎漏气",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0352",
+        "type": "single",
+        "stem": "行驶中胎压快速下降但车辆尚可控，应怎样做？",
+        "options": [
+          "继续高速行驶",
+          "急转驶入人行道",
+          "平稳减速并安全停车检查",
+          "反复急踩制动"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "平稳减速可以避免轮胎脱圈和车辆失控，停车后再评估维修。",
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "tags": [
+          "轮胎漏气"
+        ],
+        "knowledgePointId": "km4-c3-kp35",
+        "knowledgePoint": "轮胎漏气",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0353",
+        "type": "judge",
+        "stem": "方向突然被拉向一侧时，应先握稳方向盘并降低车速，排除横风和轮胎问题。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "车辆跑偏可能来自爆胎、路面和横风，降低速度后更容易控制并判断原因。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "车辆跑偏"
+        ],
+        "knowledgePointId": "km4-c3-kp36",
+        "knowledgePoint": "车辆跑偏",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0354",
+        "type": "single",
+        "stem": "行驶中车辆持续向右跑偏，正确做法是什么？",
+        "options": [
+          "持续向左猛打方向",
+          "稳住方向并寻找安全地点停车检查",
+          "加速抵住跑偏",
+          "立即拉手刹"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "稳定方向并减速检查，可避免过度修正造成车辆摆动。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "车辆跑偏"
+        ],
+        "knowledgePointId": "km4-c3-kp36",
+        "knowledgePoint": "车辆跑偏",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km4-0355",
+        "type": "multiple",
+        "stem": "紧急情况下保障安全的通用原则包括哪些？",
+        "options": [
+          "先控制方向和车速",
+          "优先避免二次事故",
+          "盲目急转",
+          "停车在行车道内休息"
+        ],
+        "answer": [
+          0,
+          1
+        ],
+        "explain": "危机处置应先稳定车辆，再寻找安全停靠与撤离方案，避免形成新的危险。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "紧急处置原则"
+        ],
+        "knowledgePointId": "km4-c3-kp37",
+        "knowledgePoint": "紧急处置原则",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      }
+    ],
+    "knowledgePoints": [
+      {
+        "id": "km4-c3-kp01",
+        "title": "爆胎"
+      },
+      {
+        "id": "km4-c3-kp02",
+        "title": "制动失灵"
+      },
+      {
+        "id": "km4-c3-kp03",
+        "title": "转向失控"
+      },
+      {
+        "id": "km4-c3-kp04",
+        "title": "发动机熄火"
+      },
+      {
+        "id": "km4-c3-kp05",
+        "title": "侧滑"
+      },
+      {
+        "id": "km4-c3-kp06",
+        "title": "落水自救"
+      },
+      {
+        "id": "km4-c3-kp07",
+        "title": "翻车"
+      },
+      {
+        "id": "km4-c3-kp08",
+        "title": "车辆自燃"
+      },
+      {
+        "id": "km4-c3-kp09",
+        "title": "灭火器"
+      },
+      {
+        "id": "km4-c3-kp10",
+        "title": "碰撞防护"
+      },
+      {
+        "id": "km4-c3-kp11",
+        "title": "突发故障"
+      },
+      {
+        "id": "km4-c3-kp12",
+        "title": "高速公路"
+      },
+      {
+        "id": "km4-c3-kp13",
+        "title": "溜车"
+      },
+      {
+        "id": "km4-c3-kp14",
+        "title": "紧急避险"
+      },
+      {
+        "id": "km4-c3-kp15",
+        "title": "夜间行车"
+      },
+      {
+        "id": "km4-c3-kp16",
+        "title": "山区道路"
+      },
+      {
+        "id": "km4-c3-kp17",
+        "title": "前轮爆胎"
+      },
+      {
+        "id": "km4-c3-kp18",
+        "title": "爆胎处置"
+      },
+      {
+        "id": "km4-c3-kp19",
+        "title": "制动失效"
+      },
+      {
+        "id": "km4-c3-kp20",
+        "title": "转向失效"
+      },
+      {
+        "id": "km4-c3-kp21",
+        "title": "紧急避障"
+      },
+      {
+        "id": "km4-c3-kp22",
+        "title": "动物避让"
+      },
+      {
+        "id": "km4-c3-kp23",
+        "title": "侧滑处置"
+      },
+      {
+        "id": "km4-c3-kp24",
+        "title": "水滑处置"
+      },
+      {
+        "id": "km4-c3-kp25",
+        "title": "加速踏板故障"
+      },
+      {
+        "id": "km4-c3-kp26",
+        "title": "制动热衰减"
+      },
+      {
+        "id": "km4-c3-kp27",
+        "title": "车辆起火"
+      },
+      {
+        "id": "km4-c3-kp28",
+        "title": "燃油泄漏"
+      },
+      {
+        "id": "km4-c3-kp29",
+        "title": "车辆落水"
+      },
+      {
+        "id": "km4-c3-kp30",
+        "title": "翻车防护"
+      },
+      {
+        "id": "km4-c3-kp31",
+        "title": "安全气囊"
+      },
+      {
+        "id": "km4-c3-kp32",
+        "title": "故障警示"
+      },
+      {
+        "id": "km4-c3-kp33",
+        "title": "人员撤离"
+      },
+      {
+        "id": "km4-c3-kp34",
+        "title": "突发故障原则"
+      },
+      {
+        "id": "km4-c3-kp35",
+        "title": "轮胎漏气"
+      },
+      {
+        "id": "km4-c3-kp36",
+        "title": "车辆跑偏"
+      },
+      {
+        "id": "km4-c3-kp37",
+        "title": "紧急处置原则"
+      }
+    ]
+  }
+}

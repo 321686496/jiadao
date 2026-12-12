@@ -1,0 +1,34 @@
+# 工具缓存 / 临时目录
+.chrome-*/
+.agents/
+.trae/
+.chrome-profile/
+*.log
+
+# 根目录临时产物
+=1
+api_screenshot.png
+api_test.png
+embed_probe.html
+
+# 依赖与构建产物
+node_modules/
+oh_modules/
+.hvigor/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+
+# 探针 / 调试临时目录
+_probe*/
+_scene_*/
+_sfjs/
+_shots/
+_calib/
+thumbs/
+
+# IDE
+.idea/
+*.iml
+.vscode/

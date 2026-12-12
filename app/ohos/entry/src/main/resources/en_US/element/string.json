@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Jiadao · Learn to Drive"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Jiadao · 3D driving simulator"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "Jiadao"
+    }
+  ]
+}

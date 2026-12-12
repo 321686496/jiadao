@@ -1,0 +1,23 @@
+[
+  {
+    "id": "cadillac_ct5",
+    "file": "cadillac_ct5.glb",
+    "length": 4.92,
+    "yaw": 0,
+    "cockpit": { "driverX": 0.34, "eyeY": 1.06, "eyeZ": -0.05 }
+  },
+  {
+    "id": "audi_a8_d4",
+    "file": "audi_a8_d4.glb",
+    "length": 5.14,
+    "yaw": 0,
+    "cockpit": { "driverX": 0.34, "eyeY": 1.12, "eyeZ": -0.10 }
+  },
+  {
+    "id": "vw_passat_b8",
+    "file": "vw_passat_b8.glb",
+    "length": 4.77,
+    "yaw": 0,
+    "cockpit": { "driverX": 0.34, "eyeY": 1.06, "eyeZ": -0.12 }
+  }
+]

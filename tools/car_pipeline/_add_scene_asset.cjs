@@ -1,0 +1,1 @@
+const fs=require('fs');const p='app/pubspec.yaml';let s=fs.readFileSync(p,'utf8').replace(/\r\n/g,'\n');const line='    - assets/scenes/driving_school/\n';if(!s.includes(line)){const marker='    - assets/data/\n';if(!s.includes(marker))throw new Error('pubspec marker');s=s.replace(marker,marker+line);fs.writeFileSync(p,s);}console.log('pubspec scenes ok');

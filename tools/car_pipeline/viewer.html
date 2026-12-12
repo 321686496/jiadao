@@ -1,0 +1,199 @@
+﻿<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>html,body{margin:0;background:transparent;overflow:hidden}canvas{display:block}</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
+import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+const W = 1800, H = 1140;
+const canvas = document.getElementById('c');
+canvas.width = W; canvas.height = H;
+const renderer = new THREE.WebGLRenderer({canvas, antialias:true, alpha:true, preserveDrawingBuffer:true});
+renderer.setPixelRatio(1);
+renderer.setSize(W, H, false);
+renderer.setClearColor(0x000000, 0);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.02;
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+
+const scene = new THREE.Scene();
+const pmrem = new THREE.PMREMGenerator(renderer);
+scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+
+const key = new THREE.DirectionalLight(0xfff2dc, 2.7);
+key.position.set(-4, 8, -3);
+key.castShadow = true;
+key.shadow.mapSize.set(1024, 1024);
+key.shadow.camera.left = -6; key.shadow.camera.right = 6;
+key.shadow.camera.top = 6; key.shadow.camera.bottom = -6;
+key.shadow.bias = -0.0005;
+scene.add(key);
+const fill = new THREE.DirectionalLight(0x9cc7ff, 1.2);
+fill.position.set(5, 4, 5);
+scene.add(fill);
+const rim = new THREE.DirectionalLight(0xffffff, 1.4);
+rim.position.set(2, 3, -6);
+scene.add(rim);
+scene.add(new THREE.HemisphereLight(0xcfe4ff, 0x1d2328, 1.1));
+
+const ground = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), new THREE.ShadowMaterial({color:0x000000, opacity:0.30}));
+ground.rotation.x = -Math.PI/2;
+ground.position.y = 0.004;
+ground.receiveShadow = true;
+scene.add(ground);
+
+const camera = new THREE.PerspectiveCamera(26, W/H, 0.05, 300);
+const loader = new GLTFLoader();
+const draco = new DRACOLoader();
+draco.setDecoderPath('./node_modules/three/examples/jsm/libs/draco/');
+loader.setDRACOLoader(draco);
+loader.setMeshoptDecoder(MeshoptDecoder);
+
+let pivot, car, bbox, size;
+const glassMeshes = [];
+const steeringMeshes = [];
+const originalMaterials = new Map();
+let lastYaw = 0;
+
+window.loadModel = async (url, opts={}) => {
+  const gltf = await loader.loadAsync(url);
+  car = gltf.scene;
+  pivot = new THREE.Group();
+  pivot.add(car);
+  scene.add(pivot);
+  lastYaw = opts.yaw || 0;
+  pivot.rotation.y = lastYaw;
+  car.traverse(o => {
+    if (!o.isMesh) return;
+    o.castShadow = true; o.receiveShadow = true;
+    const ms = Array.isArray(o.material) ? o.material : [o.material];
+    for (const m of ms) if (m) originalMaterials.set(m, m);
+    if (ms.some(m => m && /glass|window/i.test(m.name || ''))) glassMeshes.push(o);
+    if (/steering/i.test(o.name || '')) steeringMeshes.push(o);
+  });
+  if (opts.hide) {
+    const re = new RegExp(opts.hide, 'i');
+    car.traverse(o => { if (o.isMesh && re.test(o.name || '')) o.visible = false; });
+  }
+  pivot.updateMatrixWorld(true);
+  bbox = new THREE.Box3().setFromObject(pivot);
+  if (opts.length) {
+    const dim = bbox.getSize(new THREE.Vector3());
+    const axis = Math.max(dim.x, dim.z);
+    if (axis > 0) { pivot.scale.setScalar(opts.length / axis); pivot.updateMatrixWorld(true); bbox = new THREE.Box3().setFromObject(pivot); }
+  }
+  const c = bbox.getCenter(new THREE.Vector3());
+  pivot.position.set(-c.x, -bbox.min.y, -c.z);
+  pivot.updateMatrixWorld(true);
+  bbox = new THREE.Box3().setFromObject(pivot);
+  size = bbox.getSize(new THREE.Vector3());
+  window.info = {min: bbox.min.toArray(), max: bbox.max.toArray(), size: size.toArray(), yaw: lastYaw};
+  return window.info;
+};
+
+window.meshList = () => {
+  const THREE2 = THREE;
+  const out = [];
+  car.traverse(o => {
+    if (!o.isMesh) return;
+    const b = new THREE2.Box3().setFromObject(o);
+    const c = b.getCenter(new THREE2.Vector3());
+    const s = b.getSize(new THREE2.Vector3());
+    const ms = Array.isArray(o.material) ? o.material : [o.material];
+    out.push({name:o.name, mats:ms.map(m=>m&&m.name), visible:o.visible,
+      c:[+c.x.toFixed(2),+c.y.toFixed(2),+c.z.toFixed(2)], s:[+s.x.toFixed(2),+s.y.toFixed(2),+s.z.toFixed(2)]});
+  });
+  return out;
+};
+
+window.setMeshVisible = (name, visible) => {
+  car.traverse(o => { if (o.isMesh && o.name === name) o.visible = visible; });
+};
+
+window.setGroupVisible = (re, visible) => {
+  const rx = new RegExp(re, 'i');
+  car.traverse(o => { if (o.isMesh && rx.test(o.name)) o.visible = visible; });
+};
+
+window.renderView = (mode='chase', opts={}) => {
+  const {driverX=0.34, eyeY=1.08, eyeZ=0.12, pitch=0.13, fov=57, hideSteering=true, hideGlass=true, distanceScale=1.0} = opts;
+  for (const m of glassMeshes) m.visible = !hideGlass;
+  if (hideSteering) for (const m of steeringMeshes) m.visible = false; else for (const m of steeringMeshes) m.visible = true;
+  pivot.updateMatrixWorld(true);
+  bbox = new THREE.Box3().setFromObject(pivot);
+  size = bbox.getSize(new THREE.Vector3());
+  const center = bbox.getCenter(new THREE.Vector3());
+  const radius = size.length()*0.5;
+  if (mode === 'top') {
+    camera.fov = 24;
+    camera.up.set(0,0,-1);
+    const dist = radius / Math.sin(THREE.MathUtils.degToRad(camera.fov*0.5)) * 1.18;
+    camera.position.set(center.x, dist, center.z + 0.0001);
+    camera.lookAt(center.x, 0, center.z);
+  } else if (mode === 'cockpit') {
+    camera.fov = fov;
+    camera.up.set(0,1,0);
+    const eye = new THREE.Vector3(center.x + (opts.driverSide === 'right' ? -driverX : driverX), eyeY, center.z + eyeZ);
+    const target = new THREE.Vector3(eye.x, eye.y - Math.tan(pitch) * 10, eye.z + 10);
+    camera.position.copy(eye);
+    camera.lookAt(target);
+  } else {
+    camera.fov = 26;
+    camera.up.set(0,1,0);
+    const target = new THREE.Vector3(center.x, Math.max(0.45, size.y*0.42), center.z);
+    const dist = radius / Math.sin(THREE.MathUtils.degToRad(camera.fov*0.5)) * 1.10 * distanceScale;
+    const dir = mode === 'rear'
+      ? new THREE.Vector3(0, 0.31, -1).normalize()
+      : mode === 'hero'
+        ? new THREE.Vector3(0.82, 0.30, 1).normalize()
+        : new THREE.Vector3(-0.28, 0.34, -1).normalize();
+    camera.position.copy(target).addScaledVector(dir, dist);
+    camera.lookAt(target);
+  }
+  camera.updateProjectionMatrix();
+  renderer.render(scene, camera);
+  return true;
+};
+
+window.bboxExtentPixels = () => {
+  const pts = [];
+  for (const x of [bbox.min.x, bbox.max.x])
+    for (const y of [bbox.min.y, bbox.max.y])
+      for (const z of [bbox.min.z, bbox.max.z]) {
+        const v = new THREE.Vector3(x, y, z).project(camera);
+        pts.push({ x: (v.x * 0.5 + 0.5) * W, y: (-v.y * 0.5 + 0.5) * H });
+      }
+  const xs = pts.map(p => p.x), ys = pts.map(p => p.y);
+  return { x: Math.min(...xs), y: Math.min(...ys), w: Math.max(...xs) - Math.min(...xs), h: Math.max(...ys) - Math.min(...ys) };
+};
+
+window.snapshot = (r) => {
+  const c = document.createElement('canvas'); c.width = r.w; c.height = r.h;
+  const ctx = c.getContext('2d');
+  ctx.drawImage(canvas, r.x, r.y, r.w, r.h, 0, 0, r.w, r.h);
+  return c.toDataURL('image/png');
+};
+
+window.alphaBounds = (threshold=8) => {
+  const c = document.createElement('canvas'); c.width=W; c.height=H;
+  const ctx = c.getContext('2d'); ctx.clearRect(0,0,W,H); ctx.drawImage(canvas,0,0);
+  const d = ctx.getImageData(0,0,W,H).data;
+  let minX=W,minY=H,maxX=-1,maxY=-1;
+  for (let y=0;y<H;y++){ for (let x=0;x<W;x++){ const a=d[(y*W+x)*4+3]; if (a>threshold){ if(x<minX)minX=x; if(x>maxX)maxX=x; if(y<minY)minY=y; if(y>maxY)maxY=y; } } }
+  return {x:minX,y:minY,w:maxX-minX+1,h:maxY-minY+1};
+};
+window.__ready = true;
+</script>
+</body>
+</html>

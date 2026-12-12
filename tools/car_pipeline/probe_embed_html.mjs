@@ -1,0 +1,11 @@
+import fs from 'node:fs';
+const uid = process.argv[2] || '04925f2cea0c4090a58d13d88e3f16d9';
+const url = `https://sketchfab.com/models/${uid}/embed?autostart=1&ui_infos=0&ui_controls=0&ui_stop=0`;
+const r = await fetch(url, { headers: { 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36' } });
+console.log('embed', r.status, r.headers.get('content-type'));
+const html = await r.text();
+console.log('html bytes', html.length);
+fs.writeFileSync('embed_probe.html', html);
+const idx = html.indexOf('prefetchedData');
+console.log('prefetched idx', idx);
+if (idx >= 0) console.log(html.slice(idx - 120, idx + 600));

@@ -1,0 +1,142 @@
+/** 统计座舱图各关键区域的透明率与亮度，用于自动挑选驾驶员眼位。 */
+async function cockpitStats(buf) {
+  const { data, info } = await sharp(buf).ensureAlpha().raw().toBuffer({ resolveWithObject: true });
+  const region = (x0, y0, x1, y1) => {
+    let n = 0, clear = 0, solid = 0, lum = 0;
+    const xa = Math.round(info.width * x0), xb = Math.round(info.width * x1);
+    const ya = Math.round(info.height * y0), yb = Math.round(info.height * y1);
+    for (let y = ya; y < yb; y++) {
+      for (let x = xa; x < xb; x++) {
+        const i = (y * info.width + x) * 4;
+        const a = data[i + 3];
+        n++;
+        if (a < 8) clear++;
+        else { solid++; lum += (data[i] + data[i + 1] + data[i + 2]) / 3; }
+      }
+    }
+    return { clear: n ? clear / n : 0, solid: n ? solid / n : 0, lum: solid ? lum / solid : 0 };
+  };
+  return {
+    wind: region(0.24, 0.10, 0.76, 0.46),
+    dash: region(0.12, 0.60, 0.88, 0.96),
+    roof: region(0.20, 0.00, 0.80, 0.08),
+    sideL: region(0.00, 0.10, 0.12, 0.86),
+    sideR: region(0.88, 0.10, 1.00, 0.86),
+    all: region(0, 0, 1, 1),
+  };
+}
+
+async function materialIndex(page) {
+  const mats = await page.evaluate(() => new Promise((r) => window.__api.getMaterialList((e, v) => r(v))));
+  const nodes = await page.evaluate(() => new Promise((r) => window.__api.getNodeMap((e, v) => r(v))));
+  const byMat = new Map();
+  const seen = new Set();
+  (function walk(n) {
+    if (!n || typeof n !== 'object' || seen.has(n)) return;
+    seen.add(n);
+    if (n.materialID && n.instanceID !== undefined) {
+      if (!byMat.has(n.materialID)) byMat.set(n.materialID, new Set());
+      byMat.get(n.materialID).add(n.instanceID);
+    }
+    for (const k of Object.keys(n)) {
+      const v = n[k];
+      if (v && typeof v === 'object') walk(v);
+    }
+  })(nodes);
+  return { mats, byMat };
+}
+
+const hideOne = (page, id) => page.evaluate((id) => new Promise((r) => window.__api.hide(id, () => r())), id);
+const showOne = (page, id) => page.evaluate((id) => new Promise((r) => window.__api.show(id, () => r())), id);
+
+async function hideNamed(page, names, log, label = 'hidden') {
+  if (!names || !names.length) return [];
+  const { mats, byMat } = await materialIndex(page);
+  const exact = mats.filter((m) => names.includes(m.name));
+  const fuzzy = mats.filter((m) => !names.includes(m.name) && names.some((n) => m.name.toLowerCase().includes(String(n).toLowerCase())));
+  const chosen = [...exact, ...fuzzy];
+  for (const m of chosen) for (const id of byMat.get(m.id) || []) await hideOne(page, id);
+  if (chosen.length) await sleep(500);
+  log(`${label}=${chosen.map((m) => m.name).join(',') || 'none'}`);
+  return chosen.map((m) => m.name);
+}
+
+/**
+ * 优先使用模型里明确的玻璃材质名。没有名称时，按“挡风玻璃变透明、
+ * 但仪表台不能被一起删掉”的增量规则自动识别。A6 这类原生玻璃已透明的模型直接跳过。
+ */
+async function hideGlass(page, car, log) {
+  if (car.glassMaterials && car.glassMaterials.length) return hideNamed(page, car.glassMaterials, log, 'glass');
+  const baseBuf = await shot(page, 800, 360, 600);
+  const base = await cockpitStats(baseBuf);
+  if (base.wind.clear > 0.20) {
+    log(`glass=native-transparent ${(base.wind.clear * 100).toFixed(1)}%`);
+    return [];
+  }
+  const { mats, byMat } = await materialIndex(page);
+  const results = [];
+  for (const m of mats) {
+    const ids = byMat.get(m.id);
+    if (!ids || !ids.size) continue;
+    for (const id of ids) await hideOne(page, id);
+    await sleep(280);
+    const st = await cockpitStats(await shot(page, 800, 360, 420));
+    results.push({ m, ids: [...ids], jump: st.wind.clear - base.wind.clear, dashDrop: base.dash.solid - st.dash.solid, clear: st.wind.clear });
+    for (const id of ids) await showOne(page, id);
+    await sleep(140);
+  }
+  results.sort((a, b) => b.jump - a.jump);
+  const top = results.length ? results[0].jump : 0;
+  const viable = results.filter((r) => r.jump > Math.max(0.035, top * 0.35) && r.dashDrop < 0.12);
+  const chosen = viable.sort((a, b) => b.jump - a.jump).slice(0, 2);
+  for (const r of chosen) for (const id of r.ids) await hideOne(page, id);
+  await sleep(450);
+  log(`glass=${chosen.map((r) => r.m.name).join(',') || 'none'} base=${(base.wind.clear * 100).toFixed(1)}% jump=${chosen.map((r) => (r.jump * 100).toFixed(1)).join('/') || '0'}`);
+  return chosen.map((r) => r.m.name);
+}
+
+function cockpitEye(C, front, right, scale, groundZ, car, lonF, eyeH, driverX) {
+  const lonOff = lonF * car.length / scale;
+  const latOff = -driverX / scale;
+  return [
+    C[0] + front[0] * lonOff + right[0] * latOff,
+    C[1] + front[1] * lonOff + right[1] * latOff,
+    groundZ + eyeH / scale,
+  ];
+}
+
+/** 多机位评分：要求挡风玻璃有透视、仪表台保留、两侧 A 柱不过度缺失。 */
+async function pickCockpit(page, car, C, front, right, scale, groundZ, log) {
+  const cp = car.cockpit || {};
+  const driverX = cp.driverX ?? 0.36;
+  const h = car.height || 1.5;
+  const lonSet = new Set([-0.30, -0.22, -0.14, -0.06, 0.02]);
+  if (Number.isFinite(cp.eyeZ)) lonSet.add(cp.eyeZ);
+  const heightSet = new Set([h * 0.66, h * 0.75, h * 0.84]);
+  if (Number.isFinite(cp.eyeY)) heightSet.add(cp.eyeY);
+  const candidates = [];
+  await setShadow(false);
+  await setFov(page, 66);
+  for (const lonF of [...lonSet].sort((a, b) => a - b)) {
+    for (const eyeH of [...heightSet].sort((a, b) => a - b)) {
+      const eye = cockpitEye(C, front, right, scale, groundZ, car, lonF, eyeH, driverX);
+      const look = v3.add(eye, v3.add(v3.mul(front, 6), v3.mul(UP, -0.6)));
+      await setCam(page, eye, look, 320);
+      const st = await cockpitStats(await shot(page, 800, 360, 430));
+      const wind = st.wind.clear, dash = st.dash.solid, overall = st.all.solid;
+      const sides = Math.min(1, st.sideL.solid + st.sideR.solid);
+      let score = 2.6 * wind + 2.0 * dash + 0.45 * sides + 0.25 * st.roof.solid;
+      score -= 1.7 * Math.max(0, 0.55 - dash);
+      score -= 1.1 * Math.max(0, 0.10 - wind);
+      if (overall > 0.985) score -= 0.8;
+      if (overall < 0.04) score -= 1.2;
+      score -= 0.10 * Math.abs(lonF - (cp.eyeZ ?? -0.08)) / 0.2;
+      candidates.push({ lonF, eyeH, eye, look, score, st });
+    }
+  }
+  candidates.sort((a, b) => b.score - a.score);
+  const best = candidates[0];
+  log(`cockpit lon=${best.lonF.toFixed(2)} eye=${best.eyeH.toFixed(2)} score=${best.score.toFixed(2)} wind=${(best.st.wind.clear * 100).toFixed(0)}% dash=${(best.st.dash.solid * 100).toFixed(0)}%`);
+  log(`  runner-up lon=${candidates[1].lonF.toFixed(2)} eye=${candidates[1].eyeH.toFixed(2)} score=${candidates[1].score.toFixed(2)} wind=${(candidates[1].st.wind.clear * 100).toFixed(0)}% dash=${(candidates[1].st.dash.solid * 100).toFixed(0)}%`);
+  return { best, candidates, driverX };
+}

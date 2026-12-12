@@ -1,0 +1,1 @@
+const fs=require('fs');const p='tools/car_pipeline/selection.json';let cars=JSON.parse(fs.readFileSync(p,'utf8'));for(const c of cars){if(c.id==='merc_e300'){c.glassMaterials=['glass_invisible','flanje_e_class_glass','flanje_e_class_glass_tinted'];c.cockpit={driverX:.36,eyeY:1.25,eyeZ:-.04};}}fs.writeFileSync(p,JSON.stringify(cars,null,2)+'\n');

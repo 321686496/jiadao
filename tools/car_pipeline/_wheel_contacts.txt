@@ -1,0 +1,59 @@
+  /// 车外轮胎接触印：前轮随方向盘偏转，胎纹随轮速滚动。
+  void _drawWheelContacts(Canvas canvas, SimCamera cam, SimCarSprites sprites) {
+    final sh = math.sin(engine.heading), ch = math.cos(engine.heading);
+    P3 w(double lx, double lz) =>
+        P3(engine.x + ch * lx + sh * lz, .018, engine.z - sh * lx + ch * lz);
+
+    final halfTrack = sprites.widthMeters * .36;
+    final axle = sprites.lengthMeters * .30;
+    final rollPhase = engine.wheelSpin / (math.pi * 2);
+    for (final front in const [true, false]) {
+      for (final side in const [-1.0, 1.0]) {
+        final base = w(side * halfTrack, front ? -axle : axle);
+        final wheelHeading = engine.heading + (front ? engine.steer * 1.35 : 0);
+        final fs = math.sin(wheelHeading), fc = math.cos(wheelHeading);
+        const half = .29;
+        final a = P3(base.x + fs * half, .018, base.z + fc * half);
+        final b = P3(base.x - fs * half, .018, base.z - fc * half);
+        final pa = cam.project(a), pb = cam.project(b);
+        if (pa == null || pb == null) continue;
+        final depth = math.max(cam.depth(P3(base.x, 0, base.z)), .8);
+        final width = (.15 * cam.focal / depth).clamp(1.5, 12.0).toDouble();
+        canvas.drawLine(
+          pa,
+          pb,
+          Paint()
+            ..color = Colors.black.withOpacity(front ? .30 : .34)
+            ..strokeWidth = width
+            ..strokeCap = StrokeCap.round,
+        );
+        canvas.drawLine(
+          pa,
+          pb,
+          Paint()
+            ..color = Colors.white.withOpacity(.055)
+            ..strokeWidth = width * .28
+            ..strokeCap = StrokeCap.round,
+        );
+
+        // 胎纹：沿轮胎长度滚动，转向时整条纹路一起偏转
+        final tx = fc * .10, tz = -fs * .10;
+        for (var i = 0; i < 5; i++) {
+          final t = ((i / 5 + rollPhase) % 1.0) * 2 - 1;
+          final cx = base.x + fs * half * t;
+          final cz = base.z + fc * half * t;
+          final t1 = cam.project(P3(cx - tx, .02, cz - tz));
+          final t2 = cam.project(P3(cx + tx, .02, cz + tz));
+          if (t1 == null || t2 == null) continue;
+          canvas.drawLine(
+            t1,
+            t2,
+            Paint()
+              ..color = Colors.black.withOpacity(.14)
+              ..strokeWidth = math.max(1, width * .18),
+          );
+        }
+      }
+    }
+  }
+

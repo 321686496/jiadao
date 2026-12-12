@@ -1,0 +1,63 @@
+  void _drawSceneBackdrop(
+      Canvas canvas, Size size, double horizon, bool chase) {
+    final image = sceneArt?.hero;
+    if (image == null) return;
+    final iw = image.width.toDouble();
+    final ih = image.height.toDouble();
+    if (iw <= 0 || ih <= 0) return;
+    final dstH = size.width * ih / iw;
+    final yawShift = (engine.viewYawOffset / _viewYawLimit) * size.width * .10;
+    final travelShift = ((engine.x - engine.scene.startX) * .008).clamp(-18.0, 18.0);
+    final dst = Rect.fromLTWH(
+      -size.width * .02 + yawShift + travelShift,
+      horizon - dstH * .76,
+      size.width * 1.04,
+      dstH,
+    );
+    canvas.save();
+    canvas.clipRect(
+        Rect.fromLTWH(0, 0, size.width, horizon + size.height * .06));
+    canvas.drawImageRect(
+      image,
+      Rect.fromLTWH(0, 0, iw, ih),
+      dst,
+      Paint()
+        ..filterQuality = FilterQuality.high
+        ..colorFilter = ColorFilter.mode(
+            Color.fromARGB(chase ? 226 : 206, 255, 255, 255),
+            BlendMode.modulate),
+    );
+    canvas.restore();
+  }
+
+  void _drawSceneTopBackdrop(Canvas canvas, Size size) {
+    final image = sceneArt?.top;
+    if (image == null) return;
+    final iw = image.width.toDouble();
+    final ih = image.height.toDouble();
+    if (iw <= 0 || ih <= 0) return;
+    final srcAspect = iw / ih;
+    final dstAspect = size.width / size.height;
+    Rect src;
+    if (srcAspect > dstAspect) {
+      final sw = ih * dstAspect;
+      src = Rect.fromLTWH((iw - sw) / 2, 0, sw, ih);
+    } else {
+      final sh = iw / dstAspect;
+      src = Rect.fromLTWH(0, (ih - sh) / 2, iw, sh);
+    }
+    canvas.drawImageRect(
+      image,
+      src,
+      Offset.zero & size,
+      Paint()
+        ..filterQuality = FilterQuality.high
+        ..colorFilter = ColorFilter.mode(
+            const Color(0xE6FFFFFF), BlendMode.modulate),
+    );
+    canvas.drawRect(
+      Offset.zero & size,
+      Paint()..color = const Color(0x5C071016),
+    );
+  }
+

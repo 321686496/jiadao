@@ -1,0 +1,102 @@
+[
+  {
+    "id": "audi_a8_d4",
+    "scale": 0.010129607409514728,
+    "lengthUnits": 520.2570827226625,
+    "ok": true
+  },
+  {
+    "id": "audi_a6_c8",
+    "scale": 0.24035608199645553,
+    "lengthUnits": 21.010493922406635,
+    "ok": true
+  },
+  {
+    "id": "cadillac_ct5",
+    "scale": 0.024566779305278626,
+    "lengthUnits": 200.27045217697085,
+    "ok": true
+  },
+  {
+    "id": "vw_magotan_b8",
+    "scale": 100.55743194827546,
+    "lengthUnits": 0.04843003550950885,
+    "ok": true
+  },
+  {
+    "id": "vw_tiguan_l",
+    "scale": 70.12314135974056,
+    "lengthUnits": 0.06745276820578394,
+    "ok": true
+  },
+  {
+    "id": "merc_e300",
+    "scale": 1.0545172548428718,
+    "lengthUnits": 4.807887188868668,
+    "ok": true
+  },
+  {
+    "id": "porsche_911",
+    "scale": 98.7065120277378,
+    "lengthUnits": 0.04594428378469707,
+    "ok": true
+  },
+  {
+    "id": "volvo_xc60",
+    "scale": 0.9906049363919194,
+    "lengthUnits": 4.754670431135983,
+    "ok": true
+  },
+  {
+    "id": "toyota_camry",
+    "scale": 0.9751007562230434,
+    "lengthUnits": 5.00461103004596,
+    "ok": true
+  },
+  {
+    "id": "honda_accord",
+    "scale": 25.42957633997488,
+    "lengthUnits": 0.19583495742992468,
+    "ok": true
+  },
+  {
+    "id": "byd_han",
+    "scale": 0.9916694205994644,
+    "lengthUnits": 5.021834793483487,
+    "ok": true
+  },
+  {
+    "id": "bmw_m4_competition",
+    "ok": false,
+    "error": "page.evaluate: Error: Error: Request failed with status code 404\n    at Object.error (eval at evaluate (:370:30), <anonymous>:1:492)\n    at d.error (https://static.sketchfab.com/api/sketchfab-viewer-1.12.1.js:1:6327)\n    at d._initializeAPIEmbed (https://static.sketchfab.com/api/sketchfab-viewer-1.12.1.js:1:5260)"
+  },
+  {
+    "id": "bmw_m4_f82",
+    "ok": false,
+    "error": "side render failed"
+  },
+  {
+    "id": "audi_rs7",
+    "scale": 0.14195353352937387,
+    "lengthUnits": 33.539143983441775,
+    "ok": true
+  },
+  {
+    "id": "audi_r8",
+    "scale": 0.06818933359496006,
+    "lengthUnits": 62.12115263013931,
+    "ok": true
+  },
+  {
+    "id": "vw_golf_mk2",
+    "scale": 0.05846228905962529,
+    "lengthUnits": 65.23863607376248,
+    "ok": true
+  },
+  {
+    "id": "tesla_model3",
+    "scale": 0.0037478237260918637,
+    "lengthUnits": 1220.975247086057,
+    "ok": true
+  }
+]

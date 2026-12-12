@@ -1,0 +1,2465 @@
+{
+  "subject": 1,
+  "chapter": {
+    "id": "km1-c4",
+    "title": "机动车驾驶证与违法记分",
+    "questions": [
+      {
+        "id": "km1-0201",
+        "type": "single",
+        "stem": "机动车驾驶人的道路交通安全违法行为记分周期为多长时间？",
+        "options": [
+          "6个月",
+          "12个月",
+          "24个月",
+          "36个月"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "《机动车驾驶证申领和使用规定》明确，道路交通安全违法行为记分周期为12个月，满分为12分，从机动车驾驶证初次领取之日起计算，而不是从每年1月1日起算。",
+        "tags": [
+          "记分周期"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp01",
+        "knowledgePoint": "记分周期",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0202",
+        "type": "single",
+        "stem": "机动车驾驶人在一个记分周期内的记分满分是多少分？",
+        "options": [
+          "6分",
+          "9分",
+          "12分",
+          "24分"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "一个记分周期满分为12分。记分达到12分的，公安机关交通管理部门将扣留机动车驾驶证，驾驶人须参加学习和考试，考试合格后才能清除记分并领回驾驶证。",
+        "tags": [
+          "记分周期"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp01",
+        "knowledgePoint": "记分周期",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0203",
+        "type": "judge",
+        "stem": "机动车驾驶人的记分周期从每年1月1日起计算。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "记分周期为12个月，从机动车驾驶证初次领取之日起计算，并非按自然年度从1月1日起算。因此每位驾驶人的记分周期起止日期各不相同，应以驾驶证载明的初次领证日期为准。",
+        "tags": [
+          "记分周期"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp01",
+        "knowledgePoint": "记分周期",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0204",
+        "type": "single",
+        "stem": "饮酒后驾驶机动车的，一次记多少分？",
+        "options": [
+          "12分",
+          "3分",
+          "6分",
+          "9分"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "饮酒后驾驶机动车属于严重交通违法行为，一次记12分。同时还将处暂扣六个月机动车驾驶证，并处一千元以上二千元以下罚款，驾驶人须参加学习并重新考试科目一。",
+        "tags": [
+          "记分标准"
+        ],
+        "citation": "《道路交通安全法》第九十一条",
+        "knowledgePointId": "km1-c4-kp02",
+        "knowledgePoint": "记分标准",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0205",
+        "type": "judge",
+        "stem": "驾驶机动车不按交通信号灯指示通行（闯红灯）的，一次记6分。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "驾驶机动车不按交通信号灯指示通行属于六分违法行为。闯红灯会与横向放行车辆形成直接冲突，是路口伤亡事故的主要成因之一，因此记分分值较高。",
+        "tags": [
+          "记分标准"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp02",
+        "knowledgePoint": "记分标准",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0206",
+        "type": "single",
+        "stem": "驾驶与准驾车型不符的机动车，一次记多少分？",
+        "options": [
+          "3分",
+          "6分",
+          "9分",
+          "12分"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "驾驶与准驾车型不符的机动车一次记9分。不同准驾车型对应不同的车辆尺寸、载重和操作要求，驾驶人未取得相应资格就驾驶，安全风险和危害后果都明显更大。",
+        "tags": [
+          "记分标准"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp02",
+        "knowledgePoint": "记分标准",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0207",
+        "type": "single",
+        "stem": "驾驶故意遮挡、污损机动车号牌的机动车上道路行驶，一次记多少分？",
+        "options": [
+          "12分",
+          "3分",
+          "6分",
+          "9分"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "驾驶未悬挂号牌或者故意遮挡、污损号牌的机动车上道路行驶，一次记9分。号牌是识别车辆的重要标志，故意遮挡往往伴随逃避监管的意图，因此处罚和记分都较重。",
+        "tags": [
+          "记分标准"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp02",
+        "knowledgePoint": "记分标准",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0208",
+        "type": "single",
+        "stem": "驾驶机动车在高速公路或者城市快速路上违法停车的，一次记多少分？",
+        "options": [
+          "9分",
+          "12分",
+          "3分",
+          "6分"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "在高速公路、城市快速路上违法停车一次记9分。此类道路车速高、车流密集，违法停车会被后方车辆高速追尾，是造成群死群伤事故的严重隐患。",
+        "tags": [
+          "记分标准"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp02",
+        "knowledgePoint": "记分标准",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0209",
+        "type": "judge",
+        "stem": "驾驶机动车在高速公路上违法占用应急车道行驶的，一次记6分。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "在高速公路或城市快速路上违法占用应急车道行驶属于六分违法行为。应急车道是救护、消防和清障车辆的救援通道，被占用会直接延误伤员救治和事故处置。",
+        "tags": [
+          "记分标准"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp02",
+        "knowledgePoint": "记分标准",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0210",
+        "type": "single",
+        "stem": "驾驶机动车时拨打、接听手持电话的，一次记多少分？",
+        "options": [
+          "9分",
+          "1分",
+          "3分",
+          "6分"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "驾驶机动车拨打、接听手持电话一次记3分。接打电话会使驾驶人视线离开路面、单手操作方向盘，反应时间明显延长，是追尾和碰撞行人的常见诱因。",
+        "tags": [
+          "记分标准"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp02",
+        "knowledgePoint": "记分标准",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0211",
+        "type": "single",
+        "stem": "驾驶机动车不按规定使用灯光的，一次记多少分？",
+        "options": [
+          "3分",
+          "6分",
+          "9分",
+          "1分"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "不按规定使用灯光一次记1分。灯光是车辆之间传递意图和位置信息的重要方式，会车不变近光、变道不打转向灯都容易造成对方误判，引发碰撞。",
+        "tags": [
+          "记分标准"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp02",
+        "knowledgePoint": "记分标准",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0212",
+        "type": "single",
+        "stem": "驾驶机动车不按规定避让校车的，一次记多少分？",
+        "options": [
+          "3分",
+          "6分",
+          "12分",
+          "1分"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "不按规定避让校车一次记3分。校车上下学生时，儿童会在车辆周围突然走动，不避让或超越校车极易造成伤亡，法律因此设定了专门的让行义务和记分处罚。",
+        "tags": [
+          "记分标准"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp02",
+        "knowledgePoint": "记分标准",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0213",
+        "type": "single",
+        "stem": "驾驶机动车行经人行横道，不按规定减速、停车、避让行人的，一次记多少分？",
+        "options": [
+          "1分",
+          "3分",
+          "6分",
+          "12分"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "行经人行横道不按规定减速、停车、避让行人一次记3分。行人在人行横道内享有优先通行权，不礼让会直接威胁行人生命安全，属于典型的危险驾驶行为。",
+        "tags": [
+          "记分标准"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp02",
+        "knowledgePoint": "记分标准",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0214",
+        "type": "single",
+        "stem": "代替实际机动车驾驶人接受交通违法行为处罚和记分牟取经济利益的，一次记多少分？",
+        "options": [
+          "6分",
+          "9分",
+          "12分",
+          "3分"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "代替他人接受处罚和记分牟取经济利益，一次记12分。这种行为俗称买分卖分，严重破坏记分制度的教育约束作用，法律对其规定了最高档记分并可依法追究其他责任。",
+        "tags": [
+          "记分标准"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp02",
+        "knowledgePoint": "记分标准",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0215",
+        "type": "judge",
+        "stem": "一个记分周期内累积记分达到12分的，公安机关交通管理部门应当扣留其机动车驾驶证。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "记分达到12分后，公安机关交通管理部门依法扣留机动车驾驶证，驾驶人应参加为期七日的道路交通安全法律法规学习，并接受科目一考试，合格后方可清除记分、领回驾驶证。",
+        "tags": [
+          "满分处理"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp03",
+        "knowledgePoint": "满分处理",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0216",
+        "type": "single",
+        "stem": "机动车驾驶人在一个记分周期内记满12分，应当参加多长时间的交通安全法律法规学习？",
+        "options": [
+          "七日",
+          "十五日",
+          "三日",
+          "五日"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "记满12分的驾驶人应当参加为期七日的道路交通安全法律、法规和相关知识学习。学习结束后由车辆管理所安排科目一考试，考试合格才能清除记分并领回被扣留的驾驶证。",
+        "tags": [
+          "满分处理"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp03",
+        "knowledgePoint": "满分处理",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0217",
+        "type": "judge",
+        "stem": "一个记分周期内记满12分的，只要缴清罚款就可以自动清除记分。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "记满12分必须参加学习和科目一考试，考试合格后才清除记分并发还驾驶证。单纯缴纳罚款不能消除满分记录，未处理期间驾驶证处于被扣留状态，不得继续驾驶机动车。",
+        "tags": [
+          "满分处理"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp03",
+        "knowledgePoint": "满分处理",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0218",
+        "type": "single",
+        "stem": "机动车驾驶人在一个记分周期内记满12分，学习后应当参加哪个科目的考试？",
+        "options": [
+          "科目三",
+          "科目四",
+          "科目一",
+          "科目二"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "记满12分的驾驶人学习后须参加科目一考试，即道路交通安全法律、法规和相关知识考试。考试合格的，记分予以清除，由车辆管理所发还机动车驾驶证。",
+        "tags": [
+          "满分处理"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp03",
+        "knowledgePoint": "满分处理",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0219",
+        "type": "judge",
+        "stem": "一个记分周期内两次以上达到12分或者累积记分达到24分以上的，除科目一外还应当参加科目三考试。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "一个记分周期内两次以上达到12分，或者累积记分达到24分以上的驾驶人，除参加科目一考试外，还应当参加科目三道路驾驶技能考试，以检验其实际驾驶能力和安全意识。",
+        "tags": [
+          "满分处理"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp03",
+        "knowledgePoint": "满分处理",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0220",
+        "type": "single",
+        "stem": "参加交通安全教育减免记分的，一个记分周期内最多可以减免多少分？",
+        "options": [
+          "6分",
+          "9分",
+          "12分",
+          "3分"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "符合条件的驾驶人参加交通安全教育、通过考试或参加交通安全公益活动，可以申请减免记分，一个记分周期内累计减免分值不得超过6分，且不能用于抵消已记满12分的记录。",
+        "tags": [
+          "记分减免"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp04",
+        "knowledgePoint": "记分减免",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0221",
+        "type": "single",
+        "stem": "在一个记分周期内记分未达到12分，且罚款已经缴纳的，记分应当如何处理？",
+        "options": [
+          "永久保留",
+          "予以清除",
+          "全部转入下一记分周期",
+          "减半后转入下一周期"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "记分周期内记分未达到12分且所处罚款已经缴纳的，记分予以清除。若罚款尚未缴纳，未清除的记分将转入下一记分周期继续累计，因此应及时处理交通违法记录。",
+        "tags": [
+          "记分清除"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp05",
+        "knowledgePoint": "记分清除",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0222",
+        "type": "single",
+        "stem": "记分周期结束时，交通违法罚款尚未缴纳的，其记分如何处理？",
+        "options": [
+          "减半计算",
+          "由车辆管理所直接注销",
+          "转入下一记分周期",
+          "自动清除"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "记分周期结束后，尚未缴纳罚款的违法行为对应的记分不予清除，将转入下一记分周期继续累计。这可能使驾驶人在新周期内更早达到12分，从而面临学习和考试。",
+        "tags": [
+          "记分清除"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp05",
+        "knowledgePoint": "记分清除",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0223",
+        "type": "single",
+        "stem": "机动车驾驶证有效期满需要换证的，应当在期满前多少日内申请？",
+        "options": [
+          "180日",
+          "30日",
+          "60日",
+          "90日"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "驾驶人应当在机动车驾驶证有效期满前90日内，向驾驶证核发地或者核发地以外的车辆管理所申请换证，并提交身体条件证明。逾期未换证将影响正常驾驶资格。",
+        "tags": [
+          "驾驶证换证"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp06",
+        "knowledgePoint": "驾驶证换证",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0224",
+        "type": "single",
+        "stem": "机动车驾驶证被暂扣期间驾驶机动车的，一次记多少分？",
+        "options": [
+          "6分",
+          "9分",
+          "12分",
+          "3分"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "机动车驾驶证被暂扣或者扣留期间驾驶机动车，一次记6分。驾驶证被暂扣意味着驾驶资格暂时中止，此期间驾车既是对处罚决定的抗拒，也说明驾驶人安全意识淡薄。",
+        "tags": [
+          "记分标准"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp02",
+        "knowledgePoint": "记分标准",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0225",
+        "type": "judge",
+        "stem": "机动车驾驶证遗失后，可以先继续驾驶车辆，事后再补办驾驶证。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "驾驶证遗失后应当及时向车辆管理所申请补发，在补发前驾驶机动车上道路行驶属于未随车携带驾驶证的违法行为，交警可以扣留机动车并处以警告或者罚款。",
+        "tags": [
+          "驾驶证补办"
+        ],
+        "citation": "《道路交通安全法》第九十五条",
+        "knowledgePointId": "km1-c4-kp07",
+        "knowledgePoint": "驾驶证补办",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0226",
+        "type": "single",
+        "stem": "机动车驾驶证遗失后，正确的处理方式是什么？",
+        "options": [
+          "自行打印一份复印件使用",
+          "借用他人驾驶证",
+          "向车辆管理所申请补发",
+          "向保险公司备案后继续驾驶"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "驾驶证遗失应当向车辆管理所申请补发，填写申请表并提交身份证明，符合条件的当场补发。补发期间不得驾驶机动车，更不得使用他人驾驶证或伪造证件。",
+        "tags": [
+          "驾驶证补办"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp07",
+        "knowledgePoint": "驾驶证补办",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0227",
+        "type": "judge",
+        "stem": "机动车驾驶人的住址、联系电话等信息发生变化的，应当在三十日内向车辆管理所备案。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "驾驶人姓名、住址、联系方式等登记信息发生变化，应当在三十日内向驾驶证核发地车辆管理所备案。及时更新信息可以保证违法通知、审验提醒等文书准确送达。",
+        "tags": [
+          "信息备案"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp08",
+        "knowledgePoint": "信息备案",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0228",
+        "type": "single",
+        "stem": "申请小型汽车（C1）机动车驾驶证的最低年龄是多少周岁？",
+        "options": [
+          "18周岁",
+          "20周岁",
+          "16周岁",
+          "17周岁"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "申请小型汽车、小型自动挡汽车准驾车型驾驶证的，年龄应当在18周岁以上。未满18周岁属于未成年人，不具备申领机动车驾驶证的法定条件，不得驾驶机动车。",
+        "tags": [
+          "申领条件"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp09",
+        "knowledgePoint": "申领条件",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0229",
+        "type": "judge",
+        "stem": "申请小型汽车驾驶证的年龄上限为70周岁。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "现行规定已取消小型汽车驾驶证申请的年龄上限。70周岁以上人员申请时需通过记忆力、判断力、反应力等能力测试，取得驾驶证后还应当每年提交一次身体条件证明。",
+        "tags": [
+          "申领条件"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp09",
+        "knowledgePoint": "申领条件",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0230",
+        "type": "single",
+        "stem": "年龄在70周岁以上的机动车驾驶人，每年应当提交什么材料？",
+        "options": [
+          "车辆保险单",
+          "无违法记录证明",
+          "身体条件证明",
+          "驾驶证复印件"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "70周岁以上的驾驶人应当每年进行一次身体检查，并在记分周期结束后三十日内提交医疗机构出具的身体条件证明。未按规定提交的，驾驶证可能被依法注销。",
+        "tags": [
+          "申领条件"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp09",
+        "knowledgePoint": "申领条件",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0231",
+        "type": "single",
+        "stem": "初次申领机动车驾驶证后的实习期是多长时间？",
+        "options": [
+          "18个月",
+          "24个月",
+          "6个月",
+          "12个月"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "机动车驾驶人初次申领驾驶证和增加准驾车型后的12个月为实习期。实习期内应当在车身后部粘贴或悬挂实习标志，并遵守相应的驾驶限制规定。",
+        "tags": [
+          "实习期"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp10",
+        "knowledgePoint": "实习期",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0232",
+        "type": "single",
+        "stem": "实习期内驾驶机动车上高速公路行驶，应当由持相应或者更高准驾车型驾驶证多少年以上的驾驶人陪同？",
+        "options": [
+          "3年",
+          "5年",
+          "1年",
+          "2年"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "实习期内驾驶机动车上高速公路，应当由持相应或者更高准驾车型驾驶证三年以上的驾驶人陪同。高速公路车速快、情况复杂，陪同可以及时提醒和纠正新手的操作失误。",
+        "tags": [
+          "实习期"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp10",
+        "knowledgePoint": "实习期",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0233",
+        "type": "judge",
+        "stem": "实习期内记满12分的，注销其实习的准驾车型驾驶资格。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "实习期内记满12分的，注销其实习的准驾车型驾驶资格，这意味着驾驶人需要重新申领并考试。该规定旨在促使新手在实习期内严格遵守交通法规，养成良好驾驶习惯。",
+        "tags": [
+          "实习期"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp10",
+        "knowledgePoint": "实习期",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0234",
+        "type": "single",
+        "stem": "机动车驾驶人在实习期内不得驾驶下列哪类车辆？",
+        "options": [
+          "家用小型轿车",
+          "小型新能源汽车",
+          "公共汽车、营运客车以及载有危险物品的机动车",
+          "小型自动挡汽车"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "实习期内不得驾驶公共汽车、营运客车，也不得驾驶执行任务的警车、消防车、救护车、工程救险车以及载有危险物品的机动车，驾驶的机动车不得牵引挂车。",
+        "tags": [
+          "实习期"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp10",
+        "knowledgePoint": "实习期",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0235",
+        "type": "judge",
+        "stem": "持有C1准驾车型驾驶证的驾驶人，可以驾驶小型自动挡载客汽车。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "C1为小型汽车驾驶证，准驾车型包含小型、微型载客汽车以及轻型、微型载货汽车等，同时可以驾驶C2小型自动挡汽车、C3低速载货汽车等准驾车型，覆盖范围较广。",
+        "tags": [
+          "准驾车型"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp11",
+        "knowledgePoint": "准驾车型",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0236",
+        "type": "single",
+        "stem": "C2准驾车型对应的车辆类型是什么？",
+        "options": [
+          "小型自动挡汽车",
+          "大型客车",
+          "小型手动挡汽车",
+          "普通二轮摩托车"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "C2为准驾小型、微型自动挡载客汽车以及轻型、微型自动挡载货汽车的驾驶证。持C2驾驶证不得驾驶手动挡汽车，需要驾驶手动挡车辆的应重新申领C1驾驶证。",
+        "tags": [
+          "准驾车型"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp11",
+        "knowledgePoint": "准驾车型",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0237",
+        "type": "judge",
+        "stem": "持有C1准驾车型驾驶证的驾驶人，可以直接驾驶大型货车。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "大型货车对应B2准驾车型，需要单独申领并参加相应考试。持C1驾驶证驾驶大型货车属于驾驶与准驾车型不符的机动车，将被记9分并处罚款，安全风险也显著增加。",
+        "tags": [
+          "准驾车型"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp11",
+        "knowledgePoint": "准驾车型",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0238",
+        "type": "single",
+        "stem": "驾驶机动车上道路行驶，未随车携带驾驶证的，交警可以如何处理？",
+        "options": [
+          "吊销机动车驾驶证",
+          "当场收缴机动车",
+          "扣留机动车，处警告或者二十元以上二百元以下罚款",
+          "直接处十五日拘留"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "未随车携带驾驶证驾驶机动车的，公安机关交通管理部门应当扣留机动车，通知当事人提供驾驶证，并可处警告或者二十元以上二百元以下罚款，当事人提供后及时退还机动车。",
+        "tags": [
+          "证件管理"
+        ],
+        "citation": "《道路交通安全法》第九十五条",
+        "knowledgePointId": "km1-c4-kp12",
+        "knowledgePoint": "证件管理",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0239",
+        "type": "judge",
+        "stem": "使用伪造、变造的机动车驾驶证驾驶机动车的，除罚款外还可以并处拘留。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "使用伪造、变造的驾驶证属于严重违法行为，公安机关交通管理部门可处二百元以上二千元以下罚款，并可以并处十五日以下拘留；构成犯罪的，还将依法追究刑事责任。",
+        "tags": [
+          "证件管理"
+        ],
+        "citation": "《道路交通安全法》第九十六条",
+        "knowledgePointId": "km1-c4-kp12",
+        "knowledgePoint": "证件管理",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0240",
+        "type": "single",
+        "stem": "机动车驾驶证被吊销后仍驾驶机动车的，属于什么行为？",
+        "options": [
+          "无证驾驶",
+          "正常驾驶",
+          "准驾不符",
+          "超范围驾驶"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "驾驶证被吊销、暂扣期间或者未取得驾驶证驾驶机动车，均属于无证驾驶。此类行为将处二百元以上二千元以下罚款，可以并处十五日以下拘留，发生事故后保险也可能拒赔。",
+        "tags": [
+          "证件管理"
+        ],
+        "citation": "《道路交通安全法》第九十九条",
+        "knowledgePointId": "km1-c4-kp12",
+        "knowledgePoint": "证件管理",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0241",
+        "type": "judge",
+        "stem": "机动车驾驶证被暂扣期间，驾驶人仍然可以驾驶机动车上道路行驶。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "驾驶证被暂扣期间驾驶资格已经中止，此时驾车属于无证驾驶，将被处罚款并可以并处拘留。暂扣期满、依法领回驾驶证后方可恢复驾驶，期间应选择其他出行方式。",
+        "tags": [
+          "证件管理"
+        ],
+        "citation": "《道路交通安全法》第九十九条",
+        "knowledgePointId": "km1-c4-kp12",
+        "knowledgePoint": "证件管理",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0242",
+        "type": "single",
+        "stem": "饮酒后驾驶营运机动车的，吊销机动车驾驶证后多少年内不得重新取得？",
+        "options": [
+          "二年",
+          "三年",
+          "五年",
+          "十年"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "饮酒后驾驶营运机动车的，处十五日拘留，并处五千元罚款，吊销机动车驾驶证，五年内不得重新取得。营运车辆载客载货多，酒后驾驶危害后果更为严重。",
+        "tags": [
+          "驾驶证吊销"
+        ],
+        "citation": "《道路交通安全法》第九十一条",
+        "knowledgePointId": "km1-c4-kp13",
+        "knowledgePoint": "驾驶证吊销",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0243",
+        "type": "judge",
+        "stem": "醉酒驾驶营运机动车的，十年内不得重新取得机动车驾驶证。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "醉酒驾驶营运机动车的，由公安机关交通管理部门约束至酒醒，吊销驾驶证，依法追究刑事责任，十年内不得重新取得；重新取得后，不得再驾驶营运机动车。",
+        "tags": [
+          "驾驶证吊销"
+        ],
+        "citation": "《道路交通安全法》第九十一条",
+        "knowledgePointId": "km1-c4-kp13",
+        "knowledgePoint": "驾驶证吊销",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0244",
+        "type": "single",
+        "stem": "饮酒后驾驶机动车发生重大交通事故构成犯罪的，其驾驶证应当如何处理？",
+        "options": [
+          "吊销且终生不得重新取得",
+          "暂扣六个月",
+          "记12分后发还",
+          "降级后继续使用"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "饮酒后或者醉酒驾驶机动车发生重大交通事故构成犯罪的，依法追究刑事责任，并由公安机关交通管理部门吊销机动车驾驶证，终生不得重新取得，这是最严厉的驾驶资格处罚。",
+        "tags": [
+          "驾驶证吊销"
+        ],
+        "citation": "《道路交通安全法》第九十一条",
+        "knowledgePointId": "km1-c4-kp13",
+        "knowledgePoint": "驾驶证吊销",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0245",
+        "type": "single",
+        "stem": "驾驶证需要转入其他城市的，应当如何办理？",
+        "options": [
+          "需在原籍换证后再参加考试",
+          "直接向转入地车辆管理所申请转入，不需要重新考试",
+          "必须重新参加科目一考试",
+          "必须注销驾驶证后重新申领"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "驾驶证可以随驾驶人迁移，申请人向转入地车辆管理所提出申请并提交身份证明、身体条件证明等材料，审核合格后即可换发当地驾驶证，无需重新参加任何科目考试。",
+        "tags": [
+          "驾驶证转入"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp14",
+        "knowledgePoint": "驾驶证转入",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0246",
+        "type": "single",
+        "stem": "驾驶人办理机动车驾驶证有效期满换证时，一般应当提交哪些材料？",
+        "options": [
+          "仅需一寸照片",
+          "不需要提交任何材料",
+          "身份证明和身体条件证明等",
+          "仅需原驾驶证"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "办理换证需填写申请表，提交驾驶人身份证明、原机动车驾驶证以及县级或者部队团级以上医疗机构出具的身体条件证明。材料齐全且符合条件的，车辆管理所予以换发新证。",
+        "tags": [
+          "驾驶证换证"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp06",
+        "knowledgePoint": "驾驶证换证",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0247",
+        "type": "judge",
+        "stem": "持有小型汽车驾驶证的驾驶人，发生交通事故造成人员死亡承担同等以上责任的，应当在三十日内到车辆管理所接受审验。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "除大型客车、牵引车、大型货车等驾驶人需按周期审验外，其他准驾车型驾驶人发生交通事故造成人员死亡且承担同等以上责任、未被吊销驾驶证的，也应当在三十日内接受审验。",
+        "tags": [
+          "驾驶证审验"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp15",
+        "knowledgePoint": "驾驶证审验",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0248",
+        "type": "single",
+        "stem": "电子驾驶证与纸质驾驶证的法律效力关系是什么？",
+        "options": [
+          "具有同等法律效力",
+          "仅作参考，不具有法律效力",
+          "只在驾驶证核发地有效",
+          "不能用于交通执法检查"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "电子驾驶证由全国统一的交管电子证照系统生成，与纸质驾驶证具有同等法律效力，可用于执法检查、办理交管业务等场景，但驾驶证被暂扣、扣留时仍适用相应规定。",
+        "tags": [
+          "证件管理"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp12",
+        "knowledgePoint": "证件管理",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0249",
+        "type": "judge",
+        "stem": "机动车驾驶证被依法扣押、扣留或者暂扣期间，驾驶人可以申请补发驾驶证。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "驾驶证被依法扣押、扣留或者暂扣期间，驾驶人不得申请补发。这一规定防止驾驶人以遗失为由规避处罚、重新取得驾驶资格，从而保证扣留、暂扣措施的约束力。",
+        "tags": [
+          "证件管理"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp12",
+        "knowledgePoint": "证件管理",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0250",
+        "type": "single",
+        "stem": "申请增加准驾车型的，应当在本记分周期和申请前最近几个记分周期内没有记满12分的记录？",
+        "options": [
+          "三个",
+          "四个",
+          "一个",
+          "两个"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "申请增加准驾车型，要求在本记分周期和申请前最近一个记分周期内没有记满12分的记录。这是对驾驶人安全意识和守法情况的考察，记满12分者需先纠正驾驶行为。",
+        "tags": [
+          "申领条件"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp09",
+        "knowledgePoint": "申领条件",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0251",
+        "type": "single",
+        "stem": "持有大型客车、牵引车、大型货车驾驶证的驾驶人，应当在每个记分周期结束后多长时间内接受审验？",
+        "options": [
+          "60日内",
+          "90日内",
+          "15日内",
+          "30日内"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "大型客车、牵引车、城市公交车、中型客车、大型货车驾驶人，应当在每个记分周期结束后三十日内到公安机关交通管理部门接受审验。一个记分周期内没有记分记录的，可免予审验。",
+        "tags": [
+          "驾驶证审验"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp15",
+        "knowledgePoint": "驾驶证审验",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0252",
+        "type": "single",
+        "stem": "机动车驾驶人身体条件发生变化，不适合驾驶机动车的，应当怎么做？",
+        "options": [
+          "主动申请注销机动车驾驶证",
+          "继续驾驶但降低车速",
+          "只在白天短途驾驶",
+          "找人代为驾驶即可"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "驾驶人身体条件发生变化不再适合驾驶机动车的，应当在三十日内到车辆管理所申请注销。继续驾驶可能因突发身体不适失去对车辆的控制，危及自身和他人安全。",
+        "tags": [
+          "驾驶证注销"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp16",
+        "knowledgePoint": "驾驶证注销",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0253",
+        "type": "judge",
+        "stem": "机动车驾驶证超过有效期一年以上未换证的，车辆管理所应当注销其驾驶证。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "驾驶证超过有效期一年以上未换证的，车辆管理所应当注销。被注销后驾驶机动车属于无证驾驶，需要重新申领并通过考试，因此驾驶人应关注驾驶证有效期并及时换证。",
+        "tags": [
+          "驾驶证注销"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp16",
+        "knowledgePoint": "驾驶证注销",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0254",
+        "type": "single",
+        "stem": "申请校车驾驶资格的，年龄应当在多少周岁以上？",
+        "options": [
+          "20周岁",
+          "22周岁",
+          "25周岁",
+          "30周岁"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "申请校车驾驶资格应当取得相应准驾车型驾驶证并具有三年以上驾驶经历，年龄在25周岁以上、不超过60周岁，且最近连续三个记分周期内没有记满12分记录。",
+        "tags": [
+          "校车资格"
+        ],
+        "citation": "《校车安全管理条例》",
+        "knowledgePointId": "km1-c4-kp17",
+        "knowledgePoint": "校车资格",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0255",
+        "type": "judge",
+        "stem": "有饮酒后驾驶机动车记录的人可以申请校车驾驶资格。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "校车承载的是未成年学生，对驾驶人要求极为严格。有饮酒后驾驶记录、交通肇事犯罪记录或者最近连续三个记分周期内有记满12分记录的，均不得申请校车驾驶资格。",
+        "tags": [
+          "校车资格"
+        ],
+        "citation": "《校车安全管理条例》",
+        "knowledgePointId": "km1-c4-kp17",
+        "knowledgePoint": "校车资格",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0256",
+        "type": "single",
+        "stem": "道路交通安全违法行为记分由哪个部门依法执行？",
+        "options": [
+          "公安机关交通管理部门",
+          "交通运输主管部门",
+          "保险公司",
+          "机动车维修企业"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "交通违法记分由公安机关交通管理部门依法实施，记分信息录入全国统一的交通管理信息系统。记分与行政处罚并行，通过累积记分约束驾驶人的日常驾驶行为。",
+        "tags": [
+          "记分管理"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp18",
+        "knowledgePoint": "记分管理",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0257",
+        "type": "judge",
+        "stem": "交通违法记分可以由他人驾驶证代为记分，只要双方自愿即可。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "记分针对实际驾驶人，由他人代为记分属于弄虚作假。代替他人接受处罚和记分牟取经济利益的记12分，组织买分卖分还可能构成违法犯罪，切勿以身试法。",
+        "tags": [
+          "记分管理"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp18",
+        "knowledgePoint": "记分管理",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0258",
+        "type": "single",
+        "stem": "驾驶人在一个记分周期内记满12分，拒不参加学习和考试的，其驾驶证如何处理？",
+        "options": [
+          "仅处以罚款后继续使用",
+          "转为实习期驾驶证",
+          "由公安机关交通管理部门公告驾驶证停止使用",
+          "自动恢复为满分状态"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "记满12分后拒不参加学习、不接受考试的，由公安机关交通管理部门公告其机动车驾驶证停止使用。此时继续驾驶机动车属于违法行为，将被依法处罚。",
+        "tags": [
+          "满分处理"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp03",
+        "knowledgePoint": "满分处理",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0259",
+        "type": "judge",
+        "stem": "申请驾驶证时隐瞒有关情况或者提供虚假材料的，一年内不得再次申请。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "申领驾驶证应当如实提交材料。隐瞒有关情况或者提供虚假材料申请的，车辆管理所不予受理或者不予许可，并给予警告；申请人在一年内不得再次申请机动车驾驶证。",
+        "tags": [
+          "申领条件"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp09",
+        "knowledgePoint": "申领条件",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0260",
+        "type": "single",
+        "stem": "A1准驾车型对应的车辆类型是什么？",
+        "options": [
+          "大型载客汽车",
+          "小型载客汽车",
+          "重型载货汽车",
+          "普通二轮摩托车"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A1为准驾大型载客汽车的驾驶证，可以驾驶大型客车以及A3、B1、B2等准驾车型的车辆。申请A1需年满26周岁，并已取得相应准驾车型资格一定年限且无满分记录。",
+        "tags": [
+          "准驾车型"
+        ],
+        "citation": "《机动车驾驶证申领和使用规定》",
+        "knowledgePointId": "km1-c4-kp11",
+        "knowledgePoint": "准驾车型",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0429",
+        "type": "judge",
+        "stem": "取得小型汽车驾驶证后，可以直接驾驶大型客车，因为驾驶技能可以通用。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "驾驶人必须按照驾驶证载明的准驾车型驾驶机动车，不同车型在尺寸、载重和操作要求上差异明显。",
+        "citation": "《机动车驾驶证申领和使用规定》（公安部令第162号）",
+        "tags": [
+          "准驾车型"
+        ],
+        "knowledgePointId": "km1-c4-kp11",
+        "knowledgePoint": "准驾车型",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0430",
+        "type": "single",
+        "stem": "驾驶机动车前，驾驶人应首先确认驾驶证的什么信息与车辆相符？",
+        "options": [
+          "照片背景颜色",
+          "准驾车型",
+          "发证机关地址",
+          "驾驶证塑封厚度"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "准驾车型决定驾驶人可以合法驾驶的车辆类别，车型不符属于违法驾驶。",
+        "citation": "《机动车驾驶证申领和使用规定》（公安部令第162号）",
+        "tags": [
+          "准驾车型"
+        ],
+        "knowledgePointId": "km1-c4-kp11",
+        "knowledgePoint": "准驾车型",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0431",
+        "type": "judge",
+        "stem": "驾驶证有效期届满后，在换证前不得继续驾驶机动车。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "驾驶证超过有效期后驾驶资格受到影响，应先依法办理换证或恢复手续。",
+        "citation": "《机动车驾驶证申领和使用规定》（公安部令第162号）",
+        "tags": [
+          "有效期"
+        ],
+        "knowledgePointId": "km1-c4-kp19",
+        "knowledgePoint": "有效期",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0432",
+        "type": "single",
+        "stem": "发现驾驶证已经超过有效期，正确处理方式是什么？",
+        "options": [
+          "停止驾驶并依法办理换证或相关手续",
+          "继续驾驶到被查为止",
+          "自行修改有效期",
+          "借用他人驾驶证"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "驾驶证过期后不能继续作为有效驾驶资格凭证，应先办理法定手续。",
+        "citation": "《机动车驾驶证申领和使用规定》（公安部令第162号）",
+        "tags": [
+          "有效期"
+        ],
+        "knowledgePointId": "km1-c4-kp19",
+        "knowledgePoint": "有效期",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0433",
+        "type": "judge",
+        "stem": "身体条件发生变化并影响安全驾驶时，仍可以凭旧驾驶证继续驾驶。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "身体条件不适合驾驶时，应及时停止驾驶并按规定办理相关业务，不得冒险上路。",
+        "citation": "《机动车驾驶证申领和使用规定》（公安部令第162号）",
+        "tags": [
+          "身体条件"
+        ],
+        "knowledgePointId": "km1-c4-kp20",
+        "knowledgePoint": "身体条件",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0434",
+        "type": "single",
+        "stem": "患有妨碍安全驾驶疾病时，应如何处理驾驶活动？",
+        "options": [
+          "只在夜间短途驾驶",
+          "由乘车人提醒即可驾驶",
+          "停止驾驶并按规定处理驾驶资格",
+          "降低车速继续驾驶"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "疾病可能造成突发失能或判断下降，应以本人和其他交通参与者的安全为先。",
+        "citation": "《机动车驾驶证申领和使用规定》（公安部令第162号）",
+        "tags": [
+          "身体条件"
+        ],
+        "knowledgePointId": "km1-c4-kp20",
+        "knowledgePoint": "身体条件",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0435",
+        "type": "judge",
+        "stem": "服用明确标注会引起嗜睡的感冒药后，应避免驾驶机动车。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "可能影响注意力、反应速度或造成嗜睡的药物会增加驾驶风险，应遵守药物警示。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "药物影响"
+        ],
+        "knowledgePointId": "km1-c4-kp21",
+        "knowledgePoint": "药物影响",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0436",
+        "type": "single",
+        "stem": "服药后发现药物说明提示“服药后可能嗜睡”，应怎样做？",
+        "options": [
+          "只驾驶自动挡车辆",
+          "避免驾驶机动车",
+          "喝咖啡后立即驾驶",
+          "打开车窗抵消影响"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "药物对注意力的影响不能靠开窗或饮料可靠抵消，应避免驾驶。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "药物影响"
+        ],
+        "knowledgePointId": "km1-c4-kp21",
+        "knowledgePoint": "药物影响",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0437",
+        "type": "judge",
+        "stem": "驾驶证在一个记分周期内累积记分达到 12 分后，应按规定参加学习和考试。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "记满 12 分需要依法参加学习和考试，合格后才能按规定恢复驾驶资格。",
+        "citation": "《道路交通安全违法行为记分管理办法》（公安部令第163号）",
+        "tags": [
+          "记分满分"
+        ],
+        "knowledgePointId": "km1-c4-kp22",
+        "knowledgePoint": "记分满分",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0438",
+        "type": "single",
+        "stem": "驾驶证记分周期通常为多长时间？",
+        "options": [
+          "12 个月",
+          "6 个月",
+          "24 个月",
+          "36 个月"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "道路交通安全违法行为记分周期通常为 12 个月，具体以驾驶证初次领证日期计算。",
+        "citation": "《道路交通安全违法行为记分管理办法》（公安部令第163号）",
+        "tags": [
+          "记分周期"
+        ],
+        "knowledgePointId": "km1-c4-kp01",
+        "knowledgePoint": "记分周期",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0439",
+        "type": "judge",
+        "stem": "同一驾驶人有多起交通违法行为时，记分可以相互抵消，不会累计。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "多起违法行为分别处理，记分按规定累计，不能自行抵消。",
+        "citation": "《道路交通安全违法行为记分管理办法》（公安部令第163号）",
+        "tags": [
+          "累计记分"
+        ],
+        "knowledgePointId": "km1-c4-kp23",
+        "knowledgePoint": "累计记分",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0440",
+        "type": "single",
+        "stem": "驾驶人有多次未处理的交通违法行为，记分应如何计算？",
+        "options": [
+          "只计算最高一次",
+          "自动取平均值",
+          "按规定分别处理并累计",
+          "由驾驶人自行选择一次"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "不同违法行为应当分别依法处理，记分按规则累计。",
+        "citation": "《道路交通安全违法行为记分管理办法》（公安部令第163号）",
+        "tags": [
+          "累计记分"
+        ],
+        "knowledgePointId": "km1-c4-kp23",
+        "knowledgePoint": "累计记分",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0441",
+        "type": "judge",
+        "stem": "买卖交通违法记分属于扰乱交通管理秩序的行为，不能通过他人代扣规避责任。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "记分制度用于约束实际违法行为人，买卖分和代替记分会破坏管理制度并承担相应责任。",
+        "citation": "《道路交通安全违法行为记分管理办法》（公安部令第163号）",
+        "tags": [
+          "买卖记分"
+        ],
+        "knowledgePointId": "km1-c4-kp24",
+        "knowledgePoint": "买卖记分",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0442",
+        "type": "single",
+        "stem": "为避免本人记分而找他人在线“代扣分”，这种行为是否合法？",
+        "options": [
+          "只要双方同意就合法",
+          "不合法",
+          "金额较小就合法",
+          "只扣一分就合法"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "违法记分应由实际违法行为人承担，买卖或代扣记分不受法律保护。",
+        "citation": "《道路交通安全违法行为记分管理办法》（公安部令第163号）",
+        "tags": [
+          "买卖记分"
+        ],
+        "knowledgePointId": "km1-c4-kp24",
+        "knowledgePoint": "买卖记分",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0443",
+        "type": "judge",
+        "stem": "驾驶证被吊销后，可以立即重新申请任何准驾车型，不受限制。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "驾驶证被吊销后，重新申请受到法定条件和期限限制，不能立即恢复。",
+        "citation": "《机动车驾驶证申领和使用规定》（公安部令第162号）",
+        "tags": [
+          "吊销限制"
+        ],
+        "knowledgePointId": "km1-c4-kp25",
+        "knowledgePoint": "吊销限制",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0444",
+        "type": "single",
+        "stem": "驾驶证被吊销后，驾驶人应怎样做？",
+        "options": [
+          "停止驾驶并按法定条件重新申请",
+          "继续驾驶原车辆",
+          "使用复印件驾驶",
+          "购买新的机动车即可"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "吊销期间不具备相应驾驶资格，必须先满足法定条件再申请。",
+        "citation": "《机动车驾驶证申领和使用规定》（公安部令第162号）",
+        "tags": [
+          "吊销限制"
+        ],
+        "knowledgePointId": "km1-c4-kp25",
+        "knowledgePoint": "吊销限制",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0445",
+        "type": "judge",
+        "stem": "驾驶证被暂扣期间，驾驶人仍可以驾驶机动车处理私事。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "暂扣期间驾驶资格处于受限状态，不得驾驶机动车。",
+        "citation": "《机动车驾驶证申领和使用规定》（公安部令第162号）",
+        "tags": [
+          "暂扣限制"
+        ],
+        "knowledgePointId": "km1-c4-kp26",
+        "knowledgePoint": "暂扣限制",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0446",
+        "type": "single",
+        "stem": "驾驶证被依法暂扣后，正确的出行选择是什么？",
+        "options": [
+          "驾驶短途路线",
+          "只在夜间驾驶",
+          "停止驾驶并使用其他交通方式",
+          "让同车人提醒"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "驾驶证被暂扣期间不得驾驶机动车，距离和时间不能成为例外。",
+        "citation": "《机动车驾驶证申领和使用规定》（公安部令第162号）",
+        "tags": [
+          "暂扣限制"
+        ],
+        "knowledgePointId": "km1-c4-kp26",
+        "knowledgePoint": "暂扣限制",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0447",
+        "type": "judge",
+        "stem": "实习期内驾驶机动车上高速公路时，应由持相应或者更高准驾车型驾驶证三年以上的驾驶人陪同。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "实习期驾驶人高速公路经验不足，应有符合条件的驾驶人陪同指导。",
+        "citation": "《机动车驾驶证申领和使用规定》（公安部令第162号）",
+        "tags": [
+          "实习期"
+        ],
+        "knowledgePointId": "km1-c4-kp10",
+        "knowledgePoint": "实习期",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0448",
+        "type": "single",
+        "stem": "实习期驾驶机动车上高速公路，应满足什么条件？",
+        "options": [
+          "独自驾驶即可",
+          "由符合条件的驾驶人陪同",
+          "只开启危险报警闪光灯",
+          "跟随任意车辆即可"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "实习期上高速应有持相应或更高准驾车型驾驶证三年以上的驾驶人陪同。",
+        "citation": "《机动车驾驶证申领和使用规定》（公安部令第162号）",
+        "tags": [
+          "实习期"
+        ],
+        "knowledgePointId": "km1-c4-kp10",
+        "knowledgePoint": "实习期",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0449",
+        "type": "judge",
+        "stem": "驾驶人可以不接受交通违法处理，直接等待记分周期结束后自动消除全部违法。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "记分周期结束并不当然消除未处理的违法行为，应依法接受处理并履行相关义务。",
+        "citation": "《道路交通安全违法行为记分管理办法》（公安部令第163号）",
+        "tags": [
+          "违法处理"
+        ],
+        "knowledgePointId": "km1-c4-kp27",
+        "knowledgePoint": "违法处理",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0450",
+        "type": "single",
+        "stem": "收到交通违法通知后，正确的处理方式是什么？",
+        "options": [
+          "依法确认并接受处理",
+          "撕毁通知即可",
+          "换一个手机号规避",
+          "将车辆过户后不处理"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "交通违法行为应依法接受处理，逃避处理不能消除法律义务。",
+        "citation": "《道路交通安全违法行为记分管理办法》（公安部令第163号）",
+        "tags": [
+          "违法处理"
+        ],
+        "knowledgePointId": "km1-c4-kp27",
+        "knowledgePoint": "违法处理",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0451",
+        "type": "judge",
+        "stem": "醉驾、逃逸等严重违法行为可能影响驾驶资格，并承担相应法律责任。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "严重交通违法行为不仅影响记分，还可能受到暂扣、吊销、重新申领限制或刑事责任。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "法律责任"
+        ],
+        "knowledgePointId": "km1-c4-kp28",
+        "knowledgePoint": "法律责任",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0452",
+        "type": "single",
+        "stem": "发生交通事故后逃离现场，可能带来什么后果？",
+        "options": [
+          "违法行为自动消失",
+          "只需补交停车费",
+          "承担更重法律责任并影响驾驶资格",
+          "不会被追究"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "逃逸会妨碍救助和事故调查，法律对此规定了更重责任。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "法律责任"
+        ],
+        "knowledgePointId": "km1-c4-kp28",
+        "knowledgePoint": "法律责任",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0453",
+        "type": "judge",
+        "stem": "驾驶人的联系方式发生变化时，应按规定办理驾驶证信息变更备案。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "保持联系方式准确，有利于交通管理和重要告知送达，应按规定变更备案。",
+        "citation": "《机动车驾驶证申领和使用规定》（公安部令第162号）",
+        "tags": [
+          "信息变更"
+        ],
+        "knowledgePointId": "km1-c4-kp29",
+        "knowledgePoint": "信息变更",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0454",
+        "type": "single",
+        "stem": "驾驶证登记的联系方式变化后，应当怎样处理？",
+        "options": [
+          "等待自动更新",
+          "按规定办理变更备案",
+          "只需告诉家人",
+          "无需处理"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "联系方式变化应及时备案，避免收不到换证、审验等重要通知。",
+        "citation": "《机动车驾驶证申领和使用规定》（公安部令第162号）",
+        "tags": [
+          "信息变更"
+        ],
+        "knowledgePointId": "km1-c4-kp29",
+        "knowledgePoint": "信息变更",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0455",
+        "type": "judge",
+        "stem": "驾驶证遗失后可以借用他人驾驶证驾驶机动车。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "驾驶证与个人身份绑定，不得借用他人证件；遗失应按程序补办。",
+        "citation": "《机动车驾驶证申领和使用规定》（公安部令第162号）",
+        "tags": [
+          "证件管理"
+        ],
+        "knowledgePointId": "km1-c4-kp12",
+        "knowledgePoint": "证件管理",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0456",
+        "type": "single",
+        "stem": "驾驶证遗失后，正确做法是什么？",
+        "options": [
+          "按规定申请补发",
+          "借用同车人证件",
+          "使用过期复印件",
+          "自行制作证件"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "驾驶证遗失应依法补办，借证或伪造证件均违法。",
+        "citation": "《机动车驾驶证申领和使用规定》（公安部令第162号）",
+        "tags": [
+          "证件管理"
+        ],
+        "knowledgePointId": "km1-c4-kp12",
+        "knowledgePoint": "证件管理",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0457",
+        "type": "judge",
+        "stem": "驾驶人应配合交通警察依法查验驾驶证和行驶证，不得拒绝或阻碍。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "依法配合查验是交通管理的基本义务。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "证件查验"
+        ],
+        "knowledgePointId": "km1-c4-kp30",
+        "knowledgePoint": "证件查验",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0458",
+        "type": "single",
+        "stem": "交通警察依法查验驾驶资格时，驾驶人应怎样做？",
+        "options": [
+          "驾车离开",
+          "只报姓名不出示证件",
+          "如实出示证件并配合",
+          "让他人代为回答"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "接受依法查验有助于确认驾驶资格和车辆状态，驾驶人应配合。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "证件查验"
+        ],
+        "knowledgePointId": "km1-c4-kp30",
+        "knowledgePoint": "证件查验",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0459",
+        "type": "judge",
+        "stem": "驾驶证记分可以作为驾驶人判断近期交通风险和学习重点的提醒。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "记分反映近期违法类型和风险，驾驶人应针对高频问题加强学习。",
+        "citation": "《道路交通安全违法行为记分管理办法》（公安部令第163号）",
+        "tags": [
+          "风险意识"
+        ],
+        "knowledgePointId": "km1-c4-kp31",
+        "knowledgePoint": "风险意识",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0460",
+        "type": "single",
+        "stem": "发现自己近期多次因同一类违法被记分，最合理的做法是什么？",
+        "options": [
+          "只关心罚款金额",
+          "复盘原因并针对性学习该知识点",
+          "更换车牌规避",
+          "继续按原习惯驾驶"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "重复违法说明认知或习惯存在稳定偏差，应针对原因学习改正。",
+        "citation": "《道路交通安全违法行为记分管理办法》（公安部令第163号）",
+        "tags": [
+          "风险意识"
+        ],
+        "knowledgePointId": "km1-c4-kp31",
+        "knowledgePoint": "风险意识",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0461",
+        "type": "judge",
+        "stem": "发生重大交通事故后，驾驶资格是否受影响应由法定程序认定，不能自行判断继续驾驶。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "重大事故可能涉及暂扣、吊销、重新申领限制等后果，应服从法定处理。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "事故责任"
+        ],
+        "knowledgePointId": "km1-c4-kp32",
+        "knowledgePoint": "事故责任",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0462",
+        "type": "single",
+        "stem": "发生重大交通事故并接受调查期间，驾驶人应怎样处理驾驶活动？",
+        "options": [
+          "遵守法定限制并配合调查",
+          "继续正常驾驶",
+          "删除行车记录",
+          "更换车辆号牌"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "事故调查期间的驾驶资格和义务应服从法定程序，逃避会加重风险。",
+        "citation": "《中华人民共和国道路交通安全法》",
+        "tags": [
+          "事故责任"
+        ],
+        "knowledgePointId": "km1-c4-kp32",
+        "knowledgePoint": "事故责任",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0463",
+        "type": "judge",
+        "stem": "驾驶证审验和换证是维持驾驶资格长期有效的必要管理措施。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "按期换证、按规定审验和提交身体条件证明，有助于确认驾驶资格持续有效。",
+        "citation": "《机动车驾驶证申领和使用规定》（公安部令第162号）",
+        "tags": [
+          "审验换证"
+        ],
+        "knowledgePointId": "km1-c4-kp33",
+        "knowledgePoint": "审验换证",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0464",
+        "type": "single",
+        "stem": "驾驶证需要审验时，驾驶人应怎样做？",
+        "options": [
+          "继续驾驶无需处理",
+          "只更换手机号码",
+          "按规定参加审验并提交所需材料",
+          "把驾驶证交给他人保管"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "审验用于确认驾驶资格持续符合要求，应按通知和规定完成。",
+        "citation": "《机动车驾驶证申领和使用规定》（公安部令第162号）",
+        "tags": [
+          "审验换证"
+        ],
+        "knowledgePointId": "km1-c4-kp33",
+        "knowledgePoint": "审验换证",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      }
+    ],
+    "knowledgePoints": [
+      {
+        "id": "km1-c4-kp01",
+        "title": "记分周期"
+      },
+      {
+        "id": "km1-c4-kp02",
+        "title": "记分标准"
+      },
+      {
+        "id": "km1-c4-kp03",
+        "title": "满分处理"
+      },
+      {
+        "id": "km1-c4-kp04",
+        "title": "记分减免"
+      },
+      {
+        "id": "km1-c4-kp05",
+        "title": "记分清除"
+      },
+      {
+        "id": "km1-c4-kp06",
+        "title": "驾驶证换证"
+      },
+      {
+        "id": "km1-c4-kp07",
+        "title": "驾驶证补办"
+      },
+      {
+        "id": "km1-c4-kp08",
+        "title": "信息备案"
+      },
+      {
+        "id": "km1-c4-kp09",
+        "title": "申领条件"
+      },
+      {
+        "id": "km1-c4-kp10",
+        "title": "实习期"
+      },
+      {
+        "id": "km1-c4-kp11",
+        "title": "准驾车型"
+      },
+      {
+        "id": "km1-c4-kp12",
+        "title": "证件管理"
+      },
+      {
+        "id": "km1-c4-kp13",
+        "title": "驾驶证吊销"
+      },
+      {
+        "id": "km1-c4-kp14",
+        "title": "驾驶证转入"
+      },
+      {
+        "id": "km1-c4-kp15",
+        "title": "驾驶证审验"
+      },
+      {
+        "id": "km1-c4-kp16",
+        "title": "驾驶证注销"
+      },
+      {
+        "id": "km1-c4-kp17",
+        "title": "校车资格"
+      },
+      {
+        "id": "km1-c4-kp18",
+        "title": "记分管理"
+      },
+      {
+        "id": "km1-c4-kp19",
+        "title": "有效期"
+      },
+      {
+        "id": "km1-c4-kp20",
+        "title": "身体条件"
+      },
+      {
+        "id": "km1-c4-kp21",
+        "title": "药物影响"
+      },
+      {
+        "id": "km1-c4-kp22",
+        "title": "记分满分"
+      },
+      {
+        "id": "km1-c4-kp23",
+        "title": "累计记分"
+      },
+      {
+        "id": "km1-c4-kp24",
+        "title": "买卖记分"
+      },
+      {
+        "id": "km1-c4-kp25",
+        "title": "吊销限制"
+      },
+      {
+        "id": "km1-c4-kp26",
+        "title": "暂扣限制"
+      },
+      {
+        "id": "km1-c4-kp27",
+        "title": "违法处理"
+      },
+      {
+        "id": "km1-c4-kp28",
+        "title": "法律责任"
+      },
+      {
+        "id": "km1-c4-kp29",
+        "title": "信息变更"
+      },
+      {
+        "id": "km1-c4-kp30",
+        "title": "证件查验"
+      },
+      {
+        "id": "km1-c4-kp31",
+        "title": "风险意识"
+      },
+      {
+        "id": "km1-c4-kp32",
+        "title": "事故责任"
+      },
+      {
+        "id": "km1-c4-kp33",
+        "title": "审验换证"
+      }
+    ]
+  }
+}

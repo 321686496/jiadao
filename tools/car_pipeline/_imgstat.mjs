@@ -1,0 +1,2 @@
+import sharp from 'sharp';
+for(const f of ['_heavy_bmw530.png']){const {data,info}=await sharp('tools/car_pipeline/'+f).ensureAlpha().raw().toBuffer({resolveWithObject:true});let t=0,s=0,min=255,max=0;const hist={};for(let i=0;i<data.length;i+=4){const a=data[i+3];if(a<8)t++;else s++;if(a<min)min=a;if(a>max)max=a;const k=Math.floor(a/32);hist[k]=(hist[k]||0)+1;}console.log(f,info.width,info.height,'clear',(t/(info.width*info.height)*100).toFixed(1),'solid',(s/(info.width*info.height)*100).toFixed(1),'a',min,max,hist);}

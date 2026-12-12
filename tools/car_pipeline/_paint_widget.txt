@@ -1,0 +1,14 @@
+          Positioned.fill(
+            child: GestureDetector(
+              key: const ValueKey('sim-canvas'),
+              behavior: HitTestBehavior.opaque,
+              onPanUpdate: _orbitView,
+              onDoubleTap: _resetViewLook,
+              child: RepaintBoundary(
+                child: CustomPaint(
+                  key: ValueKey(_engine.view),
+                  painter: SimPainter(_engine, _engine.elapsed, carSprites: _carSprites),
+                ),
+              ),
+            ),
+          ),

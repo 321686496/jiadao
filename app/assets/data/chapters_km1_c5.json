@@ -1,0 +1,2461 @@
+{
+  "subject": 1,
+  "chapter": {
+    "id": "km1-c5",
+    "title": "机动车基础知识",
+    "questions": [
+      {
+        "id": "km1-0261",
+        "type": "single",
+        "stem": "机动车仪表盘上的车速表显示的是什么？",
+        "options": [
+          "剩余燃油量",
+          "车辆当前的行驶速度",
+          "发动机每分钟转速",
+          "发动机冷却液温度"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "车速表以公里每小时为单位显示车辆当前的行驶速度，驾驶人应结合道路限速标志控制车速。仪表显示值通常略高于实际车速，但仍应以其作为判断是否超速的依据。",
+        "tags": [
+          "仪表"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km1-c5-kp01",
+        "knowledgePoint": "仪表",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0262",
+        "type": "single",
+        "stem": "发动机转速表的单位是什么？",
+        "options": [
+          "摄氏度",
+          "千帕",
+          "转每分钟",
+          "公里每小时"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "转速表以转每分钟为单位显示发动机曲轴的转速，通常乘以一千标注。手动挡车辆可根据转速判断换挡时机，转速过高会增加油耗和磨损，过低则容易拖挡抖动。",
+        "tags": [
+          "仪表"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km1-c5-kp01",
+        "knowledgePoint": "仪表",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0263",
+        "type": "judge",
+        "stem": "水温表指针进入红色区域时，应当立即靠边停车检查，避免发动机过热损坏。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "水温表进入红区说明发动机冷却液温度过高，继续行驶可能导致缸体变形、气缸垫烧蚀等严重损坏。应靠边停车，怠速运转降温，切勿立即熄火或马上打开散热器盖。",
+        "tags": [
+          "仪表"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km1-c5-kp01",
+        "knowledgePoint": "仪表",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0264",
+        "type": "single",
+        "stem": "行驶中机油压力报警灯亮起，驾驶人应当怎么做？",
+        "options": [
+          "立即靠边停车熄火，检查机油油位和有无渗漏",
+          "继续行驶到保养周期再处理",
+          "提高车速让机油压力升高",
+          "关闭报警灯后正常行驶"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "机油压力报警灯亮说明润滑系统压力不足，继续行驶会造成轴瓦烧蚀、拉缸等严重故障。应立即靠边停车熄火，检查机油油位和管路有无渗漏，必要时联系救援。",
+        "tags": [
+          "仪表"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km1-c5-kp01",
+        "knowledgePoint": "仪表",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0265",
+        "type": "judge",
+        "stem": "制动系统警告灯亮起，可能是驻车制动没有完全松开导致的。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "制动系统警告灯亮起的常见原因包括驻车制动未完全松开、制动液液面过低或者制动系统存在故障。应先确认驻车制动手柄是否放到底，若仍然亮灯则须停车检查制动液和管路。",
+        "tags": [
+          "仪表"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km1-c5-kp01",
+        "knowledgePoint": "仪表",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0266",
+        "type": "single",
+        "stem": "行驶中ABS警告灯亮起，表示什么？",
+        "options": [
+          "发动机停止工作",
+          "安全气囊已弹出",
+          "防抱死制动系统出现故障，常规制动仍然有效",
+          "制动系统完全失效"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "ABS指示灯常亮表示防抱死系统存在故障，此时常规制动仍然有效，但紧急制动时车轮可能抱死、失去转向能力。应降低车速、加大车距，并尽快到维修站检修。",
+        "tags": [
+          "仪表"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km1-c5-kp01",
+        "knowledgePoint": "仪表",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0267",
+        "type": "judge",
+        "stem": "安全气囊指示灯在行驶中常亮，说明安全气囊系统可能存在故障。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "正常情况下安全气囊指示灯在自检后应熄灭，若持续常亮则说明系统存在故障，碰撞时气囊可能无法正常弹出。应尽快检修，不得因为“还能开”而长期忽略。",
+        "tags": [
+          "仪表"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第五十二条",
+        "knowledgePointId": "km1-c5-kp01",
+        "knowledgePoint": "仪表",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0268",
+        "type": "single",
+        "stem": "燃油表指针接近红色警戒线时，驾驶人应当怎么做？",
+        "options": [
+          "尽快到加油站补充燃油",
+          "继续行驶直到燃油耗尽",
+          "放掉部分燃油减轻重量",
+          "关闭仪表灯光行驶"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "燃油过少会使燃油泵得不到充分冷却和润滑，容易过热损坏，还可能因油路进气导致熄火。应在指针进入红区前及时加油，长途出行前更应提前规划加油点。",
+        "tags": [
+          "仪表"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km1-c5-kp01",
+        "knowledgePoint": "仪表",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0269",
+        "type": "judge",
+        "stem": "发动机故障灯亮起后，只要车辆还能行驶，就可以继续长时间高速行驶。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "发动机故障灯亮起说明电控或排放系统检测到异常，可能是传感器故障，也可能是点火、供油系统的严重问题。应降低车速、避免大负荷运转，并尽快到维修站读取故障码检修。",
+        "tags": [
+          "仪表"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第七十八条、第八十条",
+        "knowledgePointId": "km1-c5-kp01",
+        "knowledgePoint": "仪表",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0270",
+        "type": "single",
+        "stem": "轮胎气压长期过低会带来什么后果？",
+        "options": [
+          "制动距离明显缩短",
+          "轮胎使用寿命延长",
+          "轮胎侧壁过度变形发热，油耗增加且易爆胎",
+          "轮胎抓地力显著提高"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "气压过低会使胎侧反复弯曲变形、温度升高，高速行驶时容易爆胎，同时滚动阻力增大导致油耗上升、转向变沉。应按车门框或油箱盖标注的标准气压定期检查。",
+        "tags": [
+          "轮胎"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km1-c5-kp02",
+        "knowledgePoint": "轮胎",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0271",
+        "type": "judge",
+        "stem": "轮胎气压充得越高越省油，因此应当尽量把气压充到最高。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "气压过高会使轮胎接地面积减小、胎冠中部磨损加剧，抓地力下降，遇到颠簸或异物时更容易爆胎。应按厂家标注的标准气压充气，并根据载重和季节适当调整。",
+        "tags": [
+          "轮胎"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km1-c5-kp02",
+        "knowledgePoint": "轮胎",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0272",
+        "type": "single",
+        "stem": "轿车轮胎胎冠花纹深度磨损到多少毫米时必须更换？",
+        "options": [
+          "1.6毫米",
+          "3.2毫米",
+          "4.0毫米",
+          "6.0毫米"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "轮胎花纹深度低于1.6毫米时，排水能力和抓地力严重下降，雨天极易发生水滑，应更换轮胎。花纹沟内设有磨损标记，磨到与标记平齐即表示达到更换极限。",
+        "tags": [
+          "轮胎"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km1-c5-kp02",
+        "knowledgePoint": "轮胎",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0273",
+        "type": "single",
+        "stem": "胎压监测系统报警后，驾驶人应当怎么做？",
+        "options": [
+          "放掉一部分气压再行驶",
+          "尽快在安全地点停车，检查轮胎气压和有无异物扎入",
+          "忽略报警继续高速行驶",
+          "立即加速让轮胎升温"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "胎压报警可能由气压过低、扎钉漏气或传感器故障引起。应减速并在安全地点停车检查四条轮胎外观和气压，发现漏气及时更换备胎或补胎，不可带病高速行驶。",
+        "tags": [
+          "轮胎"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km1-c5-kp02",
+        "knowledgePoint": "轮胎",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0274",
+        "type": "single",
+        "stem": "检查发动机机油油位的正确方法是什么？",
+        "options": [
+          "车辆停在坡道上测量",
+          "冷车启动瞬间测量",
+          "将车停在平地，熄火静置数分钟后拔出机油尺擦净再测量",
+          "发动机高速运转时直接拔出机油尺"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "检查机油应在车辆停放于水平地面、发动机熄火静置数分钟后进行，使机油回流到油底壳。拔出机油尺擦净后重新插入到底再拔出，油位应在上下刻度之间。",
+        "tags": [
+          "日常检查"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km1-c5-kp03",
+        "knowledgePoint": "日常检查",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0275",
+        "type": "judge",
+        "stem": "发动机处于热态时，可以直接打开散热器盖检查冷却液。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "热态下冷却系统内部压力高、冷却液温度接近沸点，直接打开散热器盖会喷出高温液体造成严重烫伤。应等待发动机充分冷却后再检查，或用厚布覆盖后缓慢开启。",
+        "tags": [
+          "日常检查"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km1-c5-kp03",
+        "knowledgePoint": "日常检查",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0276",
+        "type": "single",
+        "stem": "发动机冷却液不足会导致什么后果？",
+        "options": [
+          "发动机温度过高，可能造成拉缸等严重损坏",
+          "燃油消耗明显降低",
+          "制动距离缩短",
+          "轮胎气压升高"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "冷却液不足会使散热能力下降，发动机温度迅速升高，出现爆震、功率下降，严重时会造成活塞与气缸拉伤、气缸垫烧蚀。应定期检查液面并及时补充同型号冷却液。",
+        "tags": [
+          "日常检查"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km1-c5-kp03",
+        "knowledgePoint": "日常检查",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0277",
+        "type": "judge",
+        "stem": "风窗玻璃清洗液不足会影响雨刮器清洁玻璃的效果。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "清洗液配合雨刮器可清除玻璃上的灰尘、虫渍和油膜，缺少清洗液时干刮不仅清洁效果差，还会加速雨刮胶条磨损并划伤玻璃。应定期补充清洗液，冬季使用防冻型。",
+        "tags": [
+          "日常检查"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km1-c5-kp03",
+        "knowledgePoint": "日常检查",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0278",
+        "type": "single",
+        "stem": "汽车蓄电池的主要作用是什么？",
+        "options": [
+          "冷却发动机",
+          "润滑运动部件",
+          "为启动发动机和车内用电设备供电，并储存电能",
+          "为发动机提供燃油"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "蓄电池在启动时为起动机和点火系统供电，发动机运转后由发电机充电并供电给车灯、空调等用电设备。熄火后长时间使用电器会耗光电量，导致无法启动。",
+        "tags": [
+          "电气系统"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km1-c5-kp04",
+        "knowledgePoint": "电气系统",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0279",
+        "type": "single",
+        "stem": "行驶中蓄电池指示灯亮起，通常说明什么？",
+        "options": [
+          "蓄电池已充满电",
+          "发动机温度过高",
+          "制动液不足",
+          "充电系统可能故障，应尽快检修"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "该指示灯在发动机启动后应熄灭，行驶中亮起说明发电机不发电或充电线路异常，车辆将仅靠蓄电池供电，电量耗尽后会熄火抛锚。应关闭不必要的用电设备并尽快检修。",
+        "tags": [
+          "仪表"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km1-c5-kp01",
+        "knowledgePoint": "仪表",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0280",
+        "type": "single",
+        "stem": "启动发动机时，每次接通起动机的时间不宜超过多少秒？",
+        "options": [
+          "5秒",
+          "15秒",
+          "30秒",
+          "60秒"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "每次启动时间不宜超过5秒，若未能启动应间隔15秒以上再试，以免起动机过热损坏或蓄电池过度放电。连续多次无法启动时应检查燃油、点火和进气系统。",
+        "tags": [
+          "操作规程"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km1-c5-kp05",
+        "knowledgePoint": "操作规程",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0281",
+        "type": "judge",
+        "stem": "发动机熄火后长时间使用音响、大灯等电器，可能耗尽蓄电池电量导致无法启动。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "熄火后发电机停止工作，所有用电设备都依靠蓄电池供电。长时间使用会造成蓄电池亏电，起动机无法带动发动机运转。离车前应关闭灯光、音响和空调等用电设备。",
+        "tags": [
+          "电气系统"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km1-c5-kp04",
+        "knowledgePoint": "电气系统",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0282",
+        "type": "single",
+        "stem": "汽车离合器的主要作用是什么？",
+        "options": [
+          "增加发动机的功率",
+          "降低发动机的温度",
+          "平顺地接合和分离发动机与变速器之间的动力",
+          "改变发动机的排量"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "离合器位于发动机与变速器之间，通过摩擦片的接合与分离实现动力的传递和切断，使车辆能够平稳起步、顺利换挡并防止传动系过载，是手动挡车辆的重要部件。",
+        "tags": [
+          "传动系统"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km1-c5-kp06",
+        "knowledgePoint": "传动系统",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0283",
+        "type": "judge",
+        "stem": "驾驶手动挡车辆时，可以长时间保持离合器半联动状态行驶。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "长时间半联动会使离合器摩擦片持续打滑、温度升高，加速磨损甚至烧蚀，同时动力传递效率降低。半联动只应在起步和低速蠕行时短时间使用，正常行驶应完全接合。",
+        "tags": [
+          "传动系统"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km1-c5-kp06",
+        "knowledgePoint": "传动系统",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0284",
+        "type": "single",
+        "stem": "汽车变速器的主要作用是什么？",
+        "options": [
+          "改变传动比，调节车辆的牵引力和行驶速度",
+          "过滤发动机机油",
+          "储存冷却液",
+          "为蓄电池充电"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "变速器通过不同传动比改变发动机输出到车轮的转速和扭矩，使车辆在起步、爬坡、高速巡航等工况下都能获得合适的动力。倒挡还可实现车辆倒向行驶。",
+        "tags": [
+          "传动系统"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km1-c5-kp06",
+        "knowledgePoint": "传动系统",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0285",
+        "type": "judge",
+        "stem": "驾驶自动挡车辆行驶中，可以将变速杆直接挂入P挡。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "P挡是驻车挡，内部有锁止机构，行驶中挂入会导致锁止爪与齿轮剧烈撞击，损坏变速器甚至使车轮抱死。必须在车辆完全停稳后，才能将变速杆挂入P挡。",
+        "tags": [
+          "传动系统"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km1-c5-kp06",
+        "knowledgePoint": "传动系统",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0286",
+        "type": "single",
+        "stem": "汽车行车制动系统的作用是什么？",
+        "options": [
+          "降低轮胎温度",
+          "调整前照灯高度",
+          "使行驶中的车辆减速、停车并保持驻车状态",
+          "增加发动机功率"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "行车制动系统通过制动踏板控制制动器产生制动力，使车辆减速或停车；驻车制动则用于停放时防止车辆溜滑。制动系统是保障行车安全最关键的装置之一，须定期检查。",
+        "tags": [
+          "制动系统"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km1-c5-kp07",
+        "knowledgePoint": "制动系统",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0287",
+        "type": "single",
+        "stem": "制动液液面过低可能导致什么后果？",
+        "options": [
+          "油耗明显降低",
+          "转向变轻",
+          "轮胎气压升高",
+          "制动力下降甚至制动失效"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "制动液是传递制动踏板压力的介质，液面过低会使管路进入空气，导致踏板发软、制动距离延长甚至完全失效。液面下降通常还提示管路或制动器存在渗漏，须及时检修。",
+        "tags": [
+          "制动系统"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km1-c5-kp07",
+        "knowledgePoint": "制动系统",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0288",
+        "type": "single",
+        "stem": "转向盘自由行程过大通常说明什么？",
+        "options": [
+          "转向系统各连接部位间隙过大，需要检修",
+          "轮胎气压过高",
+          "发动机机油过多",
+          "蓄电池电量充足"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "转向盘自由行程过大说明转向器、拉杆球头等部位磨损松旷，会导致转向反应迟缓、车辆行驶发飘，高速时尤为危险。应尽快检查并更换磨损部件，调整至规定范围。",
+        "tags": [
+          "转向系统"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km1-c5-kp08",
+        "knowledgePoint": "转向系统",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0289",
+        "type": "judge",
+        "stem": "车辆制动时向一侧跑偏，可能是左右车轮制动力不均匀造成的。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "左右制动器磨损程度不同、一侧制动分泵卡滞或制动液渗漏，都会造成制动力不均，使车辆制动时向制动力大的一侧偏转。出现制动跑偏应立即检修，不可继续高速行驶。",
+        "tags": [
+          "制动系统"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km1-c5-kp07",
+        "knowledgePoint": "制动系统",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0290",
+        "type": "single",
+        "stem": "汽车悬架系统的主要作用是什么？",
+        "options": [
+          "为蓄电池充电",
+          "过滤空气中的灰尘",
+          "缓和路面冲击、保持车轮与路面良好接触",
+          "改变发动机排量"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "悬架由弹性元件、减震器和导向机构组成，用于缓冲路面颠簸、衰减振动，使车轮保持良好附着并保证乘坐舒适性。悬架损坏会导致车辆跑偏、轮胎偏磨和操控性下降。",
+        "tags": [
+          "行驶系统"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km1-c5-kp09",
+        "knowledgePoint": "行驶系统",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0291",
+        "type": "judge",
+        "stem": "减震器损坏会影响轮胎与路面的附着，导致制动距离延长。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "减震器失效后车轮会上下跳动，接地压力不稳定，遇到颠簸路面时轮胎容易短暂离地，抓地力下降，制动和转向性能都会变差。发现漏油或异响应及时更换。",
+        "tags": [
+          "行驶系统"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km1-c5-kp09",
+        "knowledgePoint": "行驶系统",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0292",
+        "type": "single",
+        "stem": "汽车三元催化器的作用是什么？",
+        "options": [
+          "净化发动机排气中的有害气体",
+          "增加发动机的进气量",
+          "为蓄电池充电",
+          "降低轮胎噪声"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "三元催化器安装在排气系统中，通过催化剂将尾气中的一氧化碳、碳氢化合物和氮氧化物转化为无害物质。使用含铅汽油或烧机油会使其中毒失效，导致排放超标。",
+        "tags": [
+          "排放系统"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km1-c5-kp10",
+        "knowledgePoint": "排放系统",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0293",
+        "type": "single",
+        "stem": "排气管排出蓝色烟雾通常说明什么？",
+        "options": [
+          "三元催化器工作正常",
+          "发动机烧机油",
+          "燃油标号过高",
+          "冷却液充足"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "蓝烟是机油进入燃烧室被燃烧的表现，常见于活塞环磨损、气门油封老化等情况。长期烧机油会使积碳增多、三元催化器中毒，应及时检修并检查机油消耗量。",
+        "tags": [
+          "故障判断"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第五十二条",
+        "knowledgePointId": "km1-c5-kp11",
+        "knowledgePoint": "故障判断",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0294",
+        "type": "single",
+        "stem": "前照灯远光灯的主要特点和用途是什么？",
+        "options": [
+          "只在雾天使用",
+          "用于照亮车辆号牌",
+          "照射距离远、亮度高，适用于无路灯且无对向车的路段",
+          "照射距离近，适合市区照明良好路段"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "远光灯照射距离远、光束平直，适合在没有路灯且无对向来车的路段使用。遇对向来车、跟车行驶或在照明良好的城市道路行驶时，应及时切换为近光灯。",
+        "tags": [
+          "灯光"
+        ],
+        "citation": "《道路交通安全法实施条例》第五十八条",
+        "knowledgePointId": "km1-c5-kp12",
+        "knowledgePoint": "灯光",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0295",
+        "type": "judge",
+        "stem": "夜间在照明良好的城市道路上行驶，应当使用远光灯以看得更清楚。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "照明良好的城市道路已有路灯照明，使用远光灯会造成对向驾驶人和行人眩目，反而增加危险。此类路段应使用近光灯，会车时还应在150米以外改用近光灯。",
+        "tags": [
+          "灯光"
+        ],
+        "citation": "《道路交通安全法实施条例》第五十八条",
+        "knowledgePointId": "km1-c5-kp12",
+        "knowledgePoint": "灯光",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0296",
+        "type": "single",
+        "stem": "汽车前雾灯的主要特点是什么？",
+        "options": [
+          "光线穿透力强，适合雾、雨、雪等能见度低的天气使用",
+          "亮度最高，适合夜间高速行驶",
+          "用于照亮车辆号牌",
+          "用于提示转向意图"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "前雾灯安装位置较低，光束宽而平，穿透雾、雨、雪的能力较强，可减少光线反射造成的眩目。雾天应配合近光灯、示廓灯和危险报警闪光灯一起使用。",
+        "tags": [
+          "灯光"
+        ],
+        "citation": "《道路交通安全法实施条例》第五十八条",
+        "knowledgePointId": "km1-c5-kp12",
+        "knowledgePoint": "灯光",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0297",
+        "type": "judge",
+        "stem": "机动车在道路上临时停车时，可以开启危险报警闪光灯提示其他车辆。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "危险报警闪光灯通过四个转向灯同时闪烁，向周围车辆发出警示。在道路上临时停车、发生故障、牵引故障车或遇低能见度天气时，应当开启危险报警闪光灯。",
+        "tags": [
+          "灯光"
+        ],
+        "citation": "《道路交通安全法》第五十二条",
+        "knowledgePointId": "km1-c5-kp12",
+        "knowledgePoint": "灯光",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0298",
+        "type": "single",
+        "stem": "示廓灯的主要作用是什么？",
+        "options": [
+          "指示车辆转向方向",
+          "照亮车辆号牌",
+          "夜间显示车辆的宽度和位置轮廓",
+          "照亮前方道路"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "示廓灯安装于车辆外缘，夜间点亮后可以显示车身的宽度和轮廓，便于其他驾驶人判断车辆位置和尺寸。夜间行车、临时停车和低能见度天气都应开启。",
+        "tags": [
+          "灯光"
+        ],
+        "citation": "《道路交通安全法实施条例》第五十九条",
+        "knowledgePointId": "km1-c5-kp12",
+        "knowledgePoint": "灯光",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0299",
+        "type": "single",
+        "stem": "制动灯的颜色和点亮时机是什么？",
+        "options": [
+          "白色，挂入倒挡时点亮",
+          "琥珀色，开启转向灯时点亮",
+          "蓝色，开启远光灯时点亮",
+          "红色，踩下制动踏板时点亮"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "制动灯为红色，踩下制动踏板时点亮，用于向后方车辆传递减速信号。制动灯不亮或常亮都会使后车误判，应及时检查灯泡和制动灯开关，避免追尾。",
+        "tags": [
+          "灯光"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十八条、第五十八条",
+        "knowledgePointId": "km1-c5-kp12",
+        "knowledgePoint": "灯光",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0300",
+        "type": "single",
+        "stem": "汽车倒车灯的颜色是什么？",
+        "options": [
+          "白色",
+          "红色",
+          "琥珀色",
+          "蓝色"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "倒车灯为白色，挂入倒挡时点亮，既照亮车后路面，也向周围车辆和行人表明本车正在倒车。倒车灯不亮会增加倒车时碰撞行人和其他车辆的风险。",
+        "tags": [
+          "灯光"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十八条、第五十八条",
+        "knowledgePointId": "km1-c5-kp12",
+        "knowledgePoint": "灯光",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0301",
+        "type": "judge",
+        "stem": "转向灯为琥珀色，变更车道前应当提前开启。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "转向灯为琥珀色，用于向其他交通参与者表明本车的转向或变道意图。变更车道、转弯、超车、驶离停车地点前都应提前开启，并在完成动作后及时关闭。",
+        "tags": [
+          "灯光"
+        ],
+        "citation": "《道路交通安全法实施条例》第五十条",
+        "knowledgePointId": "km1-c5-kp12",
+        "knowledgePoint": "灯光",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0302",
+        "type": "single",
+        "stem": "牌照灯的作用是什么？",
+        "options": [
+          "提示后方车辆减速",
+          "指示车辆宽度",
+          "夜间照亮车辆号牌，便于识别",
+          "照亮前方路面"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "牌照灯在开启示廓灯或前照灯时点亮，用于夜间照亮后号牌，使电子警察和后方车辆能够清晰识别。牌照灯不亮会被视为灯光装置不全，影响车辆合法上路。",
+        "tags": [
+          "灯光"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十八条、第五十八条",
+        "knowledgePointId": "km1-c5-kp12",
+        "knowledgePoint": "灯光",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0303",
+        "type": "judge",
+        "stem": "在禁止鸣喇叭的路段，遇行人挡路时可以短促鸣喇叭提醒。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "禁止鸣喇叭标志所在路段，任何情况下都不得鸣喇叭，医院、学校等区域尤其需要保持安静。遇行人挡路应减速、停车等待，不可用喇叭催促，否则属于违法行为。",
+        "tags": [
+          "喇叭使用"
+        ],
+        "citation": "《道路交通安全法实施条例》第五十一条",
+        "knowledgePointId": "km1-c5-kp13",
+        "knowledgePoint": "喇叭使用",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0304",
+        "type": "single",
+        "stem": "调整外后视镜时，合理的标准是什么？",
+        "options": [
+          "镜面中车身占四分之一左右，能看到后方较大范围路面",
+          "镜面中车身占一半以上",
+          "镜面只照地面",
+          "镜面朝外完全看不到车身"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "外后视镜调整以车身占镜面约四分之一、地平线位于镜面中部为宜，这样既能判断车身位置，又能获得较大的后方视野。两侧后视镜应分别调整，减少盲区。",
+        "tags": [
+          "驾驶准备"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km1-c5-kp14",
+        "knowledgePoint": "驾驶准备",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0305",
+        "type": "single",
+        "stem": "调整座椅头枕时，头枕中心应当与什么位置大致平齐？",
+        "options": [
+          "腰部",
+          "耳廓上沿",
+          "下巴",
+          "肩部"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "头枕中心应与耳廓上沿大致平齐，并尽量靠近头部，这样在追尾碰撞时才能有效支撑颈部，减少颈椎损伤。头枕过低会使颈部后仰过度，加重伤害。",
+        "tags": [
+          "驾驶准备"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km1-c5-kp14",
+        "knowledgePoint": "驾驶准备",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0306",
+        "type": "single",
+        "stem": "佩戴安全带时，肩带应当如何放置？",
+        "options": [
+          "绕过背后",
+          "放在身体一侧不系紧",
+          "跨过肩部锁骨并贴合胸前，不压住颈部",
+          "从腋下穿过"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "肩带应跨过肩部锁骨、贴合胸前，腰带应低置于髋部。安全带贴合身体才能有效分散碰撞冲击力，压在颈部会在碰撞时造成颈部伤害，放在背后则完全失去保护作用。",
+        "tags": [
+          "安全装备"
+        ],
+        "citation": "《道路交通安全法》第五十一条",
+        "knowledgePointId": "km1-c5-kp15",
+        "knowledgePoint": "安全装备",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0307",
+        "type": "judge",
+        "stem": "汽车装有安全气囊后，乘员可以不系安全带。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "安全气囊是辅助约束装置，必须与安全带配合才能发挥作用。未系安全带时，气囊弹出瞬间的高速冲击反而会对乘员头颈部造成严重伤害，因此不能以气囊替代安全带。",
+        "tags": [
+          "安全装备"
+        ],
+        "citation": "《道路交通安全法》第五十一条",
+        "knowledgePointId": "km1-c5-kp15",
+        "knowledgePoint": "安全装备",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0308",
+        "type": "single",
+        "stem": "儿童安全座椅应当安装在车辆的哪个位置最安全？",
+        "options": [
+          "后排座位",
+          "副驾驶座位",
+          "后排中间地板",
+          "后备箱内"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "儿童安全座椅应安装在后排座位，最好是驾驶员正后方或后排中间位置，远离安全气囊。副驾驶位置的安全气囊弹出时冲击力很大，可能对儿童造成致命伤害。",
+        "tags": [
+          "儿童安全"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km1-c5-kp16",
+        "knowledgePoint": "儿童安全",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0309",
+        "type": "judge",
+        "stem": "非全尺寸备胎使用时，最高车速一般不应超过每小时80公里。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "非全尺寸备胎胎面窄、承载能力和抓地力有限，胎侧通常标注最高车速限制，一般不超过每小时80公里。使用备胎应尽快修复或更换正常轮胎，避免长距离高速行驶。",
+        "tags": [
+          "轮胎"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km1-c5-kp02",
+        "knowledgePoint": "轮胎",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0310",
+        "type": "single",
+        "stem": "车辆的标准轮胎气压信息通常标注在什么位置？",
+        "options": [
+          "安全带上",
+          "备胎花纹上",
+          "驾驶室车门框或油箱盖内侧的标签上",
+          "前照灯玻璃上"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "厂家通常将标准胎压、轮胎规格和载重对应气压标注在驾驶室车门框、油箱盖内侧或使用说明书中。应按标注值定期检查，不要凭轮胎外观判断气压高低。",
+        "tags": [
+          "轮胎"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km1-c5-kp02",
+        "knowledgePoint": "轮胎",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0311",
+        "type": "judge",
+        "stem": "轮胎侧面出现鼓包时，只要没有漏气就可以继续行驶。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "鼓包说明轮胎内部帘布层已经断裂，结构强度严重下降，行驶中随时可能爆胎，尤其在高速或颠簸路面风险更高。发现鼓包必须立即更换，不得修补后继续使用。",
+        "tags": [
+          "轮胎"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km1-c5-kp02",
+        "knowledgePoint": "轮胎",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0312",
+        "type": "single",
+        "stem": "雨刮器刮不干净玻璃时，首先应当检查什么？",
+        "options": [
+          "雨刮胶条是否老化破损、玻璃表面是否有油膜",
+          "轮胎气压是否正常",
+          "制动液是否充足",
+          "蓄电池是否充满"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "雨刮刮不干净常见原因是胶条老化、开裂或玻璃表面附着油膜、虫渍。应清洁玻璃并检查胶条状态，必要时更换雨刮片；干刮会加速胶条磨损并划伤玻璃。",
+        "tags": [
+          "日常检查"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km1-c5-kp03",
+        "knowledgePoint": "日常检查",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0313",
+        "type": "single",
+        "stem": "前风窗玻璃起雾时，正确的处理方法是？",
+        "options": [
+          "打开后备箱通风",
+          "开启空调除雾功能并调整出风方向吹向风窗玻璃",
+          "用手直接擦拭玻璃",
+          "关闭所有车窗并提高车速"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "车内外温差和湿度会导致风窗玻璃起雾，遮挡视线十分危险。应开启空调除雾功能，将出风方向调至风窗玻璃，必要时开启外循环降低车内湿度，切勿边行驶边用手擦拭。",
+        "tags": [
+          "驾驶操作"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第四十六条",
+        "knowledgePointId": "km1-c5-kp17",
+        "knowledgePoint": "驾驶操作",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0314",
+        "type": "single",
+        "stem": "车辆在平直道路上行驶时持续跑偏，可能的原因是什么？",
+        "options": [
+          "蓄电池电量充足",
+          "玻璃水不足",
+          "前轮定位失准、左右轮胎气压不一致或制动器拖滞",
+          "燃油标号过高"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "车辆跑偏常见于前轮定位参数失准、左右胎压不等、轮胎磨损不均或一侧制动器拖滞。长期跑偏会导致轮胎偏磨、操控性下降，应及时做四轮定位和制动系统检查。",
+        "tags": [
+          "故障判断"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第五十二条",
+        "knowledgePointId": "km1-c5-kp11",
+        "knowledgePoint": "故障判断",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0315",
+        "type": "single",
+        "stem": "高速行驶时方向盘明显抖动，最可能的原因是什么？",
+        "options": [
+          "发动机机油过多",
+          "蓄电池电量不足",
+          "玻璃水不足",
+          "车轮动平衡不良或轮胎异常磨损"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "高速时方向盘抖动多由车轮动平衡失准、轮辋变形或轮胎磨损不均引起，车速越高抖动越明显，还会加剧悬架和转向系统磨损。应做动平衡和轮胎检查。",
+        "tags": [
+          "故障判断"
+        ],
+        "citation": "《中华人民共和国道路交通安全法实施条例》第七十八条、第八十条",
+        "knowledgePointId": "km1-c5-kp11",
+        "knowledgePoint": "故障判断",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0316",
+        "type": "single",
+        "stem": "冬季启动发动机后，正确的做法是什么？",
+        "options": [
+          "怠速片刻后低速平稳行驶，逐步升温",
+          "原地长时间怠速热车十几分钟",
+          "立即高速大负荷行驶",
+          "反复踩加速踏板轰油门升温"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "现代电喷发动机不需要长时间原地热车，怠速片刻待机油压力建立后即可低速行驶，通过轻负荷运转使发动机和各部件逐步升温，既省油又减少磨损和排放。",
+        "tags": [
+          "操作规程"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km1-c5-kp05",
+        "knowledgePoint": "操作规程",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0317",
+        "type": "judge",
+        "stem": "冬季启动发动机后，原地长时间怠速热车是最科学的方式。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "长时间原地怠速热车升温缓慢，还会造成燃油浪费、积碳增多和尾气排放增加。正确方式是怠速片刻后以低速平稳行驶，在水温正常前避免急加速和高转速运转。",
+        "tags": [
+          "操作规程"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km1-c5-kp05",
+        "knowledgePoint": "操作规程",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0318",
+        "type": "single",
+        "stem": "汽油车排气管排出黑色烟雾，通常说明什么？",
+        "options": [
+          "发动机烧机油",
+          "三元催化器工作正常",
+          "混合气过浓、燃烧不完全",
+          "冷却液进入燃烧室"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "黑烟是燃油燃烧不完全产生的碳颗粒，常见于混合气过浓、空气滤清器堵塞、喷油器滴漏或氧传感器故障。应及时检修，否则会增加油耗、积碳并污染排放。",
+        "tags": [
+          "故障判断"
+        ],
+        "citation": "《中华人民共和国道路交通安全法》第五十二条",
+        "knowledgePointId": "km1-c5-kp11",
+        "knowledgePoint": "故障判断",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0319",
+        "type": "judge",
+        "stem": "连续下坡导致制动器温度过高时，应立即向制动盘泼冷水降温。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "高温制动盘骤遇冷水会因急剧收缩而变形、开裂，导致制动效能进一步下降。正确做法是停车自然冷却，日常下长坡应使用低速挡和发动机制动，避免制动器持续过热。",
+        "tags": [
+          "制动系统"
+        ],
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "knowledgePointId": "km1-c5-kp07",
+        "knowledgePoint": "制动系统",
+        "difficulty": 3,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0320",
+        "type": "single",
+        "stem": "按周期更换发动机机油的主要目的是什么？",
+        "options": [
+          "保持润滑和散热性能，减少机件磨损",
+          "提高发动机排量",
+          "增加燃油箱容积",
+          "提升轮胎附着力"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "机油在使用中会氧化变质、夹杂金属屑和积碳，润滑、清洁和散热能力下降。按周期更换机油和机油滤清器，可以有效减少发动机磨损，延长使用寿命。",
+        "tags": [
+          "维护保养"
+        ],
+        "citation": "《道路交通安全违法行为记分管理办法》（公安部令第163号）",
+        "knowledgePointId": "km1-c5-kp18",
+        "knowledgePoint": "维护保养",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0465",
+        "type": "judge",
+        "stem": "防抱死制动系统可在紧急制动时防止车轮完全抱死，但仍不能替代安全车距。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "ABS 能改善紧急制动时的方向控制，但制动距离仍受速度、路面和轮胎影响。",
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "tags": [
+          "制动系统"
+        ],
+        "knowledgePointId": "km1-c5-kp07",
+        "knowledgePoint": "制动系统",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0466",
+        "type": "single",
+        "stem": "防抱死制动系统的主要作用是什么？",
+        "options": [
+          "自动提高最高车速",
+          "防止紧急制动时车轮抱死",
+          "替代驾驶人观察",
+          "关闭发动机"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "ABS 通过调节制动力防止车轮长时间抱死，使驾驶人更容易保持转向控制。",
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "tags": [
+          "制动系统"
+        ],
+        "knowledgePointId": "km1-c5-kp07",
+        "knowledgePoint": "制动系统",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0467",
+        "type": "judge",
+        "stem": "轮胎气压只要看起来没有完全瘪掉，就不需要检查。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "轮胎气压过低或过高都会影响抓地、制动和爆胎风险，应按车辆要求定期检查。",
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "tags": [
+          "轮胎"
+        ],
+        "knowledgePointId": "km1-c5-kp02",
+        "knowledgePoint": "轮胎",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0468",
+        "type": "single",
+        "stem": "轮胎气压明显低于车辆规定值时，最合理的处理是什么？",
+        "options": [
+          "补气至规定范围并检查漏气原因",
+          "继续高速行驶",
+          "故意放得更低",
+          "用胶带封住气门"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "气压不足会增加滚动阻力和胎温，应恢复标准气压并排除漏气隐患。",
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "tags": [
+          "轮胎"
+        ],
+        "knowledgePointId": "km1-c5-kp02",
+        "knowledgePoint": "轮胎",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0469",
+        "type": "judge",
+        "stem": "轮胎胎面花纹磨损到规定极限后，雨天排水能力下降，应及时更换。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "花纹深度不足会降低湿地抓地力和排水性能，增加打滑风险。",
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "tags": [
+          "轮胎磨损"
+        ],
+        "knowledgePointId": "km1-c5-kp19",
+        "knowledgePoint": "轮胎磨损",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0470",
+        "type": "single",
+        "stem": "轮胎花纹严重磨损对雨天行驶的主要影响是什么？",
+        "options": [
+          "车辆自动限速",
+          "油耗完全不变",
+          "排水能力下降，容易打滑",
+          "制动距离缩短"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "沟槽变浅会削弱排水，容易形成水膜并发生滑水。",
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "tags": [
+          "轮胎磨损"
+        ],
+        "knowledgePointId": "km1-c5-kp19",
+        "knowledgePoint": "轮胎磨损",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0471",
+        "type": "judge",
+        "stem": "制动踏板行程突然变长或制动效果明显下降时，应继续高速行驶观察。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "制动系统异常应立即减速，在安全地点停车检查，不能冒险继续行驶。",
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "tags": [
+          "制动故障"
+        ],
+        "knowledgePointId": "km1-c5-kp20",
+        "knowledgePoint": "制动故障",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0472",
+        "type": "single",
+        "stem": "行驶中发现制动踏板变软、制动效果下降，应优先怎样处理？",
+        "options": [
+          "加速测试制动力",
+          "降低车速并在安全地点停车检查",
+          "连续高速制动",
+          "关闭发动机滑行"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "制动异常直接威胁安全，应尽快降低速度并停止使用车辆。",
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "tags": [
+          "制动故障"
+        ],
+        "knowledgePointId": "km1-c5-kp20",
+        "knowledgePoint": "制动故障",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0473",
+        "type": "judge",
+        "stem": "驻车制动器应能在车辆停放时防止车辆自行溜动。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "驻车制动用于固定停放车辆，坡道停车时还应配合挡位和车轮方向。",
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "tags": [
+          "驻车制动"
+        ],
+        "knowledgePointId": "km1-c5-kp21",
+        "knowledgePoint": "驻车制动",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0474",
+        "type": "single",
+        "stem": "车辆在坡道停车后，除拉紧驻车制动外还应注意什么？",
+        "options": [
+          "选择合适挡位并防止车辆溜动",
+          "只开启转向灯",
+          "把方向盘锁住不动",
+          "保持发动机高速运转"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "坡道停车应综合使用驻车制动、挡位和转向角度，防止车辆滑移。",
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "tags": [
+          "驻车制动"
+        ],
+        "knowledgePointId": "km1-c5-kp21",
+        "knowledgePoint": "驻车制动",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0475",
+        "type": "judge",
+        "stem": "发动机机油不足可能导致润滑不良，但报警灯亮起后仍可长时间行驶。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "机油压力或液位异常可能造成发动机损坏，应在安全地点停车检查。",
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "tags": [
+          "发动机润滑"
+        ],
+        "knowledgePointId": "km1-c5-kp22",
+        "knowledgePoint": "发动机润滑",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0476",
+        "type": "single",
+        "stem": "机油压力报警灯亮起时，正确做法是什么？",
+        "options": [
+          "提高转速消除报警",
+          "继续长途行驶",
+          "尽快安全停车并检查",
+          "只关闭仪表灯"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "机油压力不足会导致润滑失效，继续运行可能造成严重机械损伤。",
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "tags": [
+          "发动机润滑"
+        ],
+        "knowledgePointId": "km1-c5-kp22",
+        "knowledgePoint": "发动机润滑",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0477",
+        "type": "judge",
+        "stem": "发动机冷却液温度过高时，应立即熄火并马上打开散热器盖检修。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "高温时冷却系统有压力，直接打开可能被高温液体烫伤，应安全停车待降温后处理。",
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "tags": [
+          "冷却系统"
+        ],
+        "knowledgePointId": "km1-c5-kp23",
+        "knowledgePoint": "冷却系统",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0478",
+        "type": "single",
+        "stem": "冷却液温度过高时，应先采取什么措施？",
+        "options": [
+          "立即打开散热器盖",
+          "安全停车并等待系统降温",
+          "继续高速行驶散热",
+          "向发动机浇冷水"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "高温开盖和骤冷都有危险，应停车并让专业检查确认原因。",
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "tags": [
+          "冷却系统"
+        ],
+        "knowledgePointId": "km1-c5-kp23",
+        "knowledgePoint": "冷却系统",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0479",
+        "type": "judge",
+        "stem": "蓄电池接线柱出现严重腐蚀或松动时，可能影响启动和充电。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "接线柱松动会增大电阻并造成接触不良，应清洁并紧固。",
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "tags": [
+          "电气系统"
+        ],
+        "knowledgePointId": "km1-c5-kp04",
+        "knowledgePoint": "电气系统",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0480",
+        "type": "single",
+        "stem": "车辆启动时仅听到短促“咔哒”声，蓄电池接线处又较松动，应检查什么？",
+        "options": [
+          "蓄电池连接与充电状态",
+          "轮胎花纹颜色",
+          "后视镜角度",
+          "车内香氛"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "启动电流较大，接线松动或电量不足会造成启动困难。",
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "tags": [
+          "电气系统"
+        ],
+        "knowledgePointId": "km1-c5-kp04",
+        "knowledgePoint": "电气系统",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0481",
+        "type": "judge",
+        "stem": "安全气囊可以在碰撞后自动清除车内所有危险，因此不需要配合安全带。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "安全气囊与安全带协同工作，未系安全带时气囊甚至可能造成额外伤害。",
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "tags": [
+          "被动安全"
+        ],
+        "knowledgePointId": "km1-c5-kp24",
+        "knowledgePoint": "被动安全",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0482",
+        "type": "single",
+        "stem": "安全气囊发挥保护作用时，还需要驾驶人怎样配合？",
+        "options": [
+          "把身体靠近方向盘",
+          "拆除座椅头枕",
+          "正确系好安全带",
+          "抱紧转向盘"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "安全带限制人体运动，使气囊在合适位置提供缓冲，两者必须配合。",
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "tags": [
+          "被动安全"
+        ],
+        "knowledgePointId": "km1-c5-kp24",
+        "knowledgePoint": "被动安全",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0483",
+        "type": "judge",
+        "stem": "调整座椅和头枕时应确保操作踏板方便、视野良好，头枕能支撑头部。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "正确坐姿有助于稳定控制车辆，并在追尾时减少颈部损伤。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "驾驶姿势"
+        ],
+        "knowledgePointId": "km1-c5-kp25",
+        "knowledgePoint": "驾驶姿势",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0484",
+        "type": "single",
+        "stem": "调整驾驶座椅后，最基本的检查标准是什么？",
+        "options": [
+          "坐得越低越好",
+          "能轻松操作踏板并保持良好视野",
+          "胸部紧贴转向盘",
+          "看不到仪表"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "座椅位置应兼顾操作、观察和安全距离，不能为了姿势牺牲控制能力。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "驾驶姿势"
+        ],
+        "knowledgePointId": "km1-c5-kp25",
+        "knowledgePoint": "驾驶姿势",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0485",
+        "type": "judge",
+        "stem": "车辆外部后视镜只需观察车身，不需要关注侧后方盲区。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "后视镜用于观察侧后方，盲区还需结合转头观察，不能只看车身。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "后视镜"
+        ],
+        "knowledgePointId": "km1-c5-kp26",
+        "knowledgePoint": "后视镜",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0486",
+        "type": "single",
+        "stem": "内后视镜和左右外后视镜调整后，主要目的是什么？",
+        "options": [
+          "尽量扩大后方和侧后方视野",
+          "只观察乘车人",
+          "只观察后排座椅",
+          "完全替代转头观察"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "合理调整后视镜可减少盲区，但变道前仍需补充盲区观察。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "后视镜"
+        ],
+        "knowledgePointId": "km1-c5-kp26",
+        "knowledgePoint": "后视镜",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0487",
+        "type": "judge",
+        "stem": "前照灯照射高度过高可能使对向驾驶人眩目，应及时调整。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "灯光高度和角度不合适会降低会车安全，应保持符合规定。",
+        "citation": "GB 4785—2019《汽车及挂车外部照明和光信号装置的安装规定》",
+        "tags": [
+          "照明装置"
+        ],
+        "knowledgePointId": "km1-c5-kp27",
+        "knowledgePoint": "照明装置",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0488",
+        "type": "single",
+        "stem": "夜间发现前照灯近光照射过高、会车时影响对方时，应怎样处理？",
+        "options": [
+          "改用远光灯",
+          "关闭近光灯",
+          "检查并调整灯光高度",
+          "继续使用时让对方避让"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "近光高度应合理，既照亮前方道路，也避免直射对向驾驶人眼睛。",
+        "citation": "GB 4785—2019《汽车及挂车外部照明和光信号装置的安装规定》",
+        "tags": [
+          "照明装置"
+        ],
+        "knowledgePointId": "km1-c5-kp27",
+        "knowledgePoint": "照明装置",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0489",
+        "type": "judge",
+        "stem": "制动灯、转向灯和示廓灯损坏不会影响行车安全，可以以后再修。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "信号灯用于向其他交通参与者表达车辆意图，损坏会增加碰撞风险，应及时维修。",
+        "citation": "GB 4785—2019《汽车及挂车外部照明和光信号装置的安装规定》",
+        "tags": [
+          "信号装置"
+        ],
+        "knowledgePointId": "km1-c5-kp28",
+        "knowledgePoint": "信号装置",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0490",
+        "type": "single",
+        "stem": "发现一侧转向灯不亮时，应怎样处理？",
+        "options": [
+          "改为持续开危险报警灯替代",
+          "及时维修后再使用车辆",
+          "只在白天行驶即可",
+          "用手势代替所有情况"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "转向灯是重要示警装置，故障不应带病上路。",
+        "citation": "GB 4785—2019《汽车及挂车外部照明和光信号装置的安装规定》",
+        "tags": [
+          "信号装置"
+        ],
+        "knowledgePointId": "km1-c5-kp28",
+        "knowledgePoint": "信号装置",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0491",
+        "type": "judge",
+        "stem": "雨刮器无法刮净挡风玻璃时，会降低雨天前方视野。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "清晰视野是安全驾驶的基础，雨刮片老化或玻璃油膜应处理。",
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "tags": [
+          "雨刮器"
+        ],
+        "knowledgePointId": "km1-c5-kp29",
+        "knowledgePoint": "雨刮器",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0492",
+        "type": "single",
+        "stem": "雨天发现雨刮器刮过后玻璃仍有大片水痕，应重点检查什么？",
+        "options": [
+          "雨刮片与玻璃清洁状态",
+          "座椅颜色",
+          "车辆音响",
+          "备胎品牌"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "雨刮片老化或玻璃油膜会造成视线模糊，应及时清洁或更换。",
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "tags": [
+          "雨刮器"
+        ],
+        "knowledgePointId": "km1-c5-kp29",
+        "knowledgePoint": "雨刮器",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0493",
+        "type": "judge",
+        "stem": "车窗起雾时可以一边行驶一边用手反复擦拭，以保持视野。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "行驶中用手擦玻璃会分散注意力，应使用除雾和空调功能安全处理。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "除雾"
+        ],
+        "knowledgePointId": "km1-c5-kp30",
+        "knowledgePoint": "除雾",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0494",
+        "type": "single",
+        "stem": "雨天车内玻璃起雾，最安全的处理方式是什么？",
+        "options": [
+          "停车后用手擦除行驶中多次擦",
+          "完全关闭车窗并加速",
+          "开启除雾和空调并保持安全驾驶",
+          "用纸张贴住玻璃"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "除雾功能能持续改善视野，避免驾驶中频繁分心。",
+        "citation": "GA/T 1773.1—2021《机动车驾驶人安全文明操作规范 第1部分：通用要求》",
+        "tags": [
+          "除雾"
+        ],
+        "knowledgePointId": "km1-c5-kp30",
+        "knowledgePoint": "除雾",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0495",
+        "type": "judge",
+        "stem": "车辆仪表上的红色警告灯通常比绿色指示灯更需要立即关注。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "红色通常表示危险或严重故障，绿色多为功能开启提示，应及时确认红色警告。",
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "tags": [
+          "仪表"
+        ],
+        "knowledgePointId": "km1-c5-kp01",
+        "knowledgePoint": "仪表",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0496",
+        "type": "single",
+        "stem": "仪表盘出现红色制动系统警告灯时，应优先怎样做？",
+        "options": [
+          "忽略并继续行驶",
+          "安全减速停车并检查",
+          "只看车速表",
+          "关闭仪表背光"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "红色警告可能表示制动液不足或系统故障，应尽快排查。",
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "tags": [
+          "仪表"
+        ],
+        "knowledgePointId": "km1-c5-kp01",
+        "knowledgePoint": "仪表",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0497",
+        "type": "judge",
+        "stem": "胎压监测系统报警后，应减速并在安全地点检查轮胎状态。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "胎压异常可能导致操控下降或爆胎，必须尽快确认。",
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "tags": [
+          "胎压监测"
+        ],
+        "knowledgePointId": "km1-c5-kp31",
+        "knowledgePoint": "胎压监测",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0498",
+        "type": "single",
+        "stem": "行驶中胎压监测报警灯突然亮起，正确做法是什么？",
+        "options": [
+          "降低车速并安全停车检查",
+          "立即急刹车",
+          "继续高速行驶",
+          "直接拆下报警器"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "平稳减速能够降低失稳风险，停车后应检查漏气、异物和胎压。",
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "tags": [
+          "胎压监测"
+        ],
+        "knowledgePointId": "km1-c5-kp31",
+        "knowledgePoint": "胎压监测",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0499",
+        "type": "judge",
+        "stem": "车辆电子稳定系统能够帮助抑制侧滑，但不能突破轮胎抓地极限。",
+        "options": [
+          "正确",
+          "错误"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "电子系统只能辅助修正，湿滑路面和高速转向仍可能超出物理抓地能力。",
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "tags": [
+          "电子稳定系统"
+        ],
+        "knowledgePointId": "km1-c5-kp32",
+        "knowledgePoint": "电子稳定系统",
+        "difficulty": 1,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      },
+      {
+        "id": "km1-0500",
+        "type": "single",
+        "stem": "电子稳定系统的主要功能是什么？",
+        "options": [
+          "自动提高车速",
+          "替代轮胎抓地力",
+          "辅助抑制车辆侧滑和失控",
+          "清除所有道路风险"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "稳定系统通过制动和动力调节帮助车辆保持方向，但不能替代谨慎驾驶。",
+        "citation": "GB 7258—2017《机动车运行安全技术条件》",
+        "tags": [
+          "电子稳定系统"
+        ],
+        "knowledgePointId": "km1-c5-kp32",
+        "knowledgePoint": "电子稳定系统",
+        "difficulty": 2,
+        "sourceType": "original",
+        "reviewStatus": "published",
+        "media": null
+      }
+    ],
+    "knowledgePoints": [
+      {
+        "id": "km1-c5-kp01",
+        "title": "仪表"
+      },
+      {
+        "id": "km1-c5-kp02",
+        "title": "轮胎"
+      },
+      {
+        "id": "km1-c5-kp03",
+        "title": "日常检查"
+      },
+      {
+        "id": "km1-c5-kp04",
+        "title": "电气系统"
+      },
+      {
+        "id": "km1-c5-kp05",
+        "title": "操作规程"
+      },
+      {
+        "id": "km1-c5-kp06",
+        "title": "传动系统"
+      },
+      {
+        "id": "km1-c5-kp07",
+        "title": "制动系统"
+      },
+      {
+        "id": "km1-c5-kp08",
+        "title": "转向系统"
+      },
+      {
+        "id": "km1-c5-kp09",
+        "title": "行驶系统"
+      },
+      {
+        "id": "km1-c5-kp10",
+        "title": "排放系统"
+      },
+      {
+        "id": "km1-c5-kp11",
+        "title": "故障判断"
+      },
+      {
+        "id": "km1-c5-kp12",
+        "title": "灯光"
+      },
+      {
+        "id": "km1-c5-kp13",
+        "title": "喇叭使用"
+      },
+      {
+        "id": "km1-c5-kp14",
+        "title": "驾驶准备"
+      },
+      {
+        "id": "km1-c5-kp15",
+        "title": "安全装备"
+      },
+      {
+        "id": "km1-c5-kp16",
+        "title": "儿童安全"
+      },
+      {
+        "id": "km1-c5-kp17",
+        "title": "驾驶操作"
+      },
+      {
+        "id": "km1-c5-kp18",
+        "title": "维护保养"
+      },
+      {
+        "id": "km1-c5-kp19",
+        "title": "轮胎磨损"
+      },
+      {
+        "id": "km1-c5-kp20",
+        "title": "制动故障"
+      },
+      {
+        "id": "km1-c5-kp21",
+        "title": "驻车制动"
+      },
+      {
+        "id": "km1-c5-kp22",
+        "title": "发动机润滑"
+      },
+      {
+        "id": "km1-c5-kp23",
+        "title": "冷却系统"
+      },
+      {
+        "id": "km1-c5-kp24",
+        "title": "被动安全"
+      },
+      {
+        "id": "km1-c5-kp25",
+        "title": "驾驶姿势"
+      },
+      {
+        "id": "km1-c5-kp26",
+        "title": "后视镜"
+      },
+      {
+        "id": "km1-c5-kp27",
+        "title": "照明装置"
+      },
+      {
+        "id": "km1-c5-kp28",
+        "title": "信号装置"
+      },
+      {
+        "id": "km1-c5-kp29",
+        "title": "雨刮器"
+      },
+      {
+        "id": "km1-c5-kp30",
+        "title": "除雾"
+      },
+      {
+        "id": "km1-c5-kp31",
+        "title": "胎压监测"
+      },
+      {
+        "id": "km1-c5-kp32",
+        "title": "电子稳定系统"
+      }
+    ]
+  }
+}

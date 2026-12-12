@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "驾道 · 学车考驾照"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "驾道 · 3D 学车模拟"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "驾道"
+    }
+  ]
+}

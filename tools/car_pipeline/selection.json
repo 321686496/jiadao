@@ -1,0 +1,213 @@
+[
+  {
+    "id": "audi_a8_d4",
+    "brand": "奥迪",
+    "name": "A8L",
+    "uid": "034ca2941e704dcfb286cd1800c08e08",
+    "length": 5.27,
+    "yaw": 0,
+    "cockpit": {
+      "driverX": 0.37,
+      "eyeY": 1.18,
+      "eyeZ": -0.09
+    },
+    "height": 1.49,
+    "glassMaterials": [
+      "windowglass.073",
+      "clearglass.078"
+    ]
+  },
+  {
+    "id": "audi_a6_c8",
+    "brand": "奥迪",
+    "name": "A6L",
+    "uid": "04925f2cea0c4090a58d13d88e3f16d9",
+    "length": 5.05,
+    "yaw": 0,
+    "cockpit": {
+      "driverX": 0.35,
+      "eyeY": 1.1,
+      "eyeZ": -0.06
+    },
+    "height": 1.46
+  },
+  {
+    "id": "cadillac_ct5",
+    "brand": "凯迪拉克",
+    "name": "CT5",
+    "uid": "fee53419bf07472abec92f155de467a7",
+    "length": 4.92,
+    "yaw": 0,
+    "cockpit": {
+      "driverX": 0.34,
+      "eyeY": 1.06,
+      "eyeZ": -0.05
+    },
+    "height": 1.45,
+    "hideMaterials": [
+      "edge_color000255"
+    ],
+    "glassMaterials": [
+      "_2020_Cadillac_CT5_r_glass",
+      "_2020_Cadillac_CT5_glass",
+      "_2020_Cadillac_CT5_d_glass",
+      "_2020_Cadillac_CT5_o_glass",
+      "_2020_Cadillac_CT5_vd_glass"
+    ]
+  },
+  {
+    "id": "vw_magotan_b8",
+    "brand": "大众",
+    "name": "迈腾 B8",
+    "uid": "a043500349fc4f61973793a5b23984f9",
+    "length": 4.87,
+    "yaw": 0,
+    "cockpit": {
+      "driverX": 0.34,
+      "eyeY": 1.06,
+      "eyeZ": -0.1
+    },
+    "height": 1.46,
+    "glassMaterials": [
+      "VWMI_Glass1",
+      "VWMI_Glass_Light1"
+    ]
+  },
+  {
+    "id": "vw_tiguan_l",
+    "brand": "大众",
+    "name": "途观 L",
+    "uid": "1d7d043003df486aa66f83f566553634",
+    "length": 4.73,
+    "yaw": 0,
+    "cockpit": {
+      "driverX": 0.35,
+      "eyeY": 1.16,
+      "eyeZ": -0.08
+    },
+    "height": 1.67,
+    "glassMaterials": [
+      "glass"
+    ]
+  },
+  {
+    "id": "bmw_530li",
+    "brand": "宝马",
+    "name": "530Li",
+    "uid": "e81bcaf6dc0b42638b3386bc2f870286",
+    "length": 5.1,
+    "yaw": 0,
+    "cockpit": {
+      "driverX": 0.36,
+      "eyeY": 1.12,
+      "eyeZ": -0.08
+    },
+    "height": 1.5
+  },
+  {
+    "id": "merc_e300",
+    "brand": "奔驰",
+    "name": "E 300 L",
+    "uid": "dd08667063514040aa27387803bc6e8d",
+    "length": 5.07,
+    "yaw": 0,
+    "cockpit": {
+      "driverX": 0.36,
+      "eyeY": 1.25,
+      "eyeZ": -0.04
+    },
+    "height": 1.47,
+    "glassMaterials": [
+      "glass_invisible",
+      "flanje_e_class_glass",
+      "flanje_e_class_glass_tinted"
+    ]
+  },
+  {
+    "id": "porsche_911",
+    "brand": "保时捷",
+    "name": "911 Turbo S",
+    "uid": "86b221dd27514b408f8a8ed4e625bbea",
+    "length": 4.535,
+    "yaw": 0,
+    "cockpit": {
+      "driverX": 0.33,
+      "eyeY": 1.03,
+      "eyeZ": -0.05
+    },
+    "height": 1.3,
+    "glassMaterials": [
+      "glass"
+    ]
+  },
+  {
+    "id": "volvo_xc60",
+    "brand": "沃尔沃",
+    "name": "XC60",
+    "uid": "986e54be12664ff59d0748d003883ace",
+    "length": 4.71,
+    "yaw": 0,
+    "cockpit": {
+      "driverX": 0.36,
+      "eyeY": 1.18,
+      "eyeZ": -0.08
+    },
+    "height": 1.66,
+    "glassMaterials": [
+      "Carro_Vidros2",
+      "Carro_Vidros2_1"
+    ]
+  },
+  {
+    "id": "toyota_camry",
+    "brand": "丰田",
+    "name": "凯美瑞",
+    "uid": "98c70e5aa53446728fea4d8f448bbf33",
+    "length": 4.88,
+    "yaw": 0,
+    "cockpit": {
+      "driverX": 0.35,
+      "eyeY": 1.08,
+      "eyeZ": -0.08
+    },
+    "height": 1.45,
+    "glassMaterials": [
+      "EGLASS1.001",
+      "GLASS.001",
+      "GLASS1.001",
+      "RVGLASS.001",
+      "RGLASS2.001"
+    ]
+  },
+  {
+    "id": "honda_accord",
+    "brand": "本田",
+    "name": "雅阁",
+    "uid": "89820f6164ec491da844f286b612d8d4",
+    "length": 4.98,
+    "yaw": 0,
+    "cockpit": {
+      "driverX": 0.35,
+      "eyeY": 1.48,
+      "eyeZ": -0.12
+    },
+    "height": 1.45,
+    "glassMaterials": [
+      "material_0"
+    ]
+  },
+  {
+    "id": "byd_han",
+    "brand": "比亚迪",
+    "name": "汉 EV",
+    "uid": "32534b0677de43e39c2dc7d520f9056c",
+    "length": 4.98,
+    "yaw": 0,
+    "cockpit": {
+      "driverX": 0.35,
+      "eyeY": 1.08,
+      "eyeZ": -0.08
+    },
+    "height": 1.5
+  }
+]

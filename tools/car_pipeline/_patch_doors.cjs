@@ -1,0 +1,8 @@
+const fs=require('fs');const p='app/lib/features/simulate/engine.dart';let s=fs.readFileSync(p,'utf8').replace(/\r\n/g,'\n');const add=fs.readFileSync('tools/car_pipeline/_door_panels.txt','utf8').replace(/\r\n/g,'\n');
+s=s.replace('  double viewYawOffset = 0;\n','  double frontLeftDoor = 0;\n  double frontRightDoor = 0;\n  double rearLeftDoor = 0;\n  double rearRightDoor = 0;\n  double viewYawOffset = 0;\n');
+const doorUpdate='    bodyBob = math.sin(wheelSpin) * (.006 + spd * .0015);\n';if(!s.includes(doorUpdate))throw new Error('door update marker');s=s.replace(doorUpdate,doorUpdate+'    frontLeftDoor += ((driverDoorOpen ? 1 : 0) - frontLeftDoor) * math.min(1, dt * 5);\n    frontRightDoor += ((passengerDoorOpen ? 1 : 0) - frontRightDoor) * math.min(1, dt * 5);\n    rearLeftDoor += ((leftRearDoorOpen ? 1 : 0) - rearLeftDoor) * math.min(1, dt * 5);\n    rearRightDoor += ((rightRearDoorOpen ? 1 : 0) - rearRightDoor) * math.min(1, dt * 5);\n');
+s=s.replace('  final double heightMeters;\n\n  SimCarSprites({','  final double heightMeters;\n  final Color accent;\n\n  SimCarSprites({');
+s=s.replace('    this.heightMeters = 1.42,\n  });','    this.heightMeters = 1.42,\n    this.accent = const Color(0xFF2D5C88),\n  });');
+const marker='  /// 车外轮胎接触印：前轮随方向盘偏转，胎纹随轮速滚动。';if(!s.includes(marker))throw new Error('contacts marker');s=s.replace(marker,add+marker);
+const call='    _drawWheelContacts(canvas, cam, sprites);\n';if(!s.includes(call))throw new Error('call marker');s=s.replace(call,call+'    _drawDoorPanels(canvas, cam, sprites);\n');
+fs.writeFileSync(p,s);console.log('doors added');

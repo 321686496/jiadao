@@ -1,0 +1,25 @@
+const report = [];
+for (const car of cars) {
+  const dir = path.join(ASSETS, car.id);
+  if (!force && ['chase.png', 'top.png', 'cockpit.png', 'card.png'].every((f) => fs.existsSync(path.join(dir, f)))) {
+    console.log(`SKIP ${car.id}`); continue;
+  }
+  let done = null;
+  let lastError = '';
+  for (let attempt = 1; attempt <= 2 && !done; attempt++) {
+    const page = await ctx.newPage();
+    try {
+      const t0 = Date.now();
+      const r = await renderOne(page, car);
+      done = r;
+      console.log(`OK ${car.id} ${Math.round((Date.now() - t0) / 1000)}s len=${r.lengthUnits.toFixed(1)}u scale=${r.scale.toFixed(4)} cockW=${(r.cockpit.windClear * 100).toFixed(0)}% cockD=${(r.cockpit.dashSolid * 100).toFixed(0)}%`);
+    } catch (e) {
+      lastError = String(e.message || e);
+      console.error(`FAIL ${car.id} attempt ${attempt}: ${lastError}`);
+    } finally {
+      await page.close().catch(() => {});
+    }
+  }
+  if (done) report.push(done);
+  else report.push({ id: car.id, ok: false, error: lastError });
+}

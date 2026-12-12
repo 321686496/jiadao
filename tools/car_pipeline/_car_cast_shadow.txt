@@ -1,0 +1,28 @@
+    // 低角度阳光的长投影与地面暖反光
+    final castRect = Rect.fromCenter(
+      center: Offset(ground.dx - screenW * .30, ground.dy + screenW * .025),
+      width: screenW * 1.42,
+      height: screenW * .30,
+    );
+    canvas.drawOval(
+      castRect,
+      Paint()
+        ..shader = RadialGradient(colors: [
+          Colors.black.withOpacity(.20),
+          Colors.black.withOpacity(0),
+        ]).createShader(castRect),
+    );
+    final bounceRect = Rect.fromCenter(
+      center: Offset(ground.dx, ground.dy + screenW * .006),
+      width: screenW * .92,
+      height: screenW * .12,
+    );
+    canvas.drawOval(
+      bounceRect,
+      Paint()
+        ..shader = RadialGradient(colors: [
+          const Color(0xFFFFE2A8).withOpacity(.13),
+          const Color(0xFFFFE2A8).withOpacity(0),
+        ]).createShader(bounceRect),
+    );
+

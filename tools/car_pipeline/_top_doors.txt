@@ -1,0 +1,35 @@
+    // 俯视车门：与开关门状态联动，向车外展开。
+    final doors = [
+      [-1.0, true, engine.frontLeftDoor],
+      [1.0, true, engine.frontRightDoor],
+      [-1.0, false, engine.rearLeftDoor],
+      [1.0, false, engine.rearRightDoor],
+    ];
+    for (final d in doors) {
+      final side = d[0] as double;
+      final front = d[1] as bool;
+      final open = d[2] as double;
+      if (open < .02) continue;
+      final hingeX = side * width * .47;
+      final hingeZ = (front ? -1 : 1) * height * .13;
+      final doorLen = height * .23;
+      final angle = open * 1.18;
+      final edgeX = hingeX + side * math.sin(angle) * doorLen;
+      final edgeZ = hingeZ + (front ? -1 : 1) * math.cos(angle) * doorLen;
+      canvas.drawLine(
+        Offset(hingeX, hingeZ),
+        Offset(edgeX, edgeZ),
+        Paint()
+          ..color = sprites.accent.withOpacity(.95)
+          ..strokeWidth = math.max(2.2, width * .12)
+          ..strokeCap = StrokeCap.round,
+      );
+      canvas.drawLine(
+        Offset(hingeX, hingeZ),
+        Offset(edgeX, edgeZ),
+        Paint()
+          ..color = Colors.white.withOpacity(.22)
+          ..strokeWidth = 1,
+      );
+    }
+

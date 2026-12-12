@@ -1,0 +1,18 @@
+import fs from 'node:fs';
+const html = fs.readFileSync('E:/Project/jiakaobaodian/embed_probe.html','utf8');
+const m = html.match(/id="js-dom-data-prefetched-data"[^>]*>(.*?)<\/div>/s);
+let txt = m[1].trim();
+txt = txt.replace(/^<!--/, '').replace(/-->\s*$/, '').replace(/&#34;/g,'"').replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&#39;/g,"'");
+const data = JSON.parse(txt);
+const mk = Object.keys(data).find(k=>/^\/i\/models\/[^/]+$/.test(k));
+const model = data[mk];
+console.log('model keys', Object.keys(model));
+console.log('options is', typeof model.options, model.options && Object.keys(model.options).slice(0,20));
+console.log('camera opt', JSON.stringify(model.options?.camera));
+console.log('orientation', JSON.stringify(model.options?.orientation));
+console.log('ground', JSON.stringify(model.options?.ground));
+console.log('extra keys of data', Object.keys(data).filter(k=>k.includes('04925')));
+console.log('model.metadata keys', Object.keys(model.metadata||{}));
+console.log('sourceFiles', JSON.stringify(model.metadata?.sourceFiles));
+console.log('archivesStatus', JSON.stringify(model.archivesStatus));
+console.log('size-like', JSON.stringify({size:model.size, bbox:model.bbox, bounds:model.bounds, camera:model.camera, options:undefined}));

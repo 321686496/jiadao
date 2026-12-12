@@ -1,0 +1,62 @@
+  void _drawTree(Canvas canvas, SimCamera cam, double x, double z, double seed) {
+    final base = cam.project(P3(x, 0, z));
+    final mid = cam.project(P3(x, 2.4, z));
+    if (base == null || mid == null) return;
+    final d = math.max(cam.depth(P3(x, 0, z)), .8);
+    final r = (26 * 260 / d).clamp(3.0, 26.0).toDouble();
+    // 树冠投影
+    final shadow = Rect.fromCenter(
+        center: base + Offset(r * .72, r * .12), width: r * 2.7, height: r * .92);
+    canvas.drawOval(
+      shadow,
+      Paint()
+        ..shader = RadialGradient(colors: [
+          Colors.black.withOpacity(.28),
+          Colors.black.withOpacity(0),
+        ]).createShader(shadow),
+    );
+    // 树干与分叉
+    canvas.drawLine(
+      base,
+      mid,
+      Paint()
+        ..color = const Color(0xFF4A3929)
+        ..strokeWidth = (5.2 * 260 / d).clamp(1.0, 4.8).toDouble()
+        ..strokeCap = StrokeCap.round,
+    );
+    canvas.drawLine(
+      mid + Offset(0, r * .12),
+      mid + Offset(-r * .55, -r * .42),
+      Paint()
+        ..color = const Color(0xFF3C2E22)
+        ..strokeWidth = math.max(1, (2.4 * 260 / d).toDouble()),
+    );
+    canvas.drawLine(
+      mid + Offset(0, r * .08),
+      mid + Offset(r * .58, -r * .48),
+      Paint()
+        ..color = const Color(0xFF3C2E22)
+        ..strokeWidth = math.max(1, (2.2 * 260 / d).toDouble()),
+    );
+    final tone = (seed % 3) == 0 ? 0.35 : ((seed % 3) == 1 ? 0.6 : 0.85);
+    final dark = Color.lerp(const Color(0xFF1F3828), const Color(0xFF31533C), tone)!;
+    final light = Color.lerp(const Color(0xFF5E8A68), const Color(0xFF8AA978), 1 - tone)!;
+    // 暗部树冠
+    canvas.drawCircle(mid + Offset(-r * .62, -r * .10), r * .74, Paint()..color = dark);
+    canvas.drawCircle(mid + Offset(r * .64, -r * .12), r * .72, Paint()..color = dark);
+    canvas.drawCircle(mid + Offset(0, -r * .60), r, Paint()..color = dark);
+    // 受光面与叶簇
+    canvas.drawCircle(mid + Offset(-r * .30, -r * .72), r * .58,
+        Paint()..color = light.withOpacity(.72));
+    canvas.drawCircle(mid + Offset(r * .34, -r * .54), r * .42,
+        Paint()..color = light.withOpacity(.52));
+    final rnd = math.Random(seed.toInt() * 97 + 11);
+    for (var i = 0; i < 7; i++) {
+      final a = rnd.nextDouble() * math.pi * 2;
+      final rr = r * (.22 + rnd.nextDouble() * .62);
+      final p = mid + Offset(math.cos(a) * rr, -r * .5 + math.sin(a) * rr * .58);
+      canvas.drawCircle(p, r * (.11 + rnd.nextDouble() * .10),
+          Paint()..color = light.withOpacity(.20 + rnd.nextDouble() * .14));
+    }
+  }
+
