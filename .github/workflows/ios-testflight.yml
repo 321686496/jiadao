@@ -1,0 +1,140 @@
+name: iOS TestFlight
+
+on:
+  push:
+    tags:
+      - "v*"            # 打 tag 自动发布，例如 v1.0.1
+  workflow_dispatch:    # 也可在 Actions 页面手动触发
+    inputs:
+      build_name:
+        description: "版本号 CFBundleShortVersionString，留空则读取 pubspec.yaml"
+        required: false
+        default: ""
+      build_number:
+        description: "构建号 CFBundleVersion（必须大于 TestFlight 上已上传的构建号）"
+        required: false
+        default: ""
+      upload:
+        description: "是否上传到 TestFlight"
+        type: boolean
+        required: false
+        default: true
+
+concurrency:
+  group: ios-testflight-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build-ios:
+    name: Build & Upload IPA
+    runs-on: macos-latest
+    timeout-minutes: 60
+
+    env:
+      APP_DIR: app
+      BUNDLE_ID: com.jiadao.app   # 需与 App Store Connect 中 App 的 Bundle ID 一致
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Flutter version
+        run: flutter --version
+
+      - name: Ensure iOS project exists
+        run: |
+          if [ ! -d "$APP_DIR/ios" ]; then
+            echo "::error::未找到 $APP_DIR/ios 目录。请先在本机执行 'flutter create --platforms=ios .'（在 app 目录内）并提交生成的 ios/ 目录。"
+            exit 1
+          fi
+
+      - name: Resolve version
+        id: ver
+        run: |
+          PUB_NAME=$(grep -E '^version:' "$APP_DIR/pubspec.yaml" | head -1 | sed -E 's/^version:[[:space:]]*//')
+          NAME="${PUB_NAME%%+*}"
+          NUM="${PUB_NAME##*+}"
+          # pubspec.yaml 中可能没有 "+构建号"，此时回退为 1
+          case "$NUM" in ''|*[!0-9]*) NUM="1" ;; esac
+          if [ -n "${{ inputs.build_name }}" ]; then NAME="${{ inputs.build_name }}"; fi
+          if [ -n "${{ inputs.build_number }}" ]; then NUM="${{ inputs.build_number }}"; fi
+          echo "build_name=$NAME" >> "$GITHUB_OUTPUT"
+          echo "build_number=$NUM" >> "$GITHUB_OUTPUT"
+          echo "Resolved version: $NAME ($NUM)"
+
+      - name: Install dependencies
+        working-directory: ${{ env.APP_DIR }}
+        run: |
+          flutter pub get
+          cd ios && pod install --repo-update
+
+      - name: Run unit tests
+        working-directory: ${{ env.APP_DIR }}
+        run: flutter test --no-pub
+
+      - name: Build iOS archive (unsigned)
+        working-directory: ${{ env.APP_DIR }}
+        run: |
+          flutter build ipa \
+            --release \
+            --no-codesign \
+            --build-name "${{ steps.ver.outputs.build_name }}" \
+            --build-number "${{ steps.ver.outputs.build_number }}"
+
+      # 上面 --no-codesign 只产出未签名的 Runner.app；
+      # 这里用证书 + 描述文件重签，并手动打包成可上传的 IPA。
+      - name: Sign & export IPA
+        run: |
+          set -euo pipefail
+          KEYCHAIN="$RUNNER_TEMP/signing.keychain-db"
+          KEYCHAIN_PASS="$(openssl rand -hex 16)"
+          security create-keychain -p "$KEYCHAIN_PASS" "$KEYCHAIN"
+          security set-keychain-settings -lut 21600 "$KEYCHAIN"
+          security unlock-keychain -p "$KEYCHAIN_PASS" "$KEYCHAIN"
+
+          echo "${{ secrets.IOS_P12_BASE64 }}" | base64 --decode > "$RUNNER_TEMP/dist.p12"
+          security import "$RUNNER_TEMP/dist.p12" -k "$KEYCHAIN" -P "${{ secrets.IOS_P12_PASSWORD }}" -T /usr/bin/codesign
+          security set-key-partition-list -S apple-tool:,apple:,codesign: -s -k "$KEYCHAIN_PASS" "$KEYCHAIN" > /dev/null
+          security list-keychain -d user -s "$KEYCHAIN"
+
+          mkdir -p "$HOME/Library/MobileDevice/Provisioning Profiles"
+          echo "${{ secrets.IOS_MOBILEPROVISION_BASE64 }}" | base64 --decode \
+            > "$HOME/Library/MobileDevice/Provisioning Profiles/jiadao.mobileprovision"
+
+          APP_PATH=$(find "$RUNNER_TEMP" -name "Runner.app" -type d | head -1)
+          echo "Signing app at: $APP_PATH"
+          codesign --force --deep --sign "Apple Distribution" --keychain "$KEYCHAIN" "$APP_PATH"
+
+          mkdir -p build/ipa/Payload
+          cp -R "$APP_PATH" build/ipa/Payload/Runner.app
+          (cd build/ipa && zip -r -q ../jiadao.ipa Payload)
+
+      - name: Upload IPA artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: jiadao-ios-ipa
+          path: build/jiadao.ipa
+          if-no-files-found: error
+
+      - name: Upload to TestFlight
+        if: ${{ github.event_name == 'push' || inputs.upload }}
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_BASE64: ${{ secrets.ASC_KEY_BASE64 }}
+        run: |
+          set -euo pipefail
+          echo "$ASC_KEY_BASE64" | base64 --decode > "$RUNNER_TEMP/asc_key.p8"
+          xcrun altool --upload-app -f build/jiadao.ipa -t ios \
+            --apiKey "$ASC_KEY_ID" --apiIssuer "$ASC_ISSUER_ID" \
+            --apiKeyFile "$RUNNER_TEMP/asc_key.p8"
+
+      - name: Clean up keychain
+        if: always()
+        run: security delete-keychain "$RUNNER_TEMP/signing.keychain-db" 2>/dev/null || true
